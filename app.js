@@ -241,7 +241,7 @@
     return url;
   }
 
-  // Social & Contact Links HTML
+  // Item 5: Clean square icon-only social & contact links with accessible labels & tooltips
   function buildSocialLinksHtml(place) {
     const links = place.links || {};
     const items = [];
@@ -253,14 +253,14 @@
       href: gmapsUrl,
       label: links.googleRating ? `${t('linkGoogleRating')} (${links.googleRating})` : t('linkGoogleRating'),
       external: true,
-      icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>'
+      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>'
     });
     if (links.website) {
       items.push({
         href: links.website,
         label: t('linkWebsite'),
         external: true,
-        icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>'
+        icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>'
       });
     }
     if (links.facebook) {
@@ -268,7 +268,7 @@
         href: links.facebook,
         label: t('linkFacebook'),
         external: true,
-        icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>'
+        icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>'
       });
     }
     if (links.instagram) {
@@ -276,7 +276,7 @@
         href: links.instagram,
         label: t('linkInstagram'),
         external: true,
-        icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>'
+        icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>'
       });
     }
     if (links.phone) {
@@ -284,7 +284,7 @@
         href: `tel:${links.phone.replace(/\s+/g, '')}`,
         label: `${t('linkPhone')}: ${links.phone}`,
         external: false,
-        icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>'
+        icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>'
       });
     }
     if (links.zalo) {
@@ -292,7 +292,7 @@
         href: links.zalo,
         label: t('linkZalo'),
         external: true,
-        icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>'
+        icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9 9h6l-6 5h6"/></svg>'
       });
     }
     if (links.whatsapp) {
@@ -300,14 +300,14 @@
         href: links.whatsapp,
         label: t('linkWhatsapp'),
         external: true,
-        icon: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>'
+        icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>'
       });
     }
 
     return items
       .map(
         (it) =>
-          `<a href="${it.href}" class="social-link-btn"${it.external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${it.icon}<span>${it.label}</span></a>`
+          `<a href="${it.href}" class="social-icon-btn" title="${it.label}" aria-label="${it.label}"${it.external ? ' target="_blank" rel="noopener noreferrer"' : ''}>${it.icon}</a>`
       )
       .join('');
   }
@@ -439,7 +439,7 @@
     });
   }
 
-  // Rendering: View 3 — Full-Page Editorial Place Article (#/place/<id>)
+  // Rendering: View 3 — Fume Studio Vertical Scroll Gallery (Desktop) + Swipe Carousel & Sticky Bar (Mobile)
   function renderDetailView() {
     const place = placeById(state.activePlaceId);
     if (!place) return;
@@ -454,27 +454,41 @@
     const hasImg = Array.isArray(place.images) && place.images.length > 0;
     const days = Object.keys(state.itinerary).map(Number).sort((a, b) => a - b);
 
+    const slidesHtml = hasImg
+      ? place.images
+          .map(
+            (src, idx) =>
+              `<figure class="detail-slide"><img src="${src}" alt="${place.name[state.lang]} ${idx + 1}" ${idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></figure>`
+          )
+          .join('')
+      : `<figure class="detail-slide editorial-card-fallback"><strong>${place.name[state.lang]}</strong><span>${place.neighborhood[state.lang]}</span></figure>`;
+
+    const dotsHtml =
+      hasImg && place.images.length > 1
+        ? `<div class="carousel-dots" id="detail-carousel-dots" role="tablist" aria-label="Gallery slides">
+            ${place.images
+              .map(
+                (_, idx) =>
+                  `<button type="button" class="carousel-dot${idx === 0 ? ' is-active' : ''}" data-slide="${idx}" aria-label="Photo ${idx + 1}"></button>`
+              )
+              .join('')}
+          </div>`
+        : '';
+
+    const dayOptionsHtml = days
+      .map(
+        (d) =>
+          `<option value="${d}"${d === (savedDay || state.activeDay) ? ' selected' : ''}>${t('dayLabel')} ${d}</option>`
+      )
+      .join('');
+
+    const ctaText = savedDay ? `${t('removeStop')} (${t('dayLabel')} ${savedDay})` : t('addToMap');
+
     const articleEl = document.getElementById('detail-article');
     articleEl.innerHTML = `
-      <div class="detail-gallery">
-        ${
-          hasImg
-            ? `<img src="${place.images[0]}" alt="${place.name[state.lang]}" class="detail-main-photo" id="detail-main-photo">`
-            : `<div class="detail-main-photo editorial-card-fallback"><strong>${place.name[state.lang]}</strong><span>${place.neighborhood[state.lang]}</span></div>`
-        }
-        ${
-          hasImg && place.images.length > 1
-            ? `<div class="detail-thumbs">
-                ${place.images
-                  .map(
-                    (src, idx) => `<button type="button" class="detail-thumb-btn${idx === 0 ? ' is-active' : ''}" data-src="${src}" aria-label="${place.name[state.lang]} ${idx + 1}">
-                      <img src="${src}" alt="${place.name[state.lang]} ${idx + 1}" loading="lazy" decoding="async">
-                    </button>`
-                  )
-                  .join('')}
-              </div>`
-            : ''
-        }
+      <div class="detail-media-wrap">
+        <div class="detail-media-stack" id="detail-media-stack">${slidesHtml}</div>
+        ${dotsHtml}
       </div>
 
       <div class="detail-content">
@@ -507,13 +521,7 @@
           <div class="fact-block">
             <dt>${t('modalAssignDay')}</dt>
             <dd>
-              <select id="detail-day-select" class="compact-select" aria-label="Select day">
-                ${days
-                  .map(
-                    (d) => `<option value="${d}"${d === (savedDay || state.activeDay) ? ' selected' : ''}>${t('dayLabel')} ${d}</option>`
-                  )
-                  .join('')}
-              </select>
+              <select id="detail-day-select" class="compact-select" aria-label="Select day">${dayOptionsHtml}</select>
             </dd>
           </div>
         </dl>
@@ -523,35 +531,51 @@
           <div class="social-links-row">${buildSocialLinksHtml(place)}</div>
         </div>
 
-        <div class="detail-note-box">${place.note[state.lang]}</div>
-
         <div class="detail-plan-bar">
-          <button type="button" class="btn-primary" id="detail-add-trip-btn">${
-            savedDay ? `${t('removeStop')} (${t('dayLabel')} ${savedDay})` : t('addToMap')
-          }</button>
+          <button type="button" class="btn-primary" id="detail-add-trip-btn">${ctaText}</button>
           <button type="button" class="btn-secondary" id="detail-show-map-btn">${t('viewOnMap')}</button>
         </div>
       </div>
+
+      <div class="mobile-detail-bar" id="mobile-detail-bar">
+        <span class="mobile-bar-title">${place.name[state.lang]}</span>
+        <select id="mobile-bar-day" class="mobile-bar-day" aria-label="Select day">${dayOptionsHtml}</select>
+        <button type="button" class="mobile-bar-cta" id="mobile-bar-cta">${savedDay ? `${t('inMyMap')} (D${savedDay})` : t('addToMap')}</button>
+      </div>
     `;
 
-    const mainPhoto = articleEl.querySelector('#detail-main-photo');
-    articleEl.querySelectorAll('.detail-thumb-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        if (mainPhoto) mainPhoto.src = btn.getAttribute('data-src');
-        articleEl.querySelectorAll('.detail-thumb-btn').forEach((b) => b.classList.remove('is-active'));
-        btn.classList.add('is-active');
+    // Sync mobile swipe carousel pagination dots
+    const stackEl = articleEl.querySelector('#detail-media-stack');
+    const dotsWrap = articleEl.querySelector('#detail-carousel-dots');
+    if (stackEl && dotsWrap) {
+      const dots = Array.from(dotsWrap.querySelectorAll('.carousel-dot'));
+      stackEl.addEventListener(
+        'scroll',
+        () => {
+          if (stackEl.clientWidth <= 0) return;
+          const idx = Math.round(stackEl.scrollLeft / stackEl.clientWidth);
+          dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+        },
+        { passive: true }
+      );
+      dots.forEach((dot, i) => {
+        dot.addEventListener('click', () => {
+          stackEl.scrollTo({ left: i * stackEl.clientWidth, behavior: 'smooth' });
+        });
       });
-    });
+    }
 
-    articleEl.querySelector('#detail-add-trip-btn').addEventListener('click', () => {
-      const chosen = Number(document.getElementById('detail-day-select').value) || state.activeDay;
+    const handleAddAction = (selectId) => {
+      const chosen = Number(document.getElementById(selectId).value) || state.activeDay;
       if (savedDay !== null && savedDay === chosen) {
         togglePlaceInTrip(place.id);
       } else {
         togglePlaceInTrip(place.id, chosen);
       }
-    });
+    };
 
+    articleEl.querySelector('#detail-add-trip-btn').addEventListener('click', () => handleAddAction('detail-day-select'));
+    articleEl.querySelector('#mobile-bar-cta').addEventListener('click', () => handleAddAction('mobile-bar-day'));
     articleEl.querySelector('#detail-show-map-btn').addEventListener('click', () => {
       navigateTo('#/map');
       setTimeout(() => focusPlaceOnMap(place.id), 120);
@@ -849,6 +873,7 @@
 
   // Main View Switcher
   function renderCurrentView() {
+    document.body.setAttribute('data-route', state.route);
     applyTranslations();
     syncNavHighlight();
 
