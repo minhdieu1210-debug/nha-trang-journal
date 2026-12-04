@@ -505,7 +505,152 @@ window.NHA_TRANG_DATA = {
     'yersin-museum': { days: [1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 11 * 60 + 30], [14 * 60, 16 * 60 + 30]], durationMins: 60 },
     'oceanographic-museum': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[6 * 60, 18 * 60]], durationMins: 90 },
     'long-son-pagoda': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[7 * 60, 17 * 60 + 30]], durationMins: 60 }
-  }
+  },
+
+  /* Editorial Notes & SEO Travel Essays */
+  notes: [
+    {
+      id: 'where-to-eat-in-nha-trang',
+      topic: 'dining',
+      topicLabel: { en: 'Dining Guide', vi: 'Cẩm nang ẩm thực' },
+      date: '2026-12-04',
+      readTime: { en: '5 min read', vi: '5 phút đọc' },
+      image: 'assets/chapter-dining.jpg',
+      relatedPlaces: ['livin', 'lola', 'barrique', 'ye', 'sailing-club', 'lac-canh'],
+      title: {
+        en: 'Where to Eat in Nha Trang: From Smokehouses and Tapas to Coastal Fire',
+        vi: 'Ăn gì ở Nha Trang: Từ bếp nướng Mỹ, tapas Tây Ban Nha đến ẩm thực biển'
+      },
+      excerpt: {
+        en: 'Beyond beachfront seafood stalls, Nha Trang holds a quietly remarkable dining scene spanning wood-fired American BBQ, Spanish wine bars, French bistros, and northern coastal kitchens.',
+        vi: 'Bên cạnh hải sản ven biển quen thuộc, Nha Trang ẩn chứa một bản đồ ẩm thực đa sắc từ thịt nướng hun khói, tapas Tây Ban Nha, bistro Pháp đến bếp lửa ven vịnh phía Bắc.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'Central Tan Lap: The Evening Dining Quarter',
+            body: 'Walk two blocks inland from Tran Phu beach into the leafy grid of Tan Lap ward and the pace shifts immediately. Along Ngo Thoi Nhiem Street, a single address houses two distinct evening moods: LIVIN Barbecue & Steakhouse downstairs for hardwood-smoked brisket and Vietnamese craft beer, and Lola Taperia upstairs for Iberian tapas, saffron paella, and unhurried glasses of Spanish wine.'
+          },
+          {
+            heading: 'French Conviviality and Historic Charcoal Grills',
+            body: 'A short stroll away on Le Dai Hanh Street, Barrique Nha Trang brings quiet French bistro cooking to both midday lunches and candlelit dinners. For a taste of Nha Trang culinary history, head slightly north to Lac Canh Grilled Beef, where honey-marinated beef cubes have been sizzling over tabletop charcoal since 1963.'
+          },
+          {
+            heading: 'By the Water: South Beachfront to Northern Vinh Hoa',
+            body: 'When sea breeze is part of the meal, Sailing Club remains a classic right on the Tran Phu sand for late-afternoon drinks and grilled bay seafood. Further north past Po Nagar Towers, YE Coastal House in Vinh Hoa pairs thoughtful bottles of wine with fire-driven coastal plates crafted from day-boat catch.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Khu phố Tân Lập: Tâm điểm ẩm thực buổi tối',
+            body: 'Chỉ cần đi sâu vào khu bàn cờ rợp bóng cây của phường Tân Lập cách biển vài phút đi bộ, nhịp sống du lịch ồn ào nhường chỗ cho những không gian ẩm thực chỉn chu. Ngay trên phố Ngô Thời Nhiệm, cùng một địa chỉ mang đến hai sắc thái khác biệt: tầng trệt là LIVIN Barbecue & Steakhouse với thịt hun khói củi chậm và bia thủ công, còn lầu một là Lola Tapería dành cho tapas, cơm paella nghệ tây và rượu vang Tây Ban Nha.'
+          },
+          {
+            heading: 'Bistro Pháp thanh lịch và ký ức bếp than lâu đời',
+            body: 'Cách đó vài bước chân trên đường Lê Đại Hành, nhà hàng Barrique giữ tinh thần ẩm thực Pháp ấm cúng cho cả bữa trưa lẫn bữa tối. Nếu muốn chạm vào ký ức ẩm thực bản địa, hãy ghé Bò Nướng Lạc Cảnh nơi món thịt bò ướp mật ong nướng trên bếp than hồng đã gắn bó với người dân phố biển từ năm 1963.'
+          },
+          {
+            heading: 'Hướng ra vịnh: Từ bãi cát Trần Phú đến Vĩnh Hòa phía Bắc',
+            body: 'Khi tiếng sóng và gió biển là một phần của bữa ăn, Sailing Club ngay trên bãi cát Trần Phú vẫn là điểm dừng chân kinh điển lúc hoàng hôn. Đi xa hơn về phía Bắc qua Tháp Bà Ponagar, YÉ Coastal House tại Vĩnh Hòa mang đến bữa tối tĩnh lặng với rượu vang tuyển chọn và các món biển nướng lửa từ nguyên liệu đánh bắt trong ngày.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'morning-light-tran-phu',
+      topic: 'coastal-life',
+      topicLabel: { en: 'Coastal Life', vi: 'Nhịp sống biển' },
+      date: '2026-12-01',
+      readTime: { en: '4 min read', vi: '4 phút đọc' },
+      image: 'assets/hero-bay.jpg',
+      relatedPlaces: ['xom-moi-market', 'yersin-museum', 'dam-market'],
+      title: {
+        en: 'Morning Light Along Tran Phu Bay: A Slow Walk Before Nine',
+        vi: 'Nắng sớm bên vịnh Trần Phú: Một vòng dạo phố biển trước 9 giờ sáng'
+      },
+      excerpt: {
+        en: 'Nha Trang reveals its gentlest side at dawn, when swimmers return from calm turquoise water, neighborhood markets hum, and colonial archives open their wooden shutters.',
+        vi: 'Nha Trang đẹp và dịu dàng nhất vào sáng sớm, khi biển lặng trong xanh, những khu chợ dân sinh rộn ràng và các bảo tàng cổ mở cửa đón gió.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'First Light on the Promenade',
+            body: 'Before the tropical sun climbs high, Tran Phu promenade belongs to locals. Between 05:30 and 07:30, the bay water sits glass-calm and the distant islands emerge through pale morning haze. A slow walk along the stone seawall sets the rhythm for the entire day.'
+          },
+          {
+            heading: 'Inside Xom Moi and Dam Market',
+            body: 'Turn inland toward Xom Moi Market to see everyday coastal produce: baskets of herbs, ripe mango, and fresh squid landed hours earlier. Later in the morning, Dam Market modernist lotus hall offers handwoven rattan bags, linen garments, and local spices under cool vaulted walkways.'
+          },
+          {
+            heading: 'A Quiet Pause at the Yersin Museum',
+            body: 'Before midday heat settles in, step into the Alexandre Yersin Museum at 10 Tran Phu. Preserved inside the Pasteur Institute grounds, Dr. Yersin library, brass telescopes, and handwritten coastal notebooks offer a rare window into nineteenth-century Nha Trang.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Ánh bình minh trên tuyến dạo biển',
+            body: 'Trước khi nắng nhiệt đới lên cao, con đường ven biển Trần Phú thuộc trọn vẹn về nhịp sống địa phương. Từ 05:30 đến 07:30, mặt vịnh phẳng lặng như gương và các hòn đảo ngoài khơi hiện lên mờ ảo trong sương sớm. Một vòng đi bộ thong thả dọc bờ kè đá là cách mở đầu ngày mới nhẹ nhàng nhất.'
+          },
+          {
+            heading: 'Ghé Chợ Xóm Mới và Chợ Đầm buổi sớm',
+            body: 'Rẽ vào khu phố chợ Xóm Mới, bạn sẽ bắt gặp bức tranh sinh hoạt chân thực với rau thơm, trái cây nhiệt đới và hải sản tươi vừa cập bến. Muộn hơn một chút, khu nhà tròn cổ điển của Chợ Đầm mang đến những sạp mây tre đan, vải linen và đặc sản biển trong không gian thoáng mát.'
+          },
+          {
+            heading: 'Khoảng lặng tại Bảo tàng A. Yersin',
+            body: 'Trước giờ nghỉ trưa, hãy dừng chân tại Bảo tàng Alexandre Yersin số 10 Trần Phú. Thư viện cổ, kính thiên văn bằng đồng và những cuốn sổ tay ghi chép vùng biển thế kỷ 19 lưu giữ trọn vẹn tình yêu của vị bác sĩ dành cho mảnh đất Nha Trang.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'cham-brick-and-coastal-craft',
+      topic: 'culture',
+      topicLabel: { en: 'Art and Heritage', vi: 'Nghệ thuật & Di sản' },
+      date: '2026-11-28',
+      readTime: { en: '4 min read', vi: '4 phút đọc' },
+      image: 'assets/chapter-art.jpg',
+      relatedPlaces: ['po-nagar', 'xq-silk', 'agarwood-house', 'long-thanh-gallery'],
+      title: {
+        en: 'Terracotta, Silk, and Agarwood: Living Craft in Khanh Hoa',
+        vi: 'Gạch Chăm, lụa thêu và trầm hương: Dấu ấn thủ công xứ Khánh Hòa'
+      },
+      excerpt: {
+        en: 'From eighth-century Cham sanctuary brickwork above the Cai River to hand-embroidered silk ateliers and native agarwood incense, explore the tactile craft traditions of Nha Trang.',
+        vi: 'Từ kiến trúc gạch nung thế kỷ VIII trên đồi Cù Lao đến xưởng thêu tay lụa tơ tằm và hương trầm mộc đặc sản, khám phá những giá trị thủ công tinh tế của Nha Trang.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'Warm Brick Above the Cai River',
+            body: 'Rising on a granite knoll overlooking fishing boats at the Cai River mouth, Po Nagar Cham Towers remain the spiritual anchor of Nha Trang. Visit after 15:30 when low sun turns the mortarless terracotta brick a deep ochre and frangipani trees cast long shadows across the courtyard.'
+          },
+          {
+            heading: 'Silk Needlework and Silver-Gelatin Prints',
+            body: 'Back in the center, XQ Silk Embroidery Atelier invites visitors to watch artisans stitch coastal landscapes thread by thread on wooden frames. A short ride away, Long Thanh Art Gallery presents decades of hand-printed monochrome photography capturing Vietnam quiet grace.'
+          },
+          {
+            heading: 'The Scent of Native Agarwood',
+            body: 'Khanh Hoa province has been celebrated for centuries as Vietnam land of agarwood. Pausing at Khanh Hoa Agarwood House near 2/4 Square to sample raw-wood incense and botanical oils offers a sensory souvenir that carries the calm of the bay home.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Sắc gạch đỏ cổ kính bên cửa sông Cái',
+            body: 'Tọa lạc trên đồi Cù Lao nhìn ra những con thuyền đánh cá nơi cửa sông Cái, Tháp Bà Ponagar là biểu tượng di sản lâu đời nhất của Nha Trang. Ghé thăm sau 15:30, nắng chiều xiên nhuộm sắc gạch nung đỏ thẫm ấm áp dưới tán hoa sứ cổ thụ.'
+          },
+          {
+            heading: 'Nghệ thuật thêu tay và ảnh đen trắng thủ công',
+            body: 'Trở về trung tâm, XQ Sử Quán mở ra không gian yên tĩnh nơi nghệ nhân tỉ mỉ thêu từng sợi lụa tơ tằm trên khung gỗ. Cách đó không xa, Phòng tranh ảnh nghệ thuật Long Thành trưng bày những bức ảnh đen trắng in rọi thủ công giàu cảm xúc về đời sống Việt Nam.'
+          },
+          {
+            heading: 'Hương trầm bản địa xứ Khánh Hòa',
+            body: 'Khánh Hòa từ bao đời được mệnh danh là xứ sở trầm hương. Dừng chân tại Không gian Trầm Hương gần Quảng trường 2/4 để cảm nhận mùi hương trầm mộc dịu nhẹ là cách mang theo sự tĩnh lặng của phố biển về nhà.'
+          }
+        ]
+      }
+    }
+  ]
 };
 
 window.TRANSLATIONS = {
@@ -635,7 +780,13 @@ window.TRANSLATIONS = {
     backToList: 'Back to',
     viewOnMap: 'View on City Map',
     exploreDiningCta: 'Explore dining',
-    youMayAlsoLike: 'You may also like'
+    youMayAlsoLike: 'You may also like',
+    notesPageTitle: 'Notes',
+    notesPageSub: 'Field essays, neighborhood walks, and seasonal dining guides from Nha Trang.',
+    notesAllTopics: 'All notes',
+    readNoteCta: 'Read note',
+    backToNotes: 'Back to Notes',
+    mentionedPlacesTitle: 'Places mentioned in this note'
   },
   vi: {
     brand: 'Nha Trang Journal',
@@ -763,6 +914,12 @@ window.TRANSLATIONS = {
     backToList: 'Quay lại',
     viewOnMap: 'Xem trên bản đồ',
     exploreDiningCta: 'Khám phá nhà hàng',
-    youMayAlsoLike: 'Có thể bạn cũng thích'
+    youMayAlsoLike: 'Có thể bạn cũng thích',
+    notesPageTitle: 'Tản mạn & Ghi chú',
+    notesPageSub: 'Những bài viết tản mạn, cẩm nang ẩm thực và câu chuyện văn hóa bên vịnh Nha Trang.',
+    notesAllTopics: 'Tất cả bài viết',
+    readNoteCta: 'Đọc bài viết',
+    backToNotes: 'Quay lại Tản mạn',
+    mentionedPlacesTitle: 'Các địa điểm xuất hiện trong bài'
   }
 };

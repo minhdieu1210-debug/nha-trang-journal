@@ -27,6 +27,7 @@
         <a href="#/dining" class="nav-tab-link" data-nav="dining" data-i18n="navDining">Dining</a>
         <a href="#/shopping" class="nav-tab-link" data-nav="shopping" data-i18n="navShopping">Shopping</a>
         <a href="#/art" class="nav-tab-link" data-nav="art" data-i18n="navArt">Art</a>
+        <a href="#/notes" class="nav-tab-link" data-nav="notes" data-i18n="navNotes">Notes</a>
         <a href="#/map" class="nav-tab-link" data-nav="map" data-i18n="navMap">City Map</a>
       </nav>
 
@@ -223,13 +224,44 @@
         <div id="portal-map" role="region" aria-label="Interactive Nha Trang map"></div>
       </div>
     </section>
+    <!-- VIEW 5: EDITORIAL NOTES / BLOGS (#/notes) -->
+    <section class="spa-view view-offset notes-view" id="view-notes" hidden>
+      <div class="container">
+        <header class="notes-header">
+          <div>
+            <h1 data-i18n="notesPageTitle">Notes</h1>
+            <p class="notes-sub" data-i18n="notesPageSub">Field essays, neighborhood walks, and seasonal dining guides from Nha Trang.</p>
+          </div>
+          <div class="notes-topic-bar" id="notes-topic-bar" role="group" aria-label="Filter notes by topic"></div>
+        </header>
+
+        <div id="notes-featured"></div>
+        <div class="notes-grid" id="notes-grid"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 6: SINGLE NOTE READING PAGE (#/note/<id>) -->
+    <section class="spa-view view-offset note-article-view" id="view-note-detail" hidden>
+      <div class="detail-breadcrumb">
+        <div class="container">
+          <a href="#/notes" class="back-link-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M19 12H5m6 6-6-6 6-6"/>
+            </svg>
+            <span data-i18n="backToNotes">Back to Notes</span>
+          </a>
+        </div>
+      </div>
+
+      <article class="container note-article-body" id="note-article-body"></article>
+    </section>
   </main>
 
   <!-- Mobile Bottom Navigation -->
   <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
     <a href="#/dining" class="mobile-tab-btn" data-nav="dining" data-i18n="navDining">Dining</a>
     <a href="#/shopping" class="mobile-tab-btn" data-nav="shopping" data-i18n="navShopping">Shopping</a>
-    <a href="#/art" class="mobile-tab-btn" data-nav="art" data-i18n="navArt">Art</a>
+    <a href="#/notes" class="mobile-tab-btn" data-nav="notes" data-i18n="navNotes">Notes</a>
     <a href="#/map" class="mobile-tab-btn" data-nav="map" data-i18n="navMap">City Map</a>
     <a href="#/trip" class="mobile-tab-btn" data-nav="trip" data-i18n="navTrip">My Trip</a>
   </nav>

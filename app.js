@@ -9,9 +9,11 @@
 
   const state = {
     lang: 'en',
-    route: 'home', // 'home' | 'dining' | 'shopping' | 'art' | 'place' | 'map' | 'trip'
+    route: 'home', // 'home' | 'dining' | 'shopping' | 'art' | 'place' | 'notes' | 'note' | 'map' | 'trip'
     subcategory: 'all',
     activePlaceId: null,
+    activeNoteId: null,
+    noteTopic: 'all',
     lastCategoryRoute: 'dining',
     colSearch: '',
     colOpenNow: false,
@@ -165,6 +167,12 @@
       state.route = 'place';
       state.activePlaceId = seg2;
       state.lastCategoryRoute = placeById(seg2).category;
+    } else if (seg1 === 'notes') {
+      state.route = 'notes';
+      state.noteTopic = seg2 || 'all';
+    } else if (seg1 === 'note' && seg2 && DATA.notes && DATA.notes.some((n) => n.id === seg2)) {
+      state.route = 'note';
+      state.activeNoteId = seg2;
     } else if (seg1 === 'map') {
       state.route = 'map';
     } else if (seg1 === 'trip') {
@@ -333,7 +341,12 @@
   }
 
   function syncNavHighlight() {
-    const activeTab = state.route === 'place' ? state.lastCategoryRoute : state.route;
+    const activeTab =
+      state.route === 'place'
+        ? state.lastCategoryRoute
+        : state.route === 'note'
+          ? 'notes'
+          : state.route;
     document.querySelectorAll('[data-nav]').forEach((el) => {
       el.classList.toggle('is-active', el.getAttribute('data-nav') === activeTab);
     });
@@ -915,6 +928,158 @@
     );
   }
 
+  // Rendering: View 5 — Notes Index (#/notes)
+  function renderNotesIndex() {
+    const notes = DATA.notes || [];
+    const topicBar = document.getElementById('notes-topic-bar');
+    const featuredEl = document.getElementById('notes-featured');
+    const gridEl = document.getElementById('notes-grid');
+    if (!topicBar || !featuredEl || !gridEl) return;
+
+    const topics = new Map([['all', t('notesAllTopics')]]);
+    notes.forEach((n) => {
+      if (!topics.has(n.topic)) topics.set(n.topic, n.topicLabel[state.lang]);
+    });
+
+    topicBar.innerHTML = '';
+    topics.forEach((label, key) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `chip-btn${state.noteTopic === key ? ' is-active' : ''}`;
+      btn.textContent = label;
+      btn.addEventListener('click', () => navigateTo(key === 'all' ? '#/notes' : `#/notes/${key}`));
+      topicBar.appendChild(btn);
+    });
+
+    const filtered = state.noteTopic === 'all' ? notes : notes.filter((n) => n.topic === state.noteTopic);
+    featuredEl.innerHTML = '';
+    gridEl.innerHTML = '';
+
+    if (filtered.length === 0) {
+      gridEl.innerHTML = `<div class="empty-box">${t('noResults')}</div>`;
+      return;
+    }
+
+    const [lead, ...rest] = filtered;
+    featuredEl.innerHTML = `
+      <article class="note-featured">
+        <a href="#/note/${lead.id}" class="note-featured-media">
+          <img src="${lead.image}" alt="${lead.title[state.lang]}" fetchpriority="high" decoding="async">
+        </a>
+        <div class="note-featured-body">
+          <div class="note-meta">
+            <span>${lead.topicLabel[state.lang]}</span>
+            <span>${lead.date}</span>
+            <span>${lead.readTime[state.lang]}</span>
+          </div>
+          <h2><a href="#/note/${lead.id}">${lead.title[state.lang]}</a></h2>
+          <p>${lead.excerpt[state.lang]}</p>
+          <a href="#/note/${lead.id}" class="note-read-link">${t('readNoteCta')}</a>
+        </div>
+      </article>
+    `;
+
+    rest.forEach((note) => {
+      const card = document.createElement('article');
+      card.className = 'note-card';
+      card.innerHTML = `
+        <a href="#/note/${note.id}" class="note-card-media">
+          <img src="${note.image}" alt="${note.title[state.lang]}" loading="lazy" decoding="async">
+        </a>
+        <div class="note-meta">
+          <span>${note.topicLabel[state.lang]}</span>
+          <span>${note.date}</span>
+          <span>${note.readTime[state.lang]}</span>
+        </div>
+        <h3><a href="#/note/${note.id}">${note.title[state.lang]}</a></h3>
+        <p>${note.excerpt[state.lang]}</p>
+        <a href="#/note/${note.id}" class="note-read-link">${t('readNoteCta')}</a>
+      `;
+      gridEl.appendChild(card);
+    });
+  }
+
+  // Rendering: View 6 — Single Note Reading Page (#/note/<id>)
+  function renderNoteDetail() {
+    const note = (DATA.notes || []).find((n) => n.id === state.activeNoteId);
+    const bodyEl = document.getElementById('note-article-body');
+    if (!note || !bodyEl) return;
+
+    document.title = `${note.title[state.lang]} | ${t('brand')}`;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', note.excerpt[state.lang]);
+
+    const mentioned = (note.relatedPlaces || []).map(placeById).filter(Boolean);
+
+    bodyEl.innerHTML = `
+      <header class="note-article-head">
+        <div class="note-meta">
+          <span>${note.topicLabel[state.lang]}</span>
+          <span>${note.date}</span>
+          <span>${note.readTime[state.lang]}</span>
+        </div>
+        <h1>${note.title[state.lang]}</h1>
+        <p class="note-article-lead">${note.excerpt[state.lang]}</p>
+      </header>
+
+      <figure class="note-article-hero">
+        <img src="${note.image}" alt="${note.title[state.lang]}" fetchpriority="high" decoding="async">
+      </figure>
+
+      <div class="note-prose">
+        ${note.sections[state.lang]
+          .map(
+            (sec) => `
+          <section class="note-prose-section">
+            <h2>${sec.heading}</h2>
+            <p>${sec.body}</p>
+          </section>`
+          )
+          .join('')}
+      </div>
+
+      ${
+        mentioned.length > 0
+          ? `<section class="note-mentioned">
+              <h2>${t('mentionedPlacesTitle')}</h2>
+              <div class="collection-grid" id="note-mentioned-grid"></div>
+            </section>`
+          : ''
+      }
+    `;
+
+    const mentionedGrid = bodyEl.querySelector('#note-mentioned-grid');
+    if (mentionedGrid) {
+      mentioned.forEach((place) => {
+        const savedDay = findPlaceDay(place.id);
+        const hasImg = Array.isArray(place.images) && place.images.length > 0;
+        const card = document.createElement('article');
+        card.className = 'editorial-card';
+        card.innerHTML = `
+          <a href="#/place/${place.id}" class="editorial-card-media">
+            ${
+              hasImg
+                ? `<img src="${place.images[0]}" alt="${place.name[state.lang]}" loading="lazy" decoding="async">`
+                : `<div class="editorial-card-fallback"><strong>${place.name[state.lang]}</strong><span>${place.neighborhood[state.lang]}</span></div>`
+            }
+          </a>
+          <div class="editorial-card-body">
+            <a href="#/place/${place.id}" class="editorial-card-title">${place.name[state.lang]}</a>
+            <div class="editorial-card-tags">${place.neighborhood[state.lang]}</div>
+            <div class="editorial-card-foot">
+              <span class="price-open-meta"><span>${place.priceTier}</span></span>
+              <button type="button" class="pin-btn${savedDay ? ' is-saved' : ''}" data-pin>${
+                savedDay ? `${t('inMyMap')} (D${savedDay})` : t('addToMap')
+              }</button>
+            </div>
+          </div>
+        `;
+        card.querySelector('[data-pin]').addEventListener('click', () => togglePlaceInTrip(place.id));
+        mentionedGrid.appendChild(card);
+      });
+    }
+  }
+
   // Main View Switcher
   function renderCurrentView() {
     document.body.setAttribute('data-route', state.route);
@@ -927,12 +1092,19 @@
     document.getElementById('view-home').hidden = state.route !== 'home';
     document.getElementById('view-collection').hidden = !isCol;
     document.getElementById('view-detail').hidden = state.route !== 'place';
+    document.getElementById('view-notes').hidden = state.route !== 'notes';
+    document.getElementById('view-note-detail').hidden = state.route !== 'note';
     document.getElementById('view-workspace').hidden = !isWs;
 
     if (isCol) renderCollectionView();
     if (state.route === 'place') renderDetailView();
+    if (state.route === 'notes') renderNotesIndex();
+    if (state.route === 'note') renderNoteDetail();
     if (isWs) renderWorkspace();
 
+    if (state.route !== 'note') {
+      document.title = 'Nha Trang Journal | Dining, Shopping, Art and City Map';
+    }
     if (!isWs) window.scrollTo(0, 0);
   }
 
