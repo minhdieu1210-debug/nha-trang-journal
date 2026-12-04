@@ -1,0 +1,11 @@
+# Internal notes & Obsidian content source
+*.md
+content/
+.obsidian/
+
+# Legacy unused files
+webapp.css
+webapp.js
+
+# macOS
+.DS_Store
