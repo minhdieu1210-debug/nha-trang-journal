@@ -132,8 +132,8 @@
 
     <!-- VIEW 3: FULL-PAGE PLACE ARTICLE (#/place/<id>) -->
     <section class="spa-view view-offset detail-view" id="view-detail" hidden>
-      <div class="container">
-        <div class="detail-breadcrumb">
+      <div class="detail-breadcrumb">
+        <div class="container">
           <button type="button" class="back-link-btn" id="detail-back-btn">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
               <path d="M19 12H5m6 6-6-6 6-6"/>
@@ -141,9 +141,11 @@
             <span id="detail-back-label">Back</span>
           </button>
         </div>
+      </div>
 
-        <article class="detail-grid" id="detail-article"></article>
+      <article class="detail-grid" id="detail-article"></article>
 
+      <div class="container">
         <section class="related-section" id="detail-related" hidden>
           <h2 class="related-heading" data-i18n="youMayAlsoLike">You may also like</h2>
           <div class="collection-grid" id="detail-related-grid"></div>
