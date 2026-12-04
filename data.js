@@ -1,0 +1,766 @@
+/* Curated real locations in Nha Trang, Khanh Hoa (Dining, Shopping, Art & Heritage) */
+window.NHA_TRANG_DATA = {
+  center: [12.252, 109.195],
+  defaultZoom: 13,
+  subcategories: {
+    dining: [
+      { id: 'all', en: 'All types', vi: 'Tất cả loại hình' },
+      { id: 'western', en: 'Western', vi: 'Món Âu & Mỹ' },
+      { id: 'street-food', en: 'Local Street Food', vi: 'Ẩm thực đường phố' },
+      { id: 'vietnamese', en: 'Vietnamese', vi: 'Món Việt' },
+      { id: 'seafood', en: 'Seafood', vi: 'Hải sản & Ven biển' },
+      { id: 'cafe-bar', en: 'Cafe and Bar', vi: 'Cà phê & Bar' },
+      { id: 'thai', en: 'Thai', vi: 'Món Thái' },
+      { id: 'chinese', en: 'Chinese', vi: 'Món Hoa' },
+      { id: 'korean', en: 'Korean', vi: 'Món Hàn' },
+      { id: 'japanese', en: 'Japanese', vi: 'Món Nhật' }
+    ],
+    shopping: [
+      { id: 'all', en: 'All shopping', vi: 'Tất cả mua sắm' },
+      { id: 'markets', en: 'Local Markets', vi: 'Chợ địa phương' },
+      { id: 'silk-craft', en: 'Silk and Craft', vi: 'Lụa & Thủ công' },
+      { id: 'agarwood', en: 'Agarwood and Scent', vi: 'Trầm hương' },
+      { id: 'boutiques', en: 'Boutiques', vi: 'Cửa hàng & Tổ hợp' }
+    ],
+    art: [
+      { id: 'all', en: 'All art and heritage', vi: 'Tất cả nghệ thuật' },
+      { id: 'heritage', en: 'Cham and Heritage', vi: 'Di sản & Cổ tự' },
+      { id: 'galleries', en: 'Galleries', vi: 'Phòng trưng bày' },
+      { id: 'museums', en: 'Museums', vi: 'Bảo tàng' }
+    ]
+  },
+  places: [
+    {
+      id: 'livin',
+      category: 'dining',
+      subcategory: 'western',
+      lat: 12.2403,
+      lng: 109.1922,
+      priceTier: '$$',
+      address: '5A+B Ngo Thoi Nhiem, Tan Lap',
+      images: [
+        'assets/places/dining/livin-2.jpg',
+        'assets/places/dining/livin-3.jpeg',
+        'assets/places/dining/livin-4.jpg',
+        'assets/places/dining/livin-1.jpeg'
+      ],
+      tags: { en: ['American BBQ', 'Smokehouse', 'Craft Beer'], vi: ['BBQ Mỹ', 'Thịt xông khói', 'Bia thủ công'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=LIVIN+Barbecue+Steakhouse+5A+Ngo+Thoi+Nhiem+Nha+Trang',
+        website: 'https://livin.vn',
+        facebook: 'https://www.facebook.com/livincollective',
+        instagram: 'https://www.instagram.com/livin.nhatrang',
+        phone: '+84 258 351 0889',
+        zalo: 'https://zalo.me/842583510889',
+        whatsapp: 'https://wa.me/842583510889'
+      },
+      name: { en: 'LIVIN Barbecue & Steakhouse', vi: 'Nhà hàng LIVIN Barbecue & Steakhouse' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: '16:00 to 23:00', vi: '16:00 đến 23:00' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Casual barbecue and steakhouse rooted in American smokehouse traditions, balancing classic wood-fired cuts with contemporary plates.',
+        vi: 'Nhà hàng nướng và bít tết mang tinh thần BBQ Mỹ truyền thống, kết hợp hài hòa giữa kỹ thuật nướng cổ điển và phong cách ẩm thực đương đại.'
+      },
+      story: {
+        en: 'LIVIN Barbecue & Steakhouse brings low-and-slow American smokehouse craft to central Nha Trang. Meats are smoked over local hardwood until tender and paired with house-made sauces, crisp sides, and Vietnamese craft beer on tap. Set inside an open industrial dining room on Ngo Thoi Nhiem Street, it is an easy, lively stop for travelers craving hearty wood-fired cooking after a day on the water.',
+        vi: 'LIVIN Barbecue & Steakhouse mang tinh thần ẩm thực nướng chậm kiểu Mỹ đến ngay trung tâm Tân Lập, Nha Trang. Các phần thịt bò, sườn và gà được hun khói chậm trên củi tự nhiên nhiều giờ liền, phục vụ cùng sốt pha chế riêng, món ăn kèm và bia thủ công Việt Nam. Không gian mở ấm cúng trên đường Ngô Thời Nhiệm rất thích hợp cho bữa tối thoải mái sau một ngày khám phá vịnh biển.'
+      },
+      note: {
+        en: 'Open from late afternoon into the night on Ngo Thoi Nhiem Street, well suited for unhurried group dinners.',
+        vi: 'Mở cửa từ chiều muộn đến tối tại đường Ngô Thời Nhiệm, rất thích hợp cho bữa tối quây quần.'
+      }
+    },
+    {
+      id: 'sailing-club',
+      category: 'dining',
+      subcategory: 'seafood',
+      lat: 12.2355,
+      lng: 109.1965,
+      priceTier: '$$$',
+      address: '72-74 Tran Phu, Loc Tho',
+      images: [
+        'assets/places/dining/sailing-2.jpg',
+        'assets/places/dining/sailing-3.jpg',
+        'assets/places/dining/sailing-4.jpg',
+        'assets/places/dining/sailing-1.jpeg'
+      ],
+      tags: { en: ['Beachfront', 'Seafood', 'Sunset'], vi: ['Sát biển', 'Hải sản', 'Hoàng hôn'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Sailing+Club+Nha+Trang+72+Tran+Phu',
+        website: 'https://sailingclubnhatrang.com',
+        facebook: 'https://www.facebook.com/sailingclubnhatrang',
+        instagram: 'https://www.instagram.com/sailingclubnhatrang',
+        phone: '+84 258 352 4628',
+        whatsapp: 'https://wa.me/842583524628'
+      },
+      name: { en: 'Sailing Club Nha Trang', vi: 'Sailing Club Nha Trang' },
+      neighborhood: { en: 'Tran Phu Beachfront', vi: 'Bờ biển Trần Phú' },
+      hours: { en: '08:00 to 23:30', vi: '08:00 đến 23:30' },
+      duration: { en: '2 hrs', vi: '2 giờ' },
+      summary: {
+        en: 'Open-air beachfront pavilion right on the sand for grilled bay seafood and late-afternoon drinks.',
+        vi: 'Không gian ẩm thực mở ngay trên bãi cát Trần Phú với hải sản nướng vịnh và đồ uống ngắm hoàng hôn.'
+      },
+      story: {
+        en: 'Standing directly on the sand along Tran Phu promenade since 1994, Sailing Club is one of Nha Trang most recognizable seaside gathering places. By day, louvered timber roofs shade relaxed lunches of Vietnamese coastal dishes, Mediterranean salads, and wood-fired pizzas. As dusk settles over the bay, lanterns glow across the beachfront loungers and the kitchen turns to grilled local seafood and evening cocktails.',
+        vi: 'Tọa lạc trực tiếp trên bãi cát dọc đường Trần Phú từ năm 1994, Sailing Club là điểm hẹn ven biển biểu tượng của Nha Trang. Ban ngày, không gian mái gỗ thoáng đãng phục vụ bữa trưa nhẹ nhàng với hải sản địa phương, salad Địa Trung Hải và pizza lò củi. Khi hoàng hôn buông xuống vịnh, ánh đèn ấm áp trên bãi biển cùng đồ uống mát lạnh mang đến nhịp điệu nghỉ dưỡng trọn vẹn.'
+      },
+      note: {
+        en: 'Arrive around 17:00 for the calmest light across the bay and sea-breeze seating.',
+        vi: 'Ghé khoảng 17:00 để đón ánh chiều dịu nhất trên vịnh và chọn bàn sát biển.'
+      }
+    },
+    {
+      id: 'lac-canh',
+      category: 'dining',
+      subcategory: 'vietnamese',
+      lat: 12.2485,
+      lng: 109.1912,
+      priceTier: '$$',
+      address: '77 Nguyen Binh Khiem, Xuong Huan',
+      name: { en: 'Lac Canh Grilled Beef', vi: 'Bò Nướng Lạc Cảnh' },
+      neighborhood: { en: 'Xuong Huan', vi: 'Xương Huân' },
+      hours: { en: '10:30 to 22:00', vi: '10:30 đến 22:00' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Long-standing Nha Trang institution known for honey-marinated beef grilled over tabletop charcoal.',
+        vi: 'Quán ăn lâu đời tại Nha Trang nổi tiếng với món bò ướp mật ong nướng trực tiếp trên bếp than hồng.'
+      },
+      note: {
+        en: 'Pair the beef cubes with toasted sesame bread and salt-lime-chili dipping sauce.',
+        vi: 'Thưởng thức thịt bò nướng cùng bánh mì mè giòn và muối ớt chanh xanh đặc trưng.'
+      }
+    },
+    {
+      id: 'lola',
+      category: 'dining',
+      subcategory: 'western',
+      lat: 12.2405,
+      lng: 109.1924,
+      priceTier: '$$',
+      address: '1st Floor, 5A+B Ngo Thoi Nhiem, Tan Lap',
+      images: [
+        'assets/places/dining/lola-2.jpg',
+        'assets/places/dining/lola-3.jpg',
+        'assets/places/dining/lola-4.jpg',
+        'assets/places/dining/lola-1.jpg'
+      ],
+      tags: { en: ['Spanish Tapas', 'Paella', 'Wine Bar'], vi: ['Tapas Tây Ban Nha', 'Paella', 'Rượu vang'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Lola+Taperia+5A+Ngo+Thoi+Nhiem+Nha+Trang',
+        facebook: 'https://www.facebook.com/lolataperia',
+        instagram: 'https://www.instagram.com/lolataperia.nt',
+        phone: '+84 258 351 0889',
+        zalo: 'https://zalo.me/842583510889',
+        whatsapp: 'https://wa.me/842583510889'
+      },
+      name: { en: 'Lola Taperia', vi: 'Nhà hàng Lola Tapería' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: '16:00 to 23:00', vi: '16:00 đến 23:00' },
+      duration: { en: '2 hrs', vi: '2 giờ' },
+      summary: {
+        en: 'Spanish-inspired dining room in central Nha Trang celebrating tapas, paella, and wine through both traditional flavors and bold creations.',
+        vi: 'Không gian ẩm thực Tây Ban Nha ngay trung tâm Nha Trang phục vụ tapas, cơm paella và rượu vang với hương vị truyền thống kết hợp sáng tạo.'
+      },
+      story: {
+        en: 'Tucked on the first floor above Ngo Thoi Nhiem Street, Lola Taperia is a warm Spanish wine bar built around the joy of shared plates. The menu balances classic Iberian tapas, saffron-scented seafood paella, and curated Spanish wines with playful modern touches using fresh coastal produce. Settle in at the bar or a corner table for an unhurried evening of small plates and conversation.',
+        vi: 'Ẩn mình tại lầu 1 trên con phố Ngô Thời Nhiệm, Lola Tapería là không gian tapas và rượu vang Tây Ban Nha ấm cúng dành cho những bữa tối chia sẻ. Thực đơn hòa quyện giữa tapas truyền thống, cơm paella hải sản thơm nghệ tây và danh mục rượu vang Tây Ban Nha tuyển chọn, kết hợp nguyên liệu biển tươi ngon của Nha Trang.'
+      },
+      note: {
+        en: 'Located on the first floor at 5A+B Ngo Thoi Nhiem; ideal for sharing tapas and a bottle of Spanish wine.',
+        vi: 'Tọa lạc tại lầu 1 số 5A+B Ngô Thời Nhiệm, lý tưởng cho buổi tối chia sẻ tapas cùng rượu vang.'
+      }
+    },
+    {
+      id: 'barrique',
+      category: 'dining',
+      subcategory: 'western',
+      lat: 12.2378,
+      lng: 109.1905,
+      priceTier: '$$',
+      address: '75B Le Dai Hanh, Tan Lap',
+      images: [
+        'assets/places/dining/barrique-2.jpg',
+        'assets/places/dining/barrique-3.jpg',
+        'assets/places/dining/barrique-4.jpg',
+        'assets/places/dining/barrique.jpg'
+      ],
+      tags: { en: ['French Bistro', 'Wine Cellar', 'Lunch and Dinner'], vi: ['Bistro Pháp', 'Hầm vang', 'Trưa và Tối'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Barrique+75B+Le+Dai+Hanh+Nha+Trang',
+        facebook: 'https://www.facebook.com/barriquenhatrang',
+        instagram: 'https://www.instagram.com/barriquenhatrang'
+      },
+      name: { en: 'Barrique Nha Trang', vi: 'Nhà hàng Barrique' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: '11:30 to 14:30, 17:30 to 23:00', vi: '11:30 đến 14:30, 17:30 đến 23:00' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'French conviviality, finely done: intimate bistro cooking and thoughtful wine pairings in a quiet Tan Lap corner.',
+        vi: 'Tinh thần ẩm thực Pháp ấm cúng và tinh tế, phục vụ bữa trưa và bữa tối cùng danh mục rượu vang tuyển chọn tại Tân Lập.'
+      },
+      story: {
+        en: 'Barrique Nha Trang brings understated French bistro hospitality to a tree-lined stretch of Le Dai Hanh Street. Whether you stop in for a unhurried midday set lunch or a candlelit dinner, the kitchen focuses on honest seasonal sauces, well-sourced cuts, and an approachable cellar of Old and New World wines.',
+        vi: 'Barrique Nha Trang mang tinh thần bistro Pháp thanh lịch đến góc phố rợp bóng cây trên đường Lê Đại Hành. Dù ghé thưởng thức bữa trưa nhẹ nhàng hay bữa tối dưới ánh đèn ấm, nhà bếp chú trọng vào kỹ thuật nấu chuẩn mực, nước sốt tinh tế và danh mục rượu vang dễ thưởng thức.'
+      },
+      note: {
+        en: 'Open for both midday lunch (11:30 to 14:30) and evening dinner service (17:30 to 23:00).',
+        vi: 'Phục vụ cả bữa trưa (11:30 đến 14:30) và bữa tối (17:30 đến 23:00).'
+      }
+    },
+    {
+      id: 'ye',
+      category: 'dining',
+      subcategory: 'seafood',
+      lat: 12.2905,
+      lng: 109.2044,
+      priceTier: '$',
+      address: '87 Pho Duc Chinh, Vinh Hoa',
+      images: [
+        'assets/places/dining/ye-2.jpg',
+        'assets/places/dining/ye-3.jpg',
+        'assets/places/dining/ye-1.jpg'
+      ],
+      tags: { en: ['Coastal Fire', 'Natural Wine', 'North Bay'], vi: ['Bếp lửa ven biển', 'Rượu vang', 'Bắc Nha Trang'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=YE+Coastal+House+87+Pho+Duc+Chinh+Nha+Trang',
+        instagram: 'https://www.instagram.com/yecoastalhouse',
+        facebook: 'https://www.facebook.com/yecoastalhouse'
+      },
+      name: { en: 'YE Coastal House Restaurant', vi: 'Nhà hàng YÉ Coastal House' },
+      neighborhood: { en: 'North Nha Trang (Vinh Hoa)', vi: 'Bắc Nha Trang (Vĩnh Hòa)' },
+      hours: { en: 'Wed to Sun, 14:00 to 22:00', vi: 'Thứ 4 đến Chủ Nhật, 14:00 đến 22:00' },
+      duration: { en: '2 hrs', vi: '2 giờ' },
+      summary: {
+        en: 'Northern Nha Trang dining house pairing carefully selected wines with fire-driven coastal cuisine made from local ingredients.',
+        vi: 'Nhà hàng phía Bắc Nha Trang kết hợp rượu vang tuyển chọn cùng ẩm thực biển nướng lửa từ nguyên liệu địa phương và cảm hứng quốc tế.'
+      },
+      story: {
+        en: 'Set away from the bustle of central Tran Phu in the breezy Vinh Hoa neighborhood, YE Coastal House is an intimate destination for fire-driven cooking and thoughtful bottles. Local day-boat catch and market herbs meet global culinary influences over open embers, best enjoyed slowly from late afternoon into the evening.',
+        vi: 'Nằm tách biệt khỏi sự ồn ào của trung tâm Trần Phú tại khu vực Vĩnh Hòa lộng gió, YÉ Coastal House là điểm hẹn tinh tế dành cho những ai yêu ẩm thực bếp lửa và rượu vang tuyển chọn. Hải sản đánh bắt trong ngày cùng thảo mộc bản địa được chế biến trên than hồng theo cảm hứng ẩm thực thế giới.'
+      },
+      note: {
+        en: 'Open Wednesday through Sunday from 14:00; a calm coastal destination just north of Po Nagar Towers.',
+        vi: 'Mở cửa từ Thứ 4 đến Chủ Nhật (từ 14:00), rất tiện kết hợp sau khi ghé Tháp Bà Ponagar.'
+      }
+    },
+    {
+      id: 'dam-market',
+      category: 'shopping',
+      subcategory: 'markets',
+      lat: 12.2562,
+      lng: 109.1917,
+      priceTier: '$',
+      address: 'Ben Cho, Van Thanh',
+      name: { en: 'Dam Market', vi: 'Chợ Đầm Nha Trang' },
+      neighborhood: { en: 'Van Thanh', vi: 'Vạn Thạnh' },
+      hours: { en: '06:00 to 18:00', vi: '06:00 đến 18:00' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Nha Trang landmark market hall offering woven rattan baskets, linen garments, spices, and dried coastal delicacies.',
+        vi: 'Khu chợ biểu tượng của Nha Trang bày bán mây tre đan, trang phục linen, gia vị và đặc sản biển khô.'
+      },
+      note: {
+        en: 'Visit in the morning for the liveliest produce stalls and cooler walkways around the historic hall.',
+        vi: 'Nên đi buổi sáng để cảm nhận không khí chợ nhộn nhịp và mát mẻ quanh khu nhà tròn cổ điển.'
+      }
+    },
+    {
+      id: 'xq-silk',
+      category: 'shopping',
+      subcategory: 'silk-craft',
+      lat: 12.2371,
+      lng: 109.1962,
+      priceTier: '$$$',
+      address: '64 Tran Phu, Loc Tho',
+      name: { en: 'XQ Silk Embroidery Atelier', vi: 'XQ Sử Quán Thêu Tay' },
+      neighborhood: { en: 'Tran Phu', vi: 'Trần Phú' },
+      hours: { en: '08:00 to 21:00', vi: '08:00 đến 21:00' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Quiet silk hand-embroidery workshop and gallery where artisans stitch coastal scenes and fine textiles.',
+        vi: 'Không gian trưng bày và xưởng thêu tay lụa tơ tằm tinh xảo với các tác phẩm phong cảnh biển Việt Nam.'
+      },
+      note: {
+        en: 'Watch artisans working at wooden frames in the inner courtyard; smaller embroidered scarves travel easily.',
+        vi: 'Bạn có thể quan sát nghệ nhân thêu trực tiếp tại sân trong và chọn khăn lụa thêu làm quà tinh tế.'
+      }
+    },
+    {
+      id: 'agarwood-house',
+      category: 'shopping',
+      subcategory: 'agarwood',
+      lat: 12.2449,
+      lng: 109.1960,
+      priceTier: '$$',
+      address: '2/4 Square, Tran Phu, Loc Tho',
+      name: { en: 'Khanh Hoa Agarwood House', vi: 'Không gian Trầm Hương Khánh Hòa' },
+      neighborhood: { en: '2/4 Square', vi: 'Quảng trường 2/4' },
+      hours: { en: '08:30 to 21:30', vi: '08:30 đến 21:30' },
+      duration: { en: '45 mins', vi: '45 phút' },
+      summary: {
+        en: 'Curated showcase of native Khanh Hoa agarwood incense cones, carved wood beads, and botanical oils.',
+        vi: 'Nơi giới thiệu trầm hương đặc sản Khánh Hòa với nhang trầm, vòng tay gỗ mộc và tinh dầu tự nhiên.'
+      },
+      note: {
+        en: 'Ask to sample the subtle raw-wood incense notes that Khanh Hoa province has harvested for centuries.',
+        vi: 'Hãy thử cảm nhận hương trầm mộc dịu nhẹ đặc trưng lâu đời của vùng đất Khánh Hòa.'
+      }
+    },
+    {
+      id: 'nha-trang-center',
+      category: 'shopping',
+      subcategory: 'boutiques',
+      lat: 12.2494,
+      lng: 109.1955,
+      priceTier: '$$',
+      address: '20 Tran Phu, Loc Tho',
+      name: { en: 'Nha Trang Center Promenade', vi: 'Tổ hợp Mua sắm Nha Trang Center' },
+      neighborhood: { en: 'North Tran Phu', vi: 'Bắc Trần Phú' },
+      hours: { en: '09:00 to 22:00', vi: '09:00 đến 22:00' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Contemporary seaside shopping gallery carrying resortwear, Vietnamese ceramics, and everyday coastal essentials.',
+        vi: 'Không gian mua sắm ven biển hiện đại với thời trang nghỉ dưỡng, gốm sứ Việt và đồ dùng du lịch biển.'
+      },
+      note: {
+        en: 'Convenient midday shelter from the tropical sun with direct access back to the beach promenade.',
+        vi: 'Điểm dừng chân mát mẻ vào buổi trưa nắng gắt, nằm ngay sát tuyến dạo bộ ven biển.'
+      }
+    },
+    {
+      id: 'xom-moi-market',
+      category: 'shopping',
+      subcategory: 'markets',
+      lat: 12.2426,
+      lng: 109.1879,
+      priceTier: '$',
+      address: '49 Ngo Gia Tu, Tan Lap',
+      name: { en: 'Xom Moi Neighborhood Market', vi: 'Chợ Xóm Mới' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: '05:30 to 17:30', vi: '05:30 đến 17:30' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Everyday local market woven into quiet residential lanes, abundant in tropical fruit, ceramics, and handwoven totes.',
+        vi: 'Khu chợ dân sinh mộc mạc giữa các con phố nhỏ, phong phú trái cây nhiệt đới, đồ gốm và giỏ đan tay.'
+      },
+      note: {
+        en: 'Less hurried than Dam Market and wonderful for photographing daily coastal life in morning light.',
+        vi: 'Nhịp sống chậm rãi hơn Chợ Đầm, rất đẹp để dạo bước và ghi lại sinh hoạt địa phương buổi sớm.'
+      }
+    },
+    {
+      id: 'po-nagar',
+      category: 'art',
+      subcategory: 'heritage',
+      lat: 12.2654,
+      lng: 109.1955,
+      priceTier: '$',
+      address: '61 Hai Thang Tu, Vinh Phuoc',
+      name: { en: 'Po Nagar Cham Towers', vi: 'Tháp Bà Ponagar' },
+      neighborhood: { en: 'Cai River Estuary', vi: 'Cửa sông Cái' },
+      hours: { en: '06:00 to 17:30', vi: '06:00 đến 17:30' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Eighth-century terracotta brick Cham sanctuary rising above the Cai River with carved sandstone lintels.',
+        vi: 'Quần thể tháp Chăm gạch nung từ thế kỷ VIII tọa lạc trên đồi nhìn ra cửa sông Cái với điêu khắc đá sa thạch.'
+      },
+      note: {
+        en: 'Arrive before 08:30 or after 15:30 for warm angled light on the terracotta brick and quiet terraces.',
+        vi: 'Nên đến trước 08:30 hoặc sau 15:30 để ngắm nắng xiên trên tường gạch đỏ cổ kính và tránh đông.'
+      }
+    },
+    {
+      id: 'long-thanh-gallery',
+      category: 'art',
+      subcategory: 'galleries',
+      lat: 12.2530,
+      lng: 109.1915,
+      priceTier: 'Free',
+      address: '126 Hoang Van Thu, Phuong Sai',
+      name: { en: 'Long Thanh Art Gallery', vi: 'Phòng Tranh Ảnh Nghệ Thuật Long Thành' },
+      neighborhood: { en: 'Phuong Sai', vi: 'Phương Sài' },
+      hours: { en: '08:00 to 17:30', vi: '08:00 đến 17:30' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Intimate fine-art studio dedicated to monochrome silver-gelatin photography of Vietnam coastal life.',
+        vi: 'Phòng trưng bày nghệ thuật nổi tiếng với các tác phẩm ảnh đen trắng in rọi thủ công về đời sống Việt Nam.'
+      },
+      note: {
+        en: 'Quiet, contemplative gallery space; original signed prints can be wrapped for safe travel.',
+        vi: 'Không gian tĩnh lặng giàu cảm xúc; các bản in nghệ thuật có chữ ký được đóng gói gọn cho hành lý.'
+      }
+    },
+    {
+      id: 'yersin-museum',
+      category: 'art',
+      subcategory: 'museums',
+      lat: 12.2504,
+      lng: 109.1953,
+      priceTier: '$',
+      address: '10 Tran Phu, Xuong Huan',
+      name: { en: 'Alexandre Yersin Museum', vi: 'Bảo tàng A. Yersin' },
+      neighborhood: { en: 'Xuong Huan', vi: 'Xương Huân' },
+      hours: { en: '08:00 to 11:30, 14:00 to 16:30', vi: '08:00 đến 11:30, 14:00 đến 16:30' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Preserved study, astronomical instruments, and personal library of Dr. Alexandre Yersin at the Pasteur Institute.',
+        vi: 'Không gian lưu giữ thư viện, kính thiên văn và hiện vật nghiên cứu của bác sĩ Alexandre Yersin tại Viện Pasteur.'
+      },
+      note: {
+        en: 'Closed on Sundays and midday lunch hours; check the 19th-century coastal notebooks in the center case.',
+        vi: 'Đóng cửa Chủ Nhật và giờ nghỉ trưa; đừng bỏ qua những cuốn sổ tay ghi chép vùng biển thế kỷ 19.'
+      }
+    },
+    {
+      id: 'oceanographic-museum',
+      category: 'art',
+      subcategory: 'museums',
+      lat: 12.2078,
+      lng: 109.2145,
+      priceTier: '$',
+      address: '1 Cau Da, Vinh Nguyen',
+      name: { en: 'National Oceanographic Museum', vi: 'Viện Hải Dương Học' },
+      neighborhood: { en: 'Cau Da', vi: 'Cầu Đá' },
+      hours: { en: '06:00 to 18:00', vi: '06:00 đến 18:00' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Historic 1922 French-colonial marine institute displaying living coral reefs and natural history archives.',
+        vi: 'Viện nghiên cứu biển thành lập từ năm 1922 với kiến trúc Pháp cổ, khu san hô sống và kho mẫu vật tự nhiên.'
+      },
+      note: {
+        en: 'Combine this southern headland visit with a slow seaside lunch at nearby Ana Beach House.',
+        vi: 'Rất thuận tiện kết hợp tham quan khu Cầu Đá cùng bữa trưa ven biển tại Ana Beach House gần đó.'
+      }
+    },
+    {
+      id: 'long-son-pagoda',
+      category: 'art',
+      subcategory: 'heritage',
+      lat: 12.2509,
+      lng: 109.1806,
+      priceTier: 'Free',
+      address: '22 Duong 23 Thang 10, Phuong Son',
+      name: { en: 'Long Son Pagoda', vi: 'Chùa Long Sơn' },
+      neighborhood: { en: 'Trai Thuy Hill', vi: 'Đồi Trại Thủy' },
+      hours: { en: '07:00 to 17:30', vi: '07:00 đến 17:30' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Hillside Buddhist sanctuary with mosaic-inlaid roofs and a serene white seated Buddha looking across Nha Trang.',
+        vi: 'Ngôi cổ tự thanh tịnh trên sườn đồi Trại Thủy với mái khảm sành sứ và tượng Kim Thân Phật Tổ nhìn toàn cảnh phố biển.'
+      },
+      note: {
+        en: 'Dress modestly for the sanctuary halls and climb the shaded stone steps slowly for panoramic bay views.',
+        vi: 'Mặc trang phục lịch sự khi vào chánh điện và thong thả bước theo bậc đá rợp bóng cây lên đỉnh đồi.'
+      }
+    }
+  ],
+
+  curatedRoutes: [
+    {
+      id: 'coastal-walk',
+      title: { en: 'Coastal Promenade and Craft', vi: 'Dạo biển Trần Phú và Thủ công' },
+      summary: {
+        en: 'A gentle full-day arc from silk embroidery and Yersin archives to sunset on the sand and wood-fired dinner.',
+        vi: 'Hành trình thư thái trọn ngày từ xưởng thêu lụa, bảo tàng Yersin đến hoàng hôn trên bãi cát và bữa tối nướng than.'
+      },
+      stops: ['xq-silk', 'yersin-museum', 'agarwood-house', 'sailing-club', 'livin']
+    },
+    {
+      id: 'old-quarter',
+      title: { en: 'Old Quarter Flavors and Photography', vi: 'Phố cũ, Ẩm thực và Nhiếp ảnh' },
+      summary: {
+        en: 'Explore morning markets, monochrome fine-art prints, French bistro lunch, and historic charcoal-grilled beef.',
+        vi: 'Khám phá chợ sớm Xóm Mới, ảnh đen trắng nghệ thuật, bữa trưa kiểu Pháp tại Barrique và bò nướng Lạc Cảnh.'
+      },
+      stops: ['xom-moi-market', 'long-thanh-gallery', 'dam-market', 'barrique', 'lac-canh']
+    },
+    {
+      id: 'heritage-bay',
+      title: { en: 'Cham Heritage to Northern Coast', vi: 'Di sản Chăm đến Bờ biển Bắc' },
+      summary: {
+        en: 'Begin with morning light at Po Nagar Towers, pause at Long Son hill, and finish with wine and coastal plates in Vinh Hoa.',
+        vi: 'Đón nắng sớm tại Tháp Bà Ponagar, dừng chân nơi chùa Long Sơn và khép lại bằng ẩm thực biển nướng lửa tại Vĩnh Hòa.'
+      },
+      stops: ['long-son-pagoda', 'po-nagar', 'ye']
+    }
+  ],
+
+  /* Structured opening schedules (Vietnam UTC+7) and suggested visit durations in minutes */
+  schedules: {
+    livin: { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[16 * 60, 23 * 60]], durationMins: 90 },
+    'sailing-club': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 23 * 60 + 30]], durationMins: 120 },
+    'lac-canh': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[10 * 60 + 30, 22 * 60]], durationMins: 90 },
+    lola: { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[16 * 60, 23 * 60]], durationMins: 120 },
+    barrique: { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[11 * 60 + 30, 14 * 60 + 30], [17 * 60 + 30, 23 * 60]], durationMins: 90 },
+    ye: { days: [0, 3, 4, 5, 6], ranges: [[14 * 60, 22 * 60]], durationMins: 120 },
+    'dam-market': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[6 * 60, 18 * 60]], durationMins: 90 },
+    'xq-silk': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 21 * 60]], durationMins: 60 },
+    'agarwood-house': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60 + 30, 21 * 60 + 30]], durationMins: 45 },
+    'nha-trang-center': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[9 * 60, 22 * 60]], durationMins: 60 },
+    'xom-moi-market': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[5 * 60 + 30, 17 * 60 + 30]], durationMins: 60 },
+    'po-nagar': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[6 * 60, 17 * 60 + 30]], durationMins: 90 },
+    'long-thanh-gallery': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 17 * 60 + 30]], durationMins: 60 },
+    'yersin-museum': { days: [1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 11 * 60 + 30], [14 * 60, 16 * 60 + 30]], durationMins: 60 },
+    'oceanographic-museum': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[6 * 60, 18 * 60]], durationMins: 90 },
+    'long-son-pagoda': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[7 * 60, 17 * 60 + 30]], durationMins: 60 }
+  }
+};
+
+window.TRANSLATIONS = {
+  en: {
+    brand: 'Nha Trang Journal',
+    navGuide: 'Chapters',
+    navPlanner: 'City Map',
+    navWalks: 'Walks',
+    navNotes: 'Notes',
+    navMyMap: 'My Map',
+    heroTitle: 'A quiet field guide to Nha Trang.',
+    heroLede: 'Curated dining, local craft, and coastal art, ready to pin onto your own sightseeing map.',
+    heroCtaPrimary: 'Build your map',
+    heroCtaSecondary: 'Browse places',
+    chaptersTitle: 'Three ways to read the bay.',
+    chaptersIntro: 'Nha Trang rewards a slower pace. Between morning markets and late-afternoon sea light, the city opens through its tables, workshops, and living heritage.',
+    chapDiningTitle: 'Coastal Dining',
+    chapDiningDesc: 'From terracotta-pan street cakes and historic charcoal grills to open-air pavilions along Tran Phu.',
+    chapDiningAction: 'Filter dining',
+    chapShoppingTitle: 'Craft and Markets',
+    chapShoppingDesc: 'Hand-embroidered silk ateliers, native Khanh Hoa agarwood, and airy modernist market halls.',
+    chapShoppingAction: 'Filter shopping',
+    chapArtTitle: 'Art and Heritage',
+    chapArtDesc: 'Eighth-century Cham brickwork, monochrome silver-gelatin photography, and coastal scientific archives.',
+    chapArtAction: 'Filter art',
+    plannerTitle: 'The City Index and Your Map',
+    plannerLead: 'Select places from the index or directly on the map to assemble your personal day-by-day Nha Trang itinerary.',
+    filterAll: 'All places',
+    filterDining: 'Dining',
+    filterShopping: 'Shopping',
+    filterArt: 'Art and Heritage',
+    searchPlaceholder: 'Search places or neighborhoods...',
+    addToMap: 'Add to map',
+    inMyMap: 'Saved',
+    viewDetails: 'Details',
+    myMapOpen: 'Open My Map',
+    myMapHeading: 'Your Nha Trang Map',
+    myMapSub: 'Organize saved places by day, view your live route on the map, or open turn-by-turn directions.',
+    dayLabel: 'Day',
+    addDay: 'Add day',
+    emptyDay: 'No stops saved for this day yet. Choose places from the index or load a curated walk below.',
+    openGmaps: 'Open route in Google Maps',
+    copyShareLink: 'Copy shareable link',
+    linkCopied: 'Share link copied',
+    printPlan: 'Print itinerary',
+    clearMap: 'Clear all',
+    showRouteOnMap: 'Showing active day route on map',
+    moveUp: 'Move up',
+    moveDown: 'Move down',
+    removeStop: 'Remove',
+    walksTitle: 'Ready-made neighborhood walks.',
+    walksLead: 'Prefer a starting point? Load any curated route directly into your personal map and customize the stops.',
+    loadWalk: 'Load into My Map',
+    stopsUnit: 'stops',
+    notesTitle: 'Field notes for visiting.',
+    noteSeasonTitle: 'Best coastal light',
+    noteSeasonBody: 'January through August brings calm turquoise water and dry breezes. Mornings before 09:00 and late afternoons after 16:00 offer the gentlest light for walking.',
+    noteMoveTitle: 'Moving between neighborhoods',
+    noteMoveBody: 'Central Loc Tho, Tan Lap, and Tran Phu are walkable on foot. For Po Nagar Towers or Cau Da headland, local taxis and ride-hailing take ten to fifteen minutes.',
+    noteShareTitle: 'Carry your map offline',
+    noteShareBody: 'Your selections save automatically in this browser. Use the share link to send your itinerary to travel companions or open each day directly in Google Maps.',
+    closingTitle: 'Ready to walk the city at your own rhythm?',
+    closingCta: 'Review your map',
+    footerTagline: 'An independent editorial guide to dining, craft, and art in Nha Trang, Khanh Hoa.',
+    footerNavTitle: 'Explore',
+    footerInfoTitle: 'Your Plan',
+    footerReset: 'Reset saved map',
+    modalClose: 'Close',
+    modalAddress: 'Address',
+    modalHours: 'Hours',
+    modalDuration: 'Suggested stay',
+    modalNote: 'Editorial note',
+    modalAssignDay: 'Assign to day',
+    catDining: 'Dining',
+    catShopping: 'Shopping',
+    catArt: 'Art and Heritage',
+    resultsCount: 'places shown',
+    noResults: 'No places match that filter. Try clearing the search box.',
+    routeLoadedToast: 'Loaded into Day',
+    openWebApp: 'Open Web App',
+    appBackHome: 'Magazine',
+    appTabExplore: 'Explore',
+    appTabMap: 'Map',
+    appTabTrip: 'My Trip',
+    appInstall: 'Install App',
+    appOfflineReady: 'Offline ready',
+    appOfflineMode: 'Offline mode',
+    filterOpenNow: 'Open now',
+    filterPriceAll: 'Any price',
+    filterAreaAll: 'All areas',
+    sortCurated: 'Curated order',
+    sortNearest: 'Nearest first',
+    nearMeBtn: 'Near me',
+    nearMeLocating: 'Locating...',
+    nearMeDenied: 'Enable location access to see distances',
+    statusOpen: 'Open now',
+    statusClosed: 'Closed now',
+    kmAway: 'km away',
+    tripSummaryStops: 'stops',
+    tripSummaryTime: 'est. time',
+    tripSummaryDist: 'route',
+    tripLoadPreset: 'Load a curated walk...',
+    slotAny: 'Flexible time',
+    slotMorning: 'Morning',
+    slotLunch: 'Lunch',
+    slotAfternoon: 'Afternoon',
+    slotEvening: 'Evening',
+    personalNotePlaceholder: 'Add a personal note (e.g. reserve table at 18:30)...',
+    dragHint: 'Drag stops or use arrows to reorder your route.',
+    viewCollection: 'Collection',
+    viewMapIndex: 'Map and Index',
+    connectHeading: 'Connect and visit',
+    linkGoogleRating: 'Google Reviews',
+    linkWebsite: 'Website',
+    linkFacebook: 'Facebook',
+    linkInstagram: 'Instagram',
+    linkPhone: 'Call',
+    linkZalo: 'Zalo',
+    linkWhatsapp: 'WhatsApp',
+    readStory: 'Read story',
+    navHome: 'Home',
+    navDining: 'Dining',
+    navShopping: 'Shopping',
+    navArt: 'Art',
+    navMap: 'City Map',
+    navTrip: 'My Trip',
+    backToList: 'Back to',
+    viewOnMap: 'View on City Map',
+    exploreDiningCta: 'Explore dining'
+  },
+  vi: {
+    brand: 'Nha Trang Journal',
+    navGuide: 'Chuyên mục',
+    navPlanner: 'Bản đồ',
+    navWalks: 'Tuyến dạo',
+    navNotes: 'Ghi chú',
+    navMyMap: 'Bản đồ của tôi',
+    heroTitle: 'Cẩm nang tinh gọn khám phá Nha Trang.',
+    heroLede: 'Tuyển chọn nhà hàng, không gian mua sắm và nghệ thuật ven vịnh, để bạn tự tạo bản đồ tham quan của riêng mình.',
+    heroCtaPrimary: 'Tạo bản đồ riêng',
+    heroCtaSecondary: 'Xem địa điểm',
+    chaptersTitle: 'Ba lát cắt của thành phố biển.',
+    chaptersIntro: 'Nha Trang đẹp nhất khi đi chậm lại. Giữa những phiên chợ sớm và ánh nắng chiều trên vịnh, thành phố hiện lên qua bàn ăn, xưởng thủ công và di sản.',
+    chapDiningTitle: 'Ẩm thực và Nhà hàng',
+    chapDiningDesc: 'Từ bánh căn khuôn đất, bò nướng than hồng lâu đời đến những không gian ẩm thực mở dọc bờ biển Trần Phú.',
+    chapDiningAction: 'Xem nhà hàng',
+    chapShoppingTitle: 'Mua sắm và Thủ công',
+    chapShoppingDesc: 'Xưởng thêu tay lụa tơ tằm, trầm hương đặc sản Khánh Hòa và những khu chợ địa phương giàu bản sắc.',
+    chapShoppingAction: 'Xem mua sắm',
+    chapArtTitle: 'Nghệ thuật và Di sản',
+    chapArtDesc: 'Tháp Chăm gạch nung thế kỷ VIII, ảnh nghệ thuật đen trắng thủ công và các bảo tàng biển lịch sử.',
+    chapArtAction: 'Xem nghệ thuật',
+    plannerTitle: 'Danh mục địa điểm và Bản đồ của bạn',
+    plannerLead: 'Chọn địa điểm từ danh sách hoặc ghim trực tiếp trên bản đồ để sắp xếp lịch trình tham quan Nha Trang theo từng ngày.',
+    filterAll: 'Tất cả',
+    filterDining: 'Nhà hàng',
+    filterShopping: 'Mua sắm',
+    filterArt: 'Nghệ thuật',
+    searchPlaceholder: 'Tìm tên địa điểm hoặc khu vực...',
+    addToMap: 'Thêm vào bản đồ',
+    inMyMap: 'Đã lưu',
+    viewDetails: 'Chi tiết',
+    myMapOpen: 'Mở bản đồ của tôi',
+    myMapHeading: 'Bản đồ Nha Trang của bạn',
+    myMapSub: 'Sắp xếp điểm đến theo từng ngày, xem tuyến đường vẽ trực tiếp trên bản đồ hoặc mở chỉ đường Google Maps.',
+    dayLabel: 'Ngày',
+    addDay: 'Thêm ngày',
+    emptyDay: 'Chưa có điểm dừng nào cho ngày này. Hãy chọn từ danh mục hoặc nạp nhanh một tuyến gợi ý bên dưới.',
+    openGmaps: 'Mở tuyến trên Google Maps',
+    copyShareLink: 'Sao chép link chia sẻ',
+    linkCopied: 'Đã sao chép link',
+    printPlan: 'In lịch trình',
+    clearMap: 'Xóa tất cả',
+    showRouteOnMap: 'Đang hiển thị tuyến ngày đã chọn',
+    moveUp: 'Lên trên',
+    moveDown: 'Xuống dưới',
+    removeStop: 'Gỡ bỏ',
+    walksTitle: 'Tuyến dạo bộ gợi ý sẵn.',
+    walksLead: 'Muốn bắt đầu nhanh? Nạp ngay một hành trình gợi ý vào bản đồ cá nhân rồi tùy chỉnh theo sở thích của bạn.',
+    loadWalk: 'Nạp vào Bản đồ của tôi',
+    stopsUnit: 'điểm dừng',
+    notesTitle: 'Ghi chú thực tế cho chuyến đi.',
+    noteSeasonTitle: 'Thời điểm ánh sáng đẹp',
+    noteSeasonBody: 'Từ tháng 1 đến tháng 8 biển êm, nước trong và nắng ráo. Sáng trước 09:00 và chiều sau 16:00 là thời điểm dịu mát nhất để đi bộ khám phá.',
+    noteMoveTitle: 'Di chuyển giữa các khu vực',
+    noteMoveBody: 'Khu trung tâm Lộc Thọ, Tân Lập và đường Trần Phú rất tiện đi bộ. Đi Tháp Bà Ponagar hoặc Cầu Đá chỉ mất khoảng 10 đến 15 phút bằng taxi hoặc xe công nghệ.',
+    noteShareTitle: 'Lưu và chia sẻ lịch trình',
+    noteShareBody: 'Các điểm bạn chọn tự động lưu trên trình duyệt này. Dùng nút sao chép link để gửi bản đồ cho bạn đồng hành hoặc mở trực tiếp từng ngày trên Google Maps.',
+    closingTitle: 'Sẵn sàng khám phá phố biển theo nhịp điệu riêng?',
+    closingCta: 'Xem lại bản đồ của tôi',
+    footerTagline: 'Cẩm nang biên tập độc lập về ẩm thực, mua sắm thủ công và nghệ thuật tại Nha Trang, Khánh Hòa.',
+    footerNavTitle: 'Khám phá',
+    footerInfoTitle: 'Lịch trình',
+    footerReset: 'Đặt lại bản đồ đã lưu',
+    modalClose: 'Đóng',
+    modalAddress: 'Địa chỉ',
+    modalHours: 'Giờ mở cửa',
+    modalDuration: 'Thời gian gợi ý',
+    modalNote: 'Ghi chú biên tập',
+    modalAssignDay: 'Chọn ngày ghé thăm',
+    catDining: 'Nhà hàng',
+    catShopping: 'Mua sắm',
+    catArt: 'Nghệ thuật',
+    resultsCount: 'địa điểm hiển thị',
+    noResults: 'Không tìm thấy địa điểm phù hợp. Hãy thử xóa từ khóa tìm kiếm.',
+    routeLoadedToast: 'Đã nạp vào Ngày',
+    openWebApp: 'Mở Web App',
+    appBackHome: 'Tạp chí',
+    appTabExplore: 'Khám phá',
+    appTabMap: 'Bản đồ',
+    appTabTrip: 'Lịch trình',
+    appInstall: 'Cài ứng dụng',
+    appOfflineReady: 'Sẵn sàng offline',
+    appOfflineMode: 'Chế độ offline',
+    filterOpenNow: 'Đang mở cửa',
+    filterPriceAll: 'Mọi mức giá',
+    filterAreaAll: 'Mọi khu vực',
+    sortCurated: 'Thứ tự tuyển chọn',
+    sortNearest: 'Gần tôi nhất',
+    nearMeBtn: 'Gần tôi',
+    nearMeLocating: 'Đang định vị...',
+    nearMeDenied: 'Hãy bật quyền vị trí để xem khoảng cách',
+    statusOpen: 'Đang mở',
+    statusClosed: 'Đang đóng',
+    kmAway: 'km',
+    tripSummaryStops: 'điểm',
+    tripSummaryTime: 'dự kiến',
+    tripSummaryDist: 'quãng đường',
+    tripLoadPreset: 'Nạp tuyến gợi ý...',
+    slotAny: 'Linh hoạt',
+    slotMorning: 'Buổi sáng',
+    slotLunch: 'Buổi trưa',
+    slotAfternoon: 'Buổi chiều',
+    slotEvening: 'Buổi tối',
+    personalNotePlaceholder: 'Thêm ghi chú cá nhân (VD: đặt bàn lúc 18:30)...',
+    dragHint: 'Kéo thả hoặc dùng mũi tên để đổi thứ tự hành trình.',
+    viewCollection: 'Bộ sưu tập',
+    viewMapIndex: 'Bản đồ và Danh mục',
+    connectHeading: 'Liên hệ và Liên kết',
+    linkGoogleRating: 'Google Rating',
+    linkWebsite: 'Website',
+    linkFacebook: 'Facebook',
+    linkInstagram: 'Instagram',
+    linkPhone: 'Gọi điện',
+    linkZalo: 'Zalo',
+    linkWhatsapp: 'WhatsApp',
+    readStory: 'Xem bài viết',
+    navHome: 'Trang chủ',
+    navDining: 'Nhà hàng',
+    navShopping: 'Mua sắm',
+    navArt: 'Nghệ thuật',
+    navMap: 'Bản đồ',
+    navTrip: 'Lịch trình',
+    backToList: 'Quay lại',
+    viewOnMap: 'Xem trên bản đồ',
+    exploreDiningCta: 'Khám phá nhà hàng'
+  }
+};

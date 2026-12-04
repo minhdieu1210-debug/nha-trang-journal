@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nha Trang Journal | Dining, Shopping, Art and City Map</title>
+  <meta name="description" content="Editorial Nha Trang city portal and installable travel web app featuring Dining, Shopping, Art & Heritage collections, detailed articles, and personal day-by-day route mapping.">
+  <meta name="theme-color" content="#3f2d1d">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Persistent Fume-style Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#/home" class="brand-wordmark" data-i18n="brand">Nha Trang Journal</a>
+
+      <nav class="primary-nav" aria-label="Main sections">
+        <a href="#/home" class="nav-tab-link" data-nav="home" data-i18n="navHome">Home</a>
+        <a href="#/dining" class="nav-tab-link" data-nav="dining" data-i18n="navDining">Dining</a>
+        <a href="#/shopping" class="nav-tab-link" data-nav="shopping" data-i18n="navShopping">Shopping</a>
+        <a href="#/art" class="nav-tab-link" data-nav="art" data-i18n="navArt">Art</a>
+        <a href="#/map" class="nav-tab-link" data-nav="map" data-i18n="navMap">City Map</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="offline-pill" id="offline-pill" data-i18n="appOfflineReady">Offline ready</span>
+        <button type="button" class="install-btn" id="install-pwa-btn" hidden data-i18n="appInstall">Install App</button>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+        </div>
+        <a href="#/trip" class="nav-trip-btn" data-nav="trip">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 21s-7-5.686-7-11a7 7 0 1 1 14 0c0 5.314-7 11-7 11Z"/>
+            <circle cx="12" cy="10" r="2.5"/>
+          </svg>
+          <span class="nav-trip-label" data-i18n="navTrip">My Trip</span>
+          <span id="nav-trip-count">(0)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- VIEW 1: HOME -->
+    <section class="spa-view" id="view-home">
+      <div class="hero on-dark">
+        <div class="hero-media">
+          <img src="assets/hero-bay.jpg" alt="View from a serene stone pavilion overlooking Nha Trang Bay in late afternoon light" fetchpriority="high" decoding="async">
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 data-i18n="heroTitle">A quiet field guide to Nha Trang.</h1>
+            <p class="hero-lede" data-i18n="heroLede">Curated dining, local craft, and coastal art, ready to pin onto your own sightseeing map.</p>
+          </div>
+          <div class="hero-actions">
+            <a href="#/dining" class="btn-primary" data-i18n="exploreDiningCta">Explore dining</a>
+            <a href="#/map" class="btn-secondary" data-i18n="navMap">City Map</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-chapters">
+        <div class="container">
+          <div class="home-chapters-head">
+            <h2 data-i18n="chaptersTitle">Three ways to read the bay.</h2>
+            <p data-i18n="chaptersIntro">Nha Trang rewards a slower pace. Between morning markets and late-afternoon sea light, the city opens through its tables, workshops, and living heritage.</p>
+          </div>
+          <div class="chapters-grid">
+            <article class="chapter-card">
+              <a href="#/dining" class="chapter-card-media">
+                <img src="assets/chapter-dining.jpg" alt="Coastal Vietnamese dining table in natural light" loading="lazy" decoding="async">
+              </a>
+              <h3 data-i18n="chapDiningTitle">Coastal Dining</h3>
+              <p data-i18n="chapDiningDesc">From terracotta-pan street cakes and historic charcoal grills to open-air pavilions along Tran Phu.</p>
+              <a href="#/dining" class="chapter-card-link" data-i18n="navDining">Dining</a>
+            </article>
+            <article class="chapter-card">
+              <a href="#/shopping" class="chapter-card-media">
+                <img src="assets/chapter-shopping.jpg" alt="Vietnamese handwoven rattan, silk textile, and agarwood incense" loading="lazy" decoding="async">
+              </a>
+              <h3 data-i18n="chapShoppingTitle">Craft and Markets</h3>
+              <p data-i18n="chapShoppingDesc">Hand-embroidered silk ateliers, native Khanh Hoa agarwood, and airy modernist market halls.</p>
+              <a href="#/shopping" class="chapter-card-link" data-i18n="navShopping">Shopping</a>
+            </article>
+            <article class="chapter-card">
+              <a href="#/art" class="chapter-card-media">
+                <img src="assets/chapter-art.jpg" alt="Po Nagar Cham Towers bathed in warm afternoon sunlight" loading="lazy" decoding="async">
+              </a>
+              <h3 data-i18n="chapArtTitle">Art and Heritage</h3>
+              <p data-i18n="chapArtDesc">Eighth-century Cham brickwork, monochrome silver-gelatin photography, and coastal scientific archives.</p>
+              <a href="#/art" class="chapter-card-link" data-i18n="navArt">Art</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: COLLECTION (DINING / SHOPPING / ART) -->
+    <section class="spa-view view-offset collection-layout" id="view-collection" hidden>
+      <div class="container collection-shell">
+        <aside class="category-sidebar" aria-label="Subcategories">
+          <ul class="sidebar-menu" id="sidebar-subcategories"></ul>
+        </aside>
+
+        <div class="collection-main">
+          <div class="collection-header">
+            <div>
+              <h1 id="collection-title">Dining</h1>
+              <span class="collection-count" id="collection-count">0</span>
+            </div>
+            <div class="collection-tools">
+              <button type="button" class="chip-btn is-open-filter" id="col-open-now" aria-pressed="false" data-i18n="filterOpenNow">Open now</button>
+              <label for="col-search" class="sr-only" data-i18n="searchPlaceholder">Search</label>
+              <input type="search" id="col-search" class="collection-search" placeholder="Search places or neighborhoods...">
+            </div>
+          </div>
+
+          <div class="collection-grid" id="collection-grid" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: FULL-PAGE PLACE ARTICLE (#/place/<id>) -->
+    <section class="spa-view view-offset detail-view" id="view-detail" hidden>
+      <div class="container">
+        <div class="detail-breadcrumb">
+          <button type="button" class="back-link-btn" id="detail-back-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M19 12H5m6 6-6-6 6-6"/>
+            </svg>
+            <span id="detail-back-label">Back</span>
+          </button>
+        </div>
+
+        <article class="detail-grid" id="detail-article"></article>
+      </div>
+    </section>
+
+    <!-- VIEW 4: CITY MAP & MY TRIP WORKSPACE -->
+    <section class="spa-view workspace-view" id="view-workspace" data-mobile-ws="map" hidden>
+      <aside class="workspace-sidebar">
+        <!-- Map Explore Pane -->
+        <div class="ws-pane" id="ws-pane-map">
+          <div class="ws-controls">
+            <div class="ws-search-row">
+              <label for="ws-search" class="sr-only" data-i18n="searchPlaceholder">Search</label>
+              <input type="search" id="ws-search" class="ws-search-input" placeholder="Search places or neighborhoods...">
+              <button type="button" class="chip-btn" id="ws-gps-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3"/>
+                  <path d="M12 2v3m0 14v3M2 12h3m14 0h3"/>
+                </svg>
+                <span id="ws-gps-label" data-i18n="nearMeBtn">Near me</span>
+              </button>
+            </div>
+            <div class="ws-select-row">
+              <select id="ws-cat" class="compact-select" aria-label="Category">
+                <option value="all" data-i18n="filterAll">All places</option>
+                <option value="dining" data-i18n="filterDining">Dining</option>
+                <option value="shopping" data-i18n="filterShopping">Shopping</option>
+                <option value="art" data-i18n="filterArt">Art and Heritage</option>
+              </select>
+              <select id="ws-price" class="compact-select" aria-label="Price">
+                <option value="all" data-i18n="filterPriceAll">Any price</option>
+                <option value="Free">Free</option>
+                <option value="$">$</option>
+                <option value="$$">$$</option>
+                <option value="$$$">$$$</option>
+              </select>
+              <button type="button" class="chip-btn is-open-filter" id="ws-open-now" aria-pressed="false" data-i18n="filterOpenNow">Open now</button>
+            </div>
+            <div class="status-line" id="ws-gps-status" role="status" aria-live="polite"></div>
+          </div>
+          <div class="ws-scroll-list" id="ws-explore-list"></div>
+        </div>
+
+        <!-- My Trip Pane -->
+        <div class="ws-pane" id="ws-pane-trip" hidden>
+          <div class="ws-controls">
+            <div class="day-tabs-bar" id="trip-day-tabs" role="tablist" aria-label="Trip days"></div>
+            <div class="trip-metrics">
+              <div><span class="metric-val" id="metric-stops">0</span><span class="metric-lbl" data-i18n="tripSummaryStops">stops</span></div>
+              <div><span class="metric-val" id="metric-time">0 hrs</span><span class="metric-lbl" data-i18n="tripSummaryTime">est. time</span></div>
+              <div><span class="metric-val" id="metric-dist">0.0 km</span><span class="metric-lbl" data-i18n="tripSummaryDist">route</span></div>
+            </div>
+            <div class="ws-search-row">
+              <select id="preset-walk-select" class="compact-select" style="flex: 1 1 auto; min-height: 36px; font-size: var(--text-xs);" aria-label="Load curated walk"></select>
+              <button type="button" class="pin-btn" id="clear-trip-btn" data-i18n="clearMap">Clear all</button>
+            </div>
+          </div>
+
+          <div class="ws-scroll-list" id="trip-stops-list"></div>
+
+          <div class="trip-footer">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="trip-gmaps-btn" data-i18n="openGmaps">Open route in Google Maps</a>
+            <div class="trip-footer-row">
+              <button type="button" class="btn-secondary" id="trip-share-btn" data-i18n="copyShareLink">Copy shareable link</button>
+              <button type="button" class="btn-secondary" id="trip-print-btn" data-i18n="printPlan">Print itinerary</button>
+            </div>
+            <div class="status-line" id="trip-status-line" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="workspace-map-stage">
+        <div id="portal-map" role="region" aria-label="Interactive Nha Trang map"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <a href="#/dining" class="mobile-tab-btn" data-nav="dining" data-i18n="navDining">Dining</a>
+    <a href="#/shopping" class="mobile-tab-btn" data-nav="shopping" data-i18n="navShopping">Shopping</a>
+    <a href="#/art" class="mobile-tab-btn" data-nav="art" data-i18n="navArt">Art</a>
+    <a href="#/map" class="mobile-tab-btn" data-nav="map" data-i18n="navMap">City Map</a>
+    <a href="#/trip" class="mobile-tab-btn" data-nav="trip" data-i18n="navTrip">My Trip</a>
+  </nav>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
