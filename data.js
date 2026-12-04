@@ -634,7 +634,8 @@ window.TRANSLATIONS = {
     navTrip: 'My Trip',
     backToList: 'Back to',
     viewOnMap: 'View on City Map',
-    exploreDiningCta: 'Explore dining'
+    exploreDiningCta: 'Explore dining',
+    youMayAlsoLike: 'You may also like'
   },
   vi: {
     brand: 'Nha Trang Journal',
@@ -761,6 +762,7 @@ window.TRANSLATIONS = {
     navTrip: 'Lịch trình',
     backToList: 'Quay lại',
     viewOnMap: 'Xem trên bản đồ',
-    exploreDiningCta: 'Khám phá nhà hàng'
+    exploreDiningCta: 'Khám phá nhà hàng',
+    youMayAlsoLike: 'Có thể bạn cũng thích'
   }
 };

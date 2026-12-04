@@ -580,6 +580,50 @@
       navigateTo('#/map');
       setTimeout(() => focusPlaceOnMap(place.id), 120);
     });
+
+    // Item 6: You may also like (3 related places, prioritizing same subcategory then same category)
+    const relatedSection = document.getElementById('detail-related');
+    const relatedGrid = document.getElementById('detail-related-grid');
+    if (relatedSection && relatedGrid) {
+      const sameSub = DATA.places.filter(
+        (p) => p.id !== place.id && p.category === place.category && p.subcategory === place.subcategory
+      );
+      const sameCat = DATA.places.filter(
+        (p) => p.id !== place.id && p.category === place.category && p.subcategory !== place.subcategory
+      );
+      const related = [...sameSub, ...sameCat].slice(0, 3);
+
+      if (related.length === 0) {
+        relatedSection.hidden = true;
+      } else {
+        relatedSection.hidden = false;
+        relatedGrid.innerHTML = '';
+        related.forEach((rel) => {
+          const relHasImg = Array.isArray(rel.images) && rel.images.length > 0;
+          const relTags =
+            rel.tags && rel.tags[state.lang]
+              ? rel.tags[state.lang].join(', ')
+              : rel.neighborhood[state.lang];
+          const card = document.createElement('article');
+          card.className = 'editorial-card';
+          card.innerHTML = `
+            <a href="#/place/${rel.id}" class="editorial-card-media" aria-label="${rel.name[state.lang]}">
+              ${
+                relHasImg
+                  ? `<img src="${rel.images[0]}" alt="${rel.name[state.lang]}" loading="lazy" decoding="async">`
+                  : `<div class="editorial-card-fallback"><strong>${rel.name[state.lang]}</strong><span>${rel.neighborhood[state.lang]}</span></div>`
+              }
+            </a>
+            <div class="editorial-card-body">
+              <a href="#/place/${rel.id}" class="editorial-card-title">${rel.name[state.lang]}</a>
+              <div class="editorial-card-tags">${relTags}</div>
+              <div class="price-open-meta"><span>${rel.priceTier}</span></div>
+            </div>
+          `;
+          relatedGrid.appendChild(card);
+        });
+      }
+    }
   }
 
   // Rendering: View 4 — City Map & My Trip Workspace
