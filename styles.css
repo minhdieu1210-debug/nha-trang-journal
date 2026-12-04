@@ -657,7 +657,7 @@
 .detail-grid {
   width: 100%;
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
   gap: 0;
   align-items: start;
 }
@@ -677,7 +677,7 @@
 .detail-slide {
   margin: 0;
   width: 100%;
-  aspect-ratio: 4 / 3.4;
+  aspect-ratio: 4 / 3;
   background-color: var(--color-surface-alt);
   overflow: hidden;
   border-radius: 0;
@@ -699,11 +699,11 @@
   position: sticky;
   top: var(--nav-height);
   align-self: start;
-  padding: var(--space-10) var(--gutter) var(--space-12) clamp(2rem, 5vw, 5rem);
-  max-width: 620px;
+  padding: var(--space-6) var(--gutter) var(--space-8) clamp(1.75rem, 4vw, 4rem);
+  max-width: 660px;
   display: flex;
   flex-direction: column;
-  gap: var(--space-5);
+  gap: var(--space-4);
 }
 
 .detail-meta-strip {
@@ -728,21 +728,21 @@
 .cat-swatch--art { background-color: var(--color-cat-art); }
 
 .detail-content h1 {
-  font-size: clamp(2.1rem, 1.7rem + 1.4vw, 3rem);
+  font-size: clamp(1.85rem, 1.5rem + 1.1vw, 2.55rem);
 }
 
 .detail-story {
-  font-size: var(--text-base);
-  line-height: 1.72;
+  font-size: var(--text-sm);
+  line-height: 1.65;
   color: var(--color-ink);
-  max-width: 58ch;
+  max-width: 60ch;
 }
 
 .detail-facts {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-4);
-  padding-block: var(--space-5);
+  gap: var(--space-3) var(--space-4);
+  padding-block: var(--space-4);
   border-top: 1px solid var(--color-hairline);
   border-bottom: 1px solid var(--color-hairline);
 }
@@ -800,16 +800,16 @@
 }
 
 .detail-plan-bar {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-  padding-top: var(--space-2);
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: var(--space-3);
+  padding-top: var(--space-1);
 }
 
 .detail-plan-bar .btn-primary,
 .detail-plan-bar .btn-secondary {
   width: 100%;
-  min-height: 48px;
+  min-height: 44px;
 }
 
 .mobile-detail-bar {
@@ -1240,7 +1240,8 @@
   .detail-slide {
     flex: 0 0 100%;
     scroll-snap-align: start;
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 4 / 3;
+    max-height: 42dvh;
   }
 
   .carousel-dots {
