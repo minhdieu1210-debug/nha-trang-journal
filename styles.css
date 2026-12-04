@@ -657,7 +657,7 @@
 .detail-grid {
   width: 100%;
   display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  grid-template-columns: minmax(0, 42%) minmax(0, 58%);
   gap: 0;
   align-items: start;
 }
@@ -694,13 +694,15 @@
   display: none;
 }
 
-/* Desktop sticky frozen info column */
+/* Desktop sticky frozen info column centered inside right 58% band (exact Fume Studio balance) */
 .detail-content {
   position: sticky;
   top: var(--nav-height);
   align-self: start;
-  padding: var(--space-6) var(--gutter) var(--space-8) clamp(1.75rem, 4vw, 4rem);
-  max-width: 660px;
+  width: 100%;
+  max-width: 520px;
+  margin-inline: auto;
+  padding: var(--space-8) var(--space-6);
   display: flex;
   flex-direction: column;
   gap: var(--space-4);
