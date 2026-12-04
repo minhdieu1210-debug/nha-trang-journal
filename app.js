@@ -928,13 +928,12 @@
     );
   }
 
-  // Rendering: View 5 — Notes Index (#/notes)
+  // Rendering: View 5 — Notes Index (#/notes) in alternating 50/50 Fume Studio checkerboard rows
   function renderNotesIndex() {
     const notes = DATA.notes || [];
     const topicBar = document.getElementById('notes-topic-bar');
-    const featuredEl = document.getElementById('notes-featured');
-    const gridEl = document.getElementById('notes-grid');
-    if (!topicBar || !featuredEl || !gridEl) return;
+    const listEl = document.getElementById('notes-list');
+    if (!topicBar || !listEl) return;
 
     const topics = new Map([['all', t('notesAllTopics')]]);
     notes.forEach((n) => {
@@ -952,50 +951,31 @@
     });
 
     const filtered = state.noteTopic === 'all' ? notes : notes.filter((n) => n.topic === state.noteTopic);
-    featuredEl.innerHTML = '';
-    gridEl.innerHTML = '';
+    listEl.innerHTML = '';
 
     if (filtered.length === 0) {
-      gridEl.innerHTML = `<div class="empty-box">${t('noResults')}</div>`;
+      listEl.innerHTML = `<div class="container"><div class="empty-box">${t('noResults')}</div></div>`;
       return;
     }
 
-    const [lead, ...rest] = filtered;
-    featuredEl.innerHTML = `
-      <article class="note-featured">
-        <a href="#/note/${lead.id}" class="note-featured-media">
-          <img src="${lead.image}" alt="${lead.title[state.lang]}" fetchpriority="high" decoding="async">
+    filtered.forEach((note, idx) => {
+      const row = document.createElement('article');
+      row.className = 'note-row';
+      row.innerHTML = `
+        <a href="#/note/${note.id}" class="note-row-media">
+          <img src="${note.image}" alt="${note.title[state.lang]}" ${idx === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">
         </a>
-        <div class="note-featured-body">
+        <div class="note-row-body">
           <div class="note-meta">
-            <span>${lead.topicLabel[state.lang]}</span>
-            <span>${lead.date}</span>
-            <span>${lead.readTime[state.lang]}</span>
+            <span>${note.topicLabel[state.lang]}</span>
+            <span>${note.readTime[state.lang]}</span>
           </div>
-          <h2><a href="#/note/${lead.id}">${lead.title[state.lang]}</a></h2>
-          <p>${lead.excerpt[state.lang]}</p>
-          <a href="#/note/${lead.id}" class="note-read-link">${t('readNoteCta')}</a>
+          <h2><a href="#/note/${note.id}">${note.title[state.lang]}</a></h2>
+          <p>${note.excerpt[state.lang]}</p>
+          <a href="#/note/${note.id}" class="note-read-link">${t('readNoteCta')}</a>
         </div>
-      </article>
-    `;
-
-    rest.forEach((note) => {
-      const card = document.createElement('article');
-      card.className = 'note-card';
-      card.innerHTML = `
-        <a href="#/note/${note.id}" class="note-card-media">
-          <img src="${note.image}" alt="${note.title[state.lang]}" loading="lazy" decoding="async">
-        </a>
-        <div class="note-meta">
-          <span>${note.topicLabel[state.lang]}</span>
-          <span>${note.date}</span>
-          <span>${note.readTime[state.lang]}</span>
-        </div>
-        <h3><a href="#/note/${note.id}">${note.title[state.lang]}</a></h3>
-        <p>${note.excerpt[state.lang]}</p>
-        <a href="#/note/${note.id}" class="note-read-link">${t('readNoteCta')}</a>
       `;
-      gridEl.appendChild(card);
+      listEl.appendChild(row);
     });
   }
 

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nha-trang-journal-v8';
+const CACHE_NAME = 'nha-trang-journal-v9';
 
 const APP_SHELL_ASSETS = [
   './',

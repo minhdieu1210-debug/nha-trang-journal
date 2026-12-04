@@ -1204,9 +1204,7 @@
   align-items: flex-end;
   justify-content: space-between;
   gap: var(--space-6);
-  padding-block: var(--space-12) var(--space-8);
-  border-bottom: 1px solid var(--color-hairline);
-  margin-bottom: var(--space-12);
+  padding-block: var(--space-10) var(--space-8);
 }
 
 .notes-header h1 {
@@ -1226,105 +1224,88 @@
   gap: var(--space-2);
 }
 
-.note-featured {
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-  gap: var(--space-10);
-  align-items: center;
-  padding-bottom: var(--space-16);
-  border-bottom: 1px solid var(--color-hairline);
-  margin-bottom: var(--space-16);
+/* Fume-style alternating 50/50 checkerboard rows */
+.notes-checkerboard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--color-hairline);
 }
 
-.note-featured-media {
+.note-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 0;
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.note-row:nth-child(even) .note-row-media {
+  order: 2;
+}
+
+.note-row-media {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 10;
+  min-height: 520px;
+  aspect-ratio: 4 / 3.2;
   overflow: hidden;
   background-color: var(--color-surface-alt);
 }
 
-.note-featured-media img {
+.note-row-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 
-.note-featured-body {
+.note-row-body {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
   gap: var(--space-4);
+  padding: clamp(2.5rem, 6vw, 5.5rem) clamp(1.5rem, 5vw, 4.5rem);
+  background-color: var(--color-surface);
 }
 
 .note-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: var(--space-3);
   font-size: var(--text-xs);
   color: var(--color-ink-soft);
   font-variant-numeric: tabular-nums;
 }
 
-.note-featured-body h2 {
-  font-size: clamp(2rem, 1.6rem + 1.3vw, 2.75rem);
-  line-height: 1.12;
+.note-row-body h2 {
+  font-size: clamp(1.85rem, 1.5rem + 1.1vw, 2.5rem);
+  line-height: 1.15;
+  max-width: 24ch;
 }
 
-.note-featured-body p {
-  font-size: var(--text-base);
+.note-row-body p {
+  font-size: var(--text-sm);
   color: var(--color-ink-soft);
   line-height: 1.65;
+  max-width: 44ch;
 }
 
 .note-read-link {
-  align-self: flex-start;
   font-size: var(--text-sm);
   font-weight: 500;
-  border-bottom: 1px solid var(--color-hairline-strong);
-  padding-bottom: 2px;
+  border-bottom: 1px solid var(--color-ink);
+  padding-bottom: 3px;
+  margin-top: var(--space-2);
 }
 
 .note-read-link:hover {
   color: var(--color-accent);
   border-color: var(--color-accent);
-}
-
-.notes-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--space-12) var(--space-10);
-}
-
-.note-card {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-4);
-}
-
-.note-card-media {
-  display: block;
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
-  background-color: var(--color-surface-alt);
-}
-
-.note-card-media img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.note-card h3 {
-  font-size: var(--text-title);
-  line-height: 1.2;
-}
-
-.note-card p {
-  font-size: var(--text-sm);
-  color: var(--color-ink-soft);
-  line-height: 1.6;
 }
 
 /* Single Note Reading View */
@@ -1543,9 +1524,17 @@
   .hero-inner,
   .home-chapters-head,
   .chapters-grid,
-  .note-featured,
-  .notes-grid {
+  .note-row {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .note-row:nth-child(even) .note-row-media {
+    order: 0;
+  }
+
+  .note-row-media {
+    min-height: 280px;
+    aspect-ratio: 4 / 3;
   }
 
   .hero-actions {
