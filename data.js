@@ -403,6 +403,159 @@ window.NHA_TRANG_DATA = {
       }
     },
     {
+      id: 'roy-sushiya',
+      category: 'dining',
+      subcategory: 'japanese',
+      lat: 12.2442,
+      lng: 109.1887,
+      priceTier: '$$',
+      address: '46 Le Dai Hanh, Tan Tien',
+      images: [
+        'assets/places/dining/roysushi.jpg',
+        'assets/places/dining/roysushi-2.jpg',
+        'assets/places/dining/roysushi-4.jpg'
+      ],
+      tags: { en: ['Japanese Fusion', 'Open Kitchen', 'Sushi & Rolls'], vi: ['Ẩm thực Nhật', 'Bếp mở', 'Sushi & Sashimi'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Roy+Sushiya+46+Le+Dai+Hanh+Nha+Trang',
+        phone: '+84 397 289 616',
+        zalo: 'https://zalo.me/84397289616'
+      },
+      name: { en: 'Roy Sushiya', vi: 'Nhà hàng Nhật Roy Sushiya' },
+      neighborhood: { en: 'Tan Tien', vi: 'Tân Tiến' },
+      hours: { en: 'Thu to Tue, 11:00 to 22:00 (Closed Wed)', vi: 'Thứ 5 đến Thứ 3, 11:00 đến 22:00 (Nghỉ Thứ 4)' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Minimalist modern Japanese fusion dining room with an open sushi counter, generous signature rolls, sashimi, udon, and private rooms.',
+        vi: 'Không gian ẩm thực Nhật hiện đại tối giản với quầy bếp mở, nổi bật với sushi cuộn đầy đặn, sashimi tươi, udon và phòng riêng ấm cúng.'
+      },
+      story: {
+        en: 'Behind a calm warm-plaster facade on Le Dai Hanh Street, Roy Sushiya pairs minimalist Japanese woodwork with a lively open counter where chefs assemble fresh salmon and tuna sashimi, generously filled signature rolls, crisp tempura, and comforting donburi bowls. Private rooms are also available for relaxed family or group dinners.',
+        vi: 'Ẩn sau mặt tiền tối giản ấm áp trên đường Lê Đại Hành, Roy Sushiya kết hợp nội thất gỗ Nhật tinh tế cùng quầy bếp mở nơi đầu bếp chế biến trực tiếp sashimi cá hồi, cá ngừ tươi, các cuộn sushi đầy đặn, tempura giòn và cơm donburi. Quán cũng có phòng riêng yên tĩnh cho gia đình hoặc nhóm bạn.'
+      },
+      note: {
+        en: 'Closed on Wednesdays; well suited for both counter dining and small group lunches or dinners.',
+        vi: 'Đóng cửa Thứ 4 hằng tuần; phù hợp cả ngồi quầy bếp mở lẫn ăn trưa/tối cùng nhóm bạn.'
+      }
+    },
+    {
+      id: 'chuon-chuon-kim',
+      category: 'dining',
+      subcategory: 'vietnamese',
+      lat: 12.2458,
+      lng: 109.1932,
+      priceTier: '$',
+      address: '89 Hoang Hoa Tham, Loc Tho',
+      images: [
+        'assets/places/dining/chuonchuonkim-1.jpeg',
+        'assets/places/dining/chuonchuonkim-2.jpeg',
+        'assets/places/dining/chuonchuonkim-3.jpg',
+        'assets/places/dining/chuonchuonkim-4.jpg',
+        'assets/places/dining/chuonchuonkim-5.jpg',
+        'assets/places/dining/chuonchuonkim-6.jpg'
+      ],
+      tags: { en: ['Vietnamese Home Cooking', 'Family Rice Trays', 'Local Classic'], vi: ['Cơm nhà Việt', 'Mâm cơm gia đình', 'Món truyền thống'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Chuon+Chuon+Kim+89+Hoang+Hoa+Tham+Nha+Trang',
+        website: 'https://chuonchuonkim.net/',
+        facebook: 'https://www.facebook.com/comnhachuonchuonkim/',
+        phone: '+84 943 055 155',
+        zalo: 'https://zalo.me/84943055155'
+      },
+      name: { en: 'Chuon Chuon Kim', vi: 'Nhà hàng Cơm Nhà Chuồn Chuồn Kim' },
+      neighborhood: { en: 'Loc Tho', vi: 'Lộc Thọ' },
+      hours: { en: '10:30 to 21:00', vi: '10:30 đến 21:00' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Beloved Vietnamese home-cooking restaurant serving comforting clay-pot braised fish, sour soups, sautéed seasonal greens, and steamed rice.',
+        vi: 'Quán cơm nhà truyền thống được yêu thích tại Nha Trang với thực đơn hơn 100 món dân dã: cá kho tộ, canh chua, rau xào tỏi và cơm trắng dẻo thơm.'
+      },
+      story: {
+        en: 'Chuon Chuon Kim brings the warmth of a Vietnamese family table to central Hoang Hoa Tham Street. Served on traditional blue-rimmed ceramic dishes, the rotating menu spans over a hundred comforting classics—caramelized clay-pot fish, sour coastal soup, crisp pickled eggplant, and wok-tossed morning glory—making it an essential stop for honest everyday Vietnamese cooking.',
+        vi: 'Chuồn Chuồn Kim tái hiện trọn vẹn sự ấm cúng của mâm cơm gia đình Việt ngay trung tâm đường Hoàng Hoa Thám. Trên những bộ chén đĩa gốm viền xanh mộc mạc là hơn 100 món ăn quê nhà thay đổi theo ngày như cá kho tộ, canh chua, thịt luộc cà pháo và rau theo mùa xào tỏi.'
+      },
+      note: {
+        en: 'Open daily from 10:30 to 21:00; ideal for a relaxed Vietnamese family-style lunch with several shared dishes.',
+        vi: 'Mở cửa hằng ngày từ 10:30 đến 21:00; rất lý tưởng cho bữa trưa gọi nhiều món ăn chung kiểu cơm nhà.'
+      }
+    },
+    {
+      id: 'nha-trang-xua',
+      category: 'dining',
+      subcategory: 'vietnamese',
+      lat: 12.2305,
+      lng: 109.1520,
+      priceTier: '$$',
+      address: '30 Thai Thong, Nam Nha Trang',
+      images: [
+        'assets/places/dining/nhatrangxua-1.jpeg',
+        'assets/places/dining/nhatrangxua-2.jpeg',
+        'assets/places/dining/nhatrangxua-3.jpeg'
+      ],
+      tags: { en: ['Heritage Village', 'Countryside Cuisine', 'Cultural Dining'], vi: ['Làng nghề xưa', 'Ẩm thực đồng quê', 'Không gian cổ truyền'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Nha+Trang+Xua+30+Thai+Thong+Nha+Trang',
+        website: 'https://nhatrangxua.net',
+        facebook: 'https://www.facebook.com/nhatrangxua1',
+        phone: '+84 935 810 808',
+        zalo: 'https://zalo.me/84935810808'
+      },
+      name: { en: 'Nha Trang Xua Craft Village & Restaurant', vi: 'Làng Nghề & Nhà hàng Nha Trang Xưa' },
+      neighborhood: { en: 'Nam Nha Trang (Thai Thong)', vi: 'Nam Nha Trang (Thái Thông)' },
+      hours: { en: '09:00 to 21:00', vi: '09:00 đến 21:00' },
+      duration: { en: '2 hrs', vi: '2 giờ' },
+      summary: {
+        en: 'Restored 200-year-old heritage wooden houses and lotus gardens serving traditional Vietnamese countryside feasts and evening folk-market buffets.',
+        vi: 'Quần thể nhà cổ gỗ, vườn sen và làng nghề truyền thống phục vụ mâm cơm đồng quê Khánh Hòa, buffet chợ quê buổi tối và trải nghiệm văn hóa xưa.'
+      },
+      story: {
+        en: 'Set amid tranquil lotus ponds and antique wooden houses just outside central Nha Trang, Nha Trang Xua is both a living craft village and a destination for nostalgic Vietnamese gastronomy. Guests gather over woven bamboo trays filled with fresh herbs, coastal specialties, and homestyle country dishes, or linger into the evening for the traditional countryside market buffet.',
+        vi: 'Ẩn mình giữa hồ sen và những nếp nhà gỗ cổ truyền cách trung tâm không xa, Nha Trang Xưa kết hợp không gian làng nghề văn hóa với ẩm thực Việt đậm chất ký ức. Thực khách thưởng thức những mẹt đồ ăn dân dã đầy rau thơm, hải sản bản địa hay tham gia tiệc buffet chợ quê phong phú vào buổi tối.'
+      },
+      note: {
+        en: 'Around 10–15 minutes from central Tran Phu; great to combine an afternoon craft-village stroll with an early traditional dinner.',
+        vi: 'Cách trung tâm khoảng 10–15 phút di chuyển; rất đáng đi từ chiều muộn để dạo làng nghề rồi dùng bữa tối.'
+      }
+    },
+    {
+      id: 'sam-lor-thai',
+      category: 'dining',
+      subcategory: 'thai',
+      lat: 12.2422,
+      lng: 109.1895,
+      priceTier: '$$',
+      address: '76 Dong Da, Tan Lap',
+      images: [
+        'assets/places/dining/samlor-1.jpg',
+        'assets/places/dining/samlor-2.jpg',
+        'assets/places/dining/samlor-3.jpg'
+      ],
+      tags: { en: ['Authentic Thai', 'Pad Thai & Tom Yum', 'Spicy Ribs'], vi: ['Ẩm thực Thái', 'Pad Thái & Tom Yum', 'Tháp sườn cay'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Sam+Lor+Thai+Restaurant+76+Dong+Da+Nha+Trang',
+        facebook: 'https://www.facebook.com/nhahangthaituktuknhatrang',
+        phone: '+84 931 88 72 89',
+        zalo: 'https://zalo.me/84931887289',
+        whatsapp: 'https://wa.me/84931887289'
+      },
+      name: { en: 'Sam Lor Thai Restaurant', vi: 'Nhà hàng Thái Sam Lor' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: '11:00 to 21:30', vi: '11:00 đến 21:30' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Lively central Nha Trang Thai kitchen celebrated for aromatic Tom Yum Goong, wok-tossed Pad Thai, spicy pork rib towers, and mango sticky rice.',
+        vi: 'Nhà hàng Thái chuẩn vị giữa khu Tân Lập nổi tiếng với súp Tom Yum đậm đà, Pad Thái bọc trứng, tháp sườn cay Bangkok và xôi xoài.'
+      },
+      story: {
+        en: 'Sam Lor brings the bold, bright balance of Bangkok street and kitchen cooking to Dong Da Street. Served on classic blue-and-white Thai porcelain, standouts include fragrant lemongrass Tom Yum Goong, egg-wrapped shrimp Pad Thai, crisp Tod Mun Goong shrimp cakes, green curry, and towering spicy pork ribs made for sharing.',
+        vi: 'Sam Lor mang trọn sự cân bằng chua – cay – mặn – ngọt chuẩn vị ẩm thực Bangkok đến đường Đống Đa. Những món được gọi nhiều nhất gồm Tom Yum tôm thơm mùi sả lá chanh, Pad Thái bọc trứng, chả tôm chiên giòn, cà ri xanh, tháp sườn cay cho nhóm bạn và xôi xoài béo ngậy.'
+      },
+      note: {
+        en: 'Popular during evening peak hours—arriving before 19:00 or calling ahead helps secure a table smoothly.',
+        vi: 'Thường đông khách vào giờ cao điểm buổi tối — nên đến sớm trước 19:00 hoặc gọi đặt bàn trước.'
+      }
+    },
+    {
       id: 'dam-market',
       category: 'shopping',
       subcategory: 'markets',

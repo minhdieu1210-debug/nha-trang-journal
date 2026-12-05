@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nha-trang-journal-v11';
+const CACHE_NAME = 'nha-trang-journal-v12';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -50,7 +50,22 @@ const APP_SHELL_ASSETS = [
   './assets/places/dining/kiwami-5.webp',
   './assets/places/dining/ramenkaji-1.jpg',
   './assets/places/dining/ramenkaji-2.jpg',
-  './assets/places/dining/ramenkaji-3.jpg'
+  './assets/places/dining/ramenkaji-3.jpg',
+  './assets/places/dining/roysushi.jpg',
+  './assets/places/dining/roysushi-2.jpg',
+  './assets/places/dining/roysushi-4.jpg',
+  './assets/places/dining/chuonchuonkim-1.jpeg',
+  './assets/places/dining/chuonchuonkim-2.jpeg',
+  './assets/places/dining/chuonchuonkim-3.jpg',
+  './assets/places/dining/chuonchuonkim-4.jpg',
+  './assets/places/dining/chuonchuonkim-5.jpg',
+  './assets/places/dining/chuonchuonkim-6.jpg',
+  './assets/places/dining/nhatrangxua-1.jpeg',
+  './assets/places/dining/nhatrangxua-2.jpeg',
+  './assets/places/dining/nhatrangxua-3.jpeg',
+  './assets/places/dining/samlor-1.jpg',
+  './assets/places/dining/samlor-2.jpg',
+  './assets/places/dining/samlor-3.jpg'
 ];
 
 self.addEventListener('install', (event) => {
