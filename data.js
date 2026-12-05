@@ -806,6 +806,116 @@ window.NHA_TRANG_DATA = {
           }
         ]
       }
+    },
+    {
+      id: 'flavours-of-nha-trang',
+      topic: 'dining',
+      topicLabel: { en: 'Gastronomy & Produce', vi: 'Ẩm thực & Sản vật' },
+      date: '2026-12-05',
+      readTime: { en: '5 min read', vi: '5 phút đọc' },
+      image: 'assets/places/dining/lacala.jpg',
+      relatedPlaces: ['xom-moi-market', 'dam-market', 'barrique', 'bottega-26', 'ye', 'la-cala'],
+      title: {
+        en: 'Flavours of Nha Trang: Morning Markets, Liquid Amber, and Coastal Provisions',
+        vi: 'Vị biển Nha Trang: Từ chợ sớm, nước mắm nhĩ đến những tiệm đặc sản tuyển chọn'
+      },
+      excerpt: {
+        en: 'To read Nha Trang through its table is to follow a coastal rhythm: dawn markets overflowing with day-boat catch, centuries-old anchovy fish sauce, and intimate delis and wine cellars worth lingering in.',
+        vi: 'Hiểu ẩm thực Nha Trang không chỉ nằm ở bữa tối: đó là nhịp sống từ chợ sớm đầy hải sản trong ngày, giọt nước mắm nhĩ ủ chượp trăm năm cho đến những tiệm đặc sản và hầm rượu tinh tế.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'Morning Markets: An Open-Air Coastal Pantry',
+            body: 'Before 08:30, Xom Moi Neighborhood Market and Dam Market reveal the true pantry of Khanh Hoa. Wooden baskets brim with glistening bay anchovies, hand-pressed rice cakes, green bird’s eye chilies, and bunches of aromatic herbs harvested at first light. Walking the aisles with an iced coffee in hand is the fastest way to understand what local chefs are cooking that evening.'
+          },
+          {
+            heading: 'Liquid Amber & Hon Khoi Sea Salt',
+            body: 'Every coastal region has its defining culinary gold. In Nha Trang, it is traditional anchovy fish sauce (nuoc mam nhi) aged slowly in wooden barrels with sun-evaporated sea salt from nearby Hon Khoi. Rich, clear, and deeply savory without harshness, a small bottle of first-press fish sauce—or a jar of bright green chili sea salt—carries the unmistakable terroir of the bay.'
+          },
+          {
+            heading: 'Delicatessens, Wine Cellars & Provisions',
+            body: 'Beyond traditional markets, a thoughtful new wave of neighborhood delis and wine shops makes it easy to assemble an effortless coastal table or pick up gourmet souvenirs. Stop by Bottega 26 on To Hien Thanh for house-baked focaccia, Italian cheeses, and cured meats, or visit Barrique on Le Dai Hanh for curated French bottles and fine delicatessen staples.'
+          },
+          {
+            heading: 'From Open Embers to Quiet Neighborhood Counters',
+            body: 'By dusk, Nha Trang’s dining rooms translate this abundance into memorable evenings: fire-driven local catch and natural wines at YE Coastal House in Vinh Hoa, Southern Italian classics tucked into a Bach Dang alley at La Cala, or glistening coastal sashimi and hand-pulled broths at Japanese neighborhood counters across Tan Lap.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Chợ sớm: Khu vườn nguyên liệu mở của phố biển',
+            body: 'Trước 08:30 sáng, Chợ Xóm Mới và Chợ Đầm phơi bày trọn vẹn kho nguyên liệu tươi sống của Khánh Hòa: những rổ cá cơm bạc lấp lánh vừa cập bến, bánh tráng thủ công, ớt xiêm xanh cay thơm và các loại rau thơm hái từ tinh mơ. Dạo một vòng chợ sớm với ly cà phê sữa đá trên tay là cách chân thực nhất để biết tối nay các bếp ăn ngon nhất thành phố sẽ nấu món gì.'
+          },
+          {
+            heading: 'Nước mắm nhĩ & Muối biển Hòn Khói: Tinh túy vùng vịnh',
+            body: 'Mỗi vùng đất trù phú đều có thứ "vàng lỏng" định danh riêng. Với Nha Trang – Khánh Hòa, đó là nước mắm nhĩ cá cơm ủ chượp chậm rãi trong thùng gỗ cùng hạt muối biển phơi nắng từ đồng muối Hòn Khói. Trong veo, hậu ngọt sâu và dịu nhẹ, một chai mắm nhĩ nguyên chất hay hũ muối ớt xanh giã tay gói trọn hương vị đặc trưng của biển miền Trung.'
+          },
+          {
+            heading: 'Tiệm đặc sản, hầm rượu & quà mang về tinh tế',
+            body: 'Song hành cùng chợ truyền thống, Nha Trang nay có những tiệm deli và hầm rượu nhỏ đầy gu để bạn chọn đồ ngon mang về villa hoặc làm quà biếu. Ghé Bottega 26 trên đường Tô Hiến Thành chọn bánh focaccia mới nướng, phô mai và thịt nguội Ý, hoặc dừng chân tại Barrique đường Lê Đại Hành để chọn vài chai vang Pháp cùng đồ nguội tuyển chọn.'
+          },
+          {
+            heading: 'Từ bếp lửa ven biển đến những bàn ăn ấm cúng',
+            body: 'Khi chiều buông, nguồn nguyên liệu ấy thăng hoa trên bàn ăn của các nhà hàng tuyển chọn: hải sản nướng lửa dùng kèm vang tự nhiên tại YÉ Coastal House ở Vĩnh Hòa, hương vị Nam Ý ấm áp trong con hẻm Bạch Đằng tại La Cala, hay những lát sashimi tươi rói và bát mì ramen ninh kỹ tại khu Tân Lập.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'nha-trang-green-chili-salt-recipe',
+      topic: 'recipes',
+      topicLabel: { en: 'Local Recipes', vi: 'Công thức bản địa' },
+      date: '2026-12-05',
+      readTime: { en: '3 min read', vi: '3 phút đọc' },
+      image: 'assets/places/dining/ye-2.jpg',
+      relatedPlaces: ['xom-moi-market', 'ye', 'sailing-club', 'lac-canh'],
+      title: {
+        en: 'Take Nha Trang Home: The Recipe for Coastal Green Chili Seafood Salt',
+        vi: 'Mang vị Nha Trang về nhà: Công thức muối ớt xanh chấm hải sản chuẩn vị biển'
+      },
+      excerpt: {
+        en: 'Bright, citrusy, herbal, and velvety smooth—muoi ot xanh is the unmistakable dipping sauce on every Nha Trang seafood table, and it takes five minutes to recreate at home.',
+        vi: 'Thơm lừng mùi lá chanh, cay thanh vị ớt xiêm, chua dịu và sánh mịn đặc trưng — muối ớt xanh là linh hồn của mọi bàn tiệc hải sản Nha Trang và chỉ mất 5 phút để tự làm tại nhà.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'The Signature Condiments of the Bay',
+            body: 'Before a single plate of grilled squid or steamed clams arrives at a Nha Trang table, a small dish of vivid emerald-green sauce appears: muoi ot xanh (green chili seafood salt). Unlike dry chili salt elsewhere in Vietnam, Nha Trang’s version is blended with fresh lime juice, kaffir lime leaves, and a touch of sweetened condensed milk for a lush, glossy balance of heat, acidity, and coastal salinity.'
+          },
+          {
+            heading: 'Ingredients (Makes 1 Small Jar, ~200 ml)',
+            body: '35 g fresh green bird’s eye chilies (ot xiem xanh, seeded for milder heat) • 40 g coarse sea salt • 60 g fine sugar • 6–8 young kaffir lime leaves (center ribs removed) • 80 ml freshly squeezed lime juice • 1 tsp finely grated lime zest • 2–3 tbsp sweetened condensed milk (adjust for creaminess).'
+          },
+          {
+            heading: 'Method: Five Minutes, No Cooking Required',
+            body: '1. Rinse and dry the green chilies and kaffir lime leaves thoroughly so no water dilutes the sauce. 2. Place chilies, sea salt, sugar, lime leaves, and lime zest into a blender (or pound in a stone mortar for a more rustic texture). 3. Pour in the fresh lime juice and blend until completely smooth and vibrant green. 4. Add the sweetened condensed milk and pulse 5–10 seconds until silky and lightly emulsified. Chill in a glass jar for at least 30 minutes before serving; keeps fresh in the fridge for up to 2 weeks.'
+          },
+          {
+            heading: 'How to Serve It',
+            body: 'Spoon generously alongside charcoal-grilled squid, steamed clams, poached prawns, or even seared pork belly and crisp green mango. If you are still in Nha Trang, pick up fragrant local kaffir lime leaves and green chilies at Xom Moi Market in the morning—or taste the coastal inspiration firsthand at YE Coastal House, Sailing Club, and Lac Canh.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Linh hồn trên mọi bàn tiệc hải sản Nha Trang',
+            body: 'Trước khi bất kỳ đĩa mực nướng hay nghêu hấp nào được dọn lên ở Nha Trang, chén nước chấm xanh mướt mắt luôn xuất hiện đầu tiên: muối ớt xanh. Khác với muối tiêu chanh thông thường, phiên bản Nha Trang kết hợp ớt xiêm xanh, lá chanh non, nước cốt chanh tươi và một chút sữa đặc để tạo độ sánh mịn, cân bằng hoàn hảo giữa vị cay thơm, chua thanh và mặn dịu của muối biển.'
+          },
+          {
+            heading: 'Nguyên liệu (Cho 1 hũ nhỏ khoảng 200 ml)',
+            body: '35 g ớt xiêm xanh tươi (bỏ hạt nếu muốn cay nhẹ) • 40 g muối biển hạt • 60 g đường cát • 6–8 lá chanh non (tước bỏ gân giữa để không đắng) • 80 ml nước cốt chanh tươi • 1 thìa cà phê vỏ chanh bào mịn • 2–3 thìa canh sữa đặc có đường (tạo độ sánh béo đặc trưng).'
+          },
+          {
+            heading: 'Cách làm trong 5 phút (Không cần đun nấu)',
+            body: '1. Rửa sạch ớt xiêm xanh và lá chanh, để thật ráo nước để sốt giữ được lâu. 2. Cho ớt, muối biển, đường, lá chanh và vỏ chanh bào vào máy xay sinh tố (hoặc giã cối đá nếu thích kết cấu mộc). 3. Rót nước cốt chanh tươi vào xay nhuyễn mịn đến khi hỗn hợp lên màu xanh ngọc tươi. 4. Thêm sữa đặc và xay nhẹ thêm 5–10 giây cho sốt sánh quyện. Cho vào hũ thủy tinh để mát 30 phút trước khi dùng; bảo quản ngăn mát được đến 2 tuần.'
+          },
+          {
+            heading: 'Thưởng thức đúng điệu',
+            body: 'Chấm ngon nhất cùng mực lá nướng than, ốc hấp sả, tôm luộc, thịt ba chỉ nướng hay thậm chí là xoài xanh giòn. Nếu đang ở Nha Trang, bạn có thể ghé Chợ Xóm Mới buổi sáng để chọn ớt xiêm xanh và muối hạt bản địa, hoặc thưởng thức tinh thần ẩm thực biển tại YÉ Coastal House, Sailing Club và Bò Nướng Lạc Cảnh.'
+          }
+        ]
+      }
     }
   ]
 };
@@ -943,7 +1053,18 @@ window.TRANSLATIONS = {
     notesAllTopics: 'All notes',
     readNoteCta: 'Read note',
     backToNotes: 'Back to Notes',
-    mentionedPlacesTitle: 'Places mentioned in this note'
+    mentionedPlacesTitle: 'Places mentioned in this note',
+    diningFlavoursEyebrow: 'Flavours of Nha Trang',
+    diningFlavoursLead: 'Beyond the dinner table: trace the city’s coastal pantry from dawn markets and artisan delis to a house-made recipe you can take home.',
+    diningCardMarketsEyebrow: 'Journal Essay',
+    diningCardMarketsTitle: 'Morning Markets & Produce',
+    diningCardMarketsDesc: 'Dawn walks through Xom Moi, liquid-amber fish sauce, and coastal harvests.',
+    diningCardDelisEyebrow: 'Provisions & Wine',
+    diningCardDelisTitle: 'Delis & Wine Cellars',
+    diningCardDelisDesc: 'Italian cold cuts, house-baked focaccia, and curated bottles to linger over.',
+    diningCardRecipeEyebrow: 'Local Recipe',
+    diningCardRecipeTitle: 'Green Chili Seafood Salt',
+    diningCardRecipeDesc: 'Five-minute recipe for Nha Trang’s signature citrusy green dipping sauce.'
   },
   vi: {
     brand: 'Nha Trang Journal',
@@ -1077,6 +1198,17 @@ window.TRANSLATIONS = {
     notesAllTopics: 'Tất cả bài viết',
     readNoteCta: 'Đọc bài viết',
     backToNotes: 'Quay lại Tản mạn',
-    mentionedPlacesTitle: 'Các địa điểm xuất hiện trong bài'
+    mentionedPlacesTitle: 'Các địa điểm xuất hiện trong bài',
+    diningFlavoursEyebrow: 'Vị biển Nha Trang',
+    diningFlavoursLead: 'Không chỉ dừng ở bàn tiệc tối: khám phá hành trình ẩm thực phố biển từ chợ sớm, tiệm đặc sản – hầm rượu đến công thức mang về nhà.',
+    diningCardMarketsEyebrow: 'Bài viết chuyên đề',
+    diningCardMarketsTitle: 'Chợ sớm & Sản vật biển',
+    diningCardMarketsDesc: 'Dạo Chợ Xóm Mới buổi sáng, nước mắm nhĩ truyền thống và hải sản trong ngày.',
+    diningCardDelisEyebrow: 'Đặc sản & Rượu vang',
+    diningCardDelisTitle: 'Tiệm Deli & Hầm rượu',
+    diningCardDelisDesc: 'Thịt nguội phô mai Ý, bánh focaccia nướng và những chai vang tuyển chọn.',
+    diningCardRecipeEyebrow: 'Công thức bản địa',
+    diningCardRecipeTitle: 'Muối ớt xanh Nha Trang',
+    diningCardRecipeDesc: 'Công thức 5 phút tự làm nước chấm hải sản chuẩn vị phố biển tại nhà.'
   }
 };

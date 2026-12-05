@@ -1626,3 +1626,96 @@
     display: none;
   }
 }
+
+/* ===================================================
+   DINING EDITORIAL INTRO STRIP (Flavours of Nha Trang)
+   =================================================== */
+.dining-editorial-strip {
+  margin-bottom: var(--space-10);
+  padding: var(--space-6) var(--space-6) var(--space-7);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-hairline);
+}
+
+.dining-strip-head {
+  max-width: 62ch;
+  margin-bottom: var(--space-5);
+}
+
+.dining-strip-eyebrow {
+  display: inline-block;
+  font-size: var(--text-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-cat-dining);
+  margin-bottom: var(--space-2);
+}
+
+.dining-strip-lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.55rem);
+  line-height: 1.38;
+  color: var(--color-ink);
+  margin: 0;
+}
+
+.dining-strip-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+.dining-strip-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-hairline);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color var(--dur-fast) var(--ease-out), transform var(--dur-fast) var(--ease-out);
+}
+
+.dining-strip-card:hover {
+  border-color: var(--color-hairline-strong);
+  transform: translateY(-2px);
+}
+
+.dining-strip-card-kicker {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+}
+
+.dining-strip-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-ink);
+  margin: 0;
+}
+
+.dining-strip-card:hover h2 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.dining-strip-card p {
+  font-size: var(--text-xs);
+  line-height: 1.55;
+  color: var(--color-ink-soft);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .dining-strip-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .dining-editorial-strip {
+    padding: var(--space-5);
+  }
+}

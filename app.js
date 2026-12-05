@@ -407,6 +407,37 @@
 
     document.getElementById('collection-count').textContent = `${filtered.length} ${t('resultsCount')}`;
 
+    const diningStrip = document.getElementById('dining-editorial-strip');
+    if (diningStrip) {
+      const showDiningStrip = cat === 'dining' && state.subcategory === 'all' && !q && !state.colOpenNow;
+      diningStrip.hidden = !showDiningStrip;
+      if (showDiningStrip) {
+        diningStrip.innerHTML = `
+          <div class="dining-strip-head">
+            <span class="dining-strip-eyebrow">${t('diningFlavoursEyebrow')}</span>
+            <p class="dining-strip-lead">${t('diningFlavoursLead')}</p>
+          </div>
+          <div class="dining-strip-cards">
+            <a href="#/note/flavours-of-nha-trang" class="dining-strip-card">
+              <span class="dining-strip-card-kicker">${t('diningCardMarketsEyebrow')}</span>
+              <h2>${t('diningCardMarketsTitle')}</h2>
+              <p>${t('diningCardMarketsDesc')}</p>
+            </a>
+            <a href="#/dining/western" class="dining-strip-card">
+              <span class="dining-strip-card-kicker">${t('diningCardDelisEyebrow')}</span>
+              <h2>${t('diningCardDelisTitle')}</h2>
+              <p>${t('diningCardDelisDesc')}</p>
+            </a>
+            <a href="#/note/nha-trang-green-chili-salt-recipe" class="dining-strip-card">
+              <span class="dining-strip-card-kicker">${t('diningCardRecipeEyebrow')}</span>
+              <h2>${t('diningCardRecipeTitle')}</h2>
+              <p>${t('diningCardRecipeDesc')}</p>
+            </a>
+          </div>
+        `;
+      }
+    }
+
     const gridEl = document.getElementById('collection-grid');
     if (filtered.length === 0) {
       gridEl.innerHTML = `<div class="empty-box">${t('noResults')}</div>`;
