@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nha-trang-journal-v9';
+const CACHE_NAME = 'nha-trang-journal-v10';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -33,7 +33,24 @@ const APP_SHELL_ASSETS = [
   './assets/places/dining/barrique-4.jpg',
   './assets/places/dining/ye-1.jpg',
   './assets/places/dining/ye-2.jpg',
-  './assets/places/dining/ye-3.jpg'
+  './assets/places/dining/ye-3.jpg',
+  './assets/places/dining/lacala.jpg',
+  './assets/places/dining/lacala-1.jpg',
+  './assets/places/dining/lacala-2.jpg',
+  './assets/places/dining/lacala-4.jpg',
+  './assets/places/dining/bottega-1.jpg',
+  './assets/places/dining/bottega-2.jpg',
+  './assets/places/dining/bottega-3.jpg',
+  './assets/places/dining/bottega-5.jpg',
+  './assets/places/dining/bottega-6.jpeg',
+  './assets/places/dining/kiwami-1.png',
+  './assets/places/dining/kiwami-2.webp',
+  './assets/places/dining/kiwami-3.webp',
+  './assets/places/dining/kiwami-4.webp',
+  './assets/places/dining/kiwami-5.webp',
+  './assets/places/dining/ramenkaji-1.jpg',
+  './assets/places/dining/ramenkaji-2.jpg',
+  './assets/places/dining/ramenkaji-3.jpg'
 ];
 
 self.addEventListener('install', (event) => {

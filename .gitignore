@@ -1,7 +1,14 @@
 # Internal notes & Obsidian content source
 *.md
+!README.md
+!GEMINI.md
+!.agents/**/*.md
 content/
 .obsidian/
+
+# Untouched original photo backups (auto-created by ntj-grade)
+assets/_originals/
+assets/_graded/
 
 # Legacy unused files
 webapp.css

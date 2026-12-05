@@ -246,6 +246,163 @@ window.NHA_TRANG_DATA = {
       }
     },
     {
+      id: 'la-cala',
+      category: 'dining',
+      subcategory: 'western',
+      lat: 12.2387,
+      lng: 109.1927,
+      priceTier: '$$',
+      address: '172/16A Bach Dang, Tan Lap',
+      images: [
+        'assets/places/dining/lacala.jpg',
+        'assets/places/dining/lacala-2.jpg',
+        'assets/places/dining/lacala-4.jpg',
+        'assets/places/dining/lacala-1.jpg'
+      ],
+      tags: { en: ['Southern Italian', 'Wood-Fired Pizza', 'Pasta & Wine'], vi: ['Ẩm thực Ý', 'Pizza lò củi', 'Mì Ý & Vang'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=La+Cala+Gusto+Italiano+172%2F16A+Bach+Dang+Nha+Trang',
+        website: 'https://la-cala.com',
+        facebook: 'https://www.facebook.com/lacalanhatrang',
+        instagram: 'https://www.instagram.com/lacalanhatrang/',
+        phone: '+84 96 544 6445'
+      },
+      name: { en: 'La Cala — Gusto Italiano', vi: 'Nhà hàng Ý La Cala' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: '11:00 to 22:30', vi: '11:00 đến 22:30' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Tucked into a quiet Bach Dang alley, La Cala brings authentic Southern Italian cooking, wood-fired pizza, and house-made pasta to Nha Trang.',
+        vi: 'Ẩn mình trong con hẻm nhỏ đường Bạch Đằng, La Cala mang đến hương vị ẩm thực Nam Ý nguyên bản với pizza nướng lò củi, mì tươi và rượu vang tuyển chọn.'
+      },
+      story: {
+        en: 'La Cala celebrates Southern Italian coastal hospitality through recipes passed down across generations. Fresh local seafood and seasonal produce meet imported Italian olive oils, cheeses, and cured meats—from Sicilian arancini and burrata to wood-fired pizzas, rich lamb ragu fettuccine, and house-made tiramisu.',
+        vi: 'La Cala tôn vinh tinh thần ẩm thực ven biển miền Nam nước Ý qua những công thức gia truyền. Hải sản tươi địa phương kết hợp khéo léo cùng phô mai, thịt nguội và dầu ô-liu nhập khẩu từ Ý — nổi bật với arancini kiểu Sicily, pizza lò củi, mì tươi sốt ragu và tiramisu nhà làm.'
+      },
+      note: {
+        en: 'Located inside alley 172/16A Bach Dang; open daily from lunch through late dinner.',
+        vi: 'Nằm trong hẻm 172/16A Bạch Đằng, mở cửa xuyên suốt từ bữa trưa đến tối muộn mỗi ngày.'
+      }
+    },
+    {
+      id: 'bottega-26',
+      category: 'dining',
+      subcategory: 'western',
+      lat: 12.2407,
+      lng: 109.1912,
+      priceTier: '$$',
+      address: '26 To Hien Thanh, Tan Lap',
+      images: [
+        'assets/places/dining/bottega-1.jpg',
+        'assets/places/dining/bottega-2.jpg',
+        'assets/places/dining/bottega-3.jpg',
+        'assets/places/dining/bottega-5.jpg',
+        'assets/places/dining/bottega-6.jpeg'
+      ],
+      tags: { en: ['Italian Deli', 'All-Day Brunch', 'Fresh Pasta & Wine'], vi: ['Tiệm Deli Ý', 'Brunch cả ngày', 'Mì tươi & Vang'] },
+      links: {
+        googleMaps: 'https://maps.app.goo.gl/fvkrSWvPJ7bo82HEA',
+        website: 'https://bottega26.com',
+        facebook: 'https://www.facebook.com/share/16VMMp6h1y/',
+        instagram: 'https://www.instagram.com/bottega_26/',
+        phone: '+84 378 618 008',
+        zalo: 'https://zalo.me/84378618008',
+        whatsapp: 'https://wa.me/84378618008'
+      },
+      name: { en: 'Bottega 26', vi: 'Bottega 26 — Italian Deli & Kitchen' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: '08:00 to 23:00', vi: '08:00 đến 23:00' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Modern Italian deli, specialty coffee house, and kitchen serving house-baked focaccia, cured meats, handmade pasta, and rooftop wine.',
+        vi: 'Tiệm deli Ý, cà phê đặc sản và bếp mở hiện đại phục vụ bánh focaccia nướng tại chỗ, thịt nguội phô mai nhập khẩu, mì tươi thủ công và rượu vang.'
+      },
+      story: {
+        en: 'Set across a bright two-story white-and-wood space with an open kitchen on To Hien Thanh Street, Bottega 26 shifts effortlessly from morning specialty coffee and all-day brunch to evening plates of Italian cold cuts, artisan cheeses, fresh handmade pasta, and crisp pizzas.',
+        vi: 'Sở hữu không gian hai tầng sáng thoáng kết hợp gỗ mộc và bếp mở ngay trung tâm đường Tô Hiến Thành, Bottega 26 linh hoạt từ quán cà phê đặc sản và brunch buổi sáng đến điểm hẹn tối với khay thịt nguội phô mai Ý, mì tươi thủ công và pizza nóng hổi.'
+      },
+      note: {
+        en: 'Easy to reserve or order via Call, WhatsApp, or Zalo; great for morning coffee, casual brunch, or relaxed wine evenings.',
+        vi: 'Hỗ trợ đặt bàn nhanh qua điện thoại, Zalo hoặc WhatsApp; phù hợp cả cà phê sáng, ăn trưa lẫn thưởng vang buổi tối.'
+      }
+    },
+    {
+      id: 'kiwami',
+      category: 'dining',
+      subcategory: 'japanese',
+      lat: 12.2415,
+      lng: 109.1888,
+      priceTier: '$$$',
+      address: '114 Hong Bang, Tan Lap',
+      images: [
+        'assets/places/dining/kiwami-2.webp',
+        'assets/places/dining/kiwami-3.webp',
+        'assets/places/dining/kiwami-4.webp',
+        'assets/places/dining/kiwami-5.webp',
+        'assets/places/dining/kiwami-1.png'
+      ],
+      tags: { en: ['Sushi & Sashimi', 'Izakaya', 'Japanese Sake'], vi: ['Sushi & Sashimi', 'Izakaya', 'Rượu Sake'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Kiwami+Japanese+Restaurant+114+Hong+Bang+Nha+Trang',
+        facebook: 'https://www.facebook.com/kiwamijapaneserestaurant',
+        phone: '+84 34 409 2390',
+        zalo: 'https://zalo.me/84344092390'
+      },
+      name: { en: 'Kiwami Japanese Restaurant', vi: 'Nhà hàng Nhật Kiwami' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: 'Wed to Mon, 11:30–13:30 & 17:00–22:00 (Closed Tue)', vi: 'Thứ 4 đến Thứ 2, 11:30–13:30 & 17:00–22:00 (Nghỉ Thứ 3)' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Intimate Japanese sushi and izakaya dining room prized for fresh coastal sashimi, yakitori skewers, tempura, and curated sake.',
+        vi: 'Không gian ẩm thực Nhật ấm cúng nổi tiếng với sashimi hải sản tươi theo ngày, sushi chuẩn vị, xiên nướng yakitori và rượu sake.'
+      },
+      story: {
+        en: 'A favorite among Nha Trang locals and Japanese residents alike, Kiwami pairs Nha Trang’s daily seafood catch with disciplined Japanese craft. Expect glistening sashimi moriawase, delicate nigiri, crisp tempura sets, yakitori skewers, and comforting otsumami plates best enjoyed at the wooden counter with chilled sake.',
+        vi: 'Được yêu thích bởi cả thực khách địa phương lẫn cộng đồng người Nhật tại Nha Trang, Kiwami kết hợp nguồn hải sản đánh bắt trong ngày cùng kỹ thuật chế biến tinh tế của Nhật Bản. Thực đơn nổi bật với sashimi tổng hợp, sushi nigiri, tempura giòn nhẹ, xiên nướng yakitori và các món nhắm izakaya dùng kèm sake lạnh.'
+      },
+      note: {
+        en: 'Intimate seating and closed on Tuesdays—calling ahead to reserve dinner or counter seats is recommended.',
+        vi: 'Không gian ấm cúng, số bàn vừa phải và nghỉ Thứ 3 hằng tuần — nên gọi đặt bàn trước cho bữa tối.'
+      }
+    },
+    {
+      id: 'ramen-kaji',
+      category: 'dining',
+      subcategory: 'japanese',
+      lat: 12.2433,
+      lng: 109.1904,
+      priceTier: '$',
+      address: '53 Bach Dang, Tan Lap',
+      images: [
+        'assets/places/dining/ramenkaji-1.jpg',
+        'assets/places/dining/ramenkaji-2.jpg',
+        'assets/places/dining/ramenkaji-3.jpg'
+      ],
+      tags: { en: ['Authentic Ramen', 'Chashu & Ajitama', 'Casual Japanese'], vi: ['Mì Ramen Nhật', 'Thịt Chashu', 'Quán Nhật ấm cúng'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Ramen+Kaji+53+Bach+Dang+Nha+Trang',
+        facebook: 'https://www.facebook.com/ramenkaji24/',
+        phone: '+84 35 802 2755',
+        zalo: 'https://zalo.me/84358022755'
+      },
+      name: { en: 'Ramen Kaji', vi: 'Ramen Kaji Nha Trang' },
+      neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
+      hours: { en: 'Wed to Mon, 11:00–14:00 & 17:00–21:00 (Closed Tue)', vi: 'Thứ 4 đến Thứ 2, 11:00–14:00 & 17:00–21:00 (Nghỉ Thứ 3)' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Cozy neighborhood ramen shop on Bach Dang Street serving slow-simmered shoyu, tonkotsu, and miso butter ramen with seared chashu.',
+        vi: 'Quán mì ramen Nhật nhỏ ấm cúng trên đường Bạch Đằng với nước dùng ninh kỹ, thịt chashu áp chảo thơm lừng và trứng lòng đào ajitama.'
+      },
+      story: {
+        en: 'Ramen Kaji keeps things focused and soulful: rich, comforting Japanese broths ranging from classic shoyu and tonkotsu to savory miso butter, topped with torched chashu pork and soft-boiled ajitama eggs. Rounding out the menu are salmon udon bento sets, teriyaki rolls, and homestyle Japanese sides at approachable prices.',
+        vi: 'Ramen Kaji giữ trọn tinh thần của một tiệm mì Nhật bản địa: nước dùng đậm đà từ shoyu, tonkotsu truyền thống đến miso bơ béo thơm, ăn kèm thịt chashu khò lửa và trứng ngâm tương lòng đào. Quán còn có bento udon cá hồi, cuộn gà teriyaki và các món ăn kèm với mức giá rất dễ chịu.'
+      },
+      note: {
+        en: 'Closed on Tuesdays and between lunch and dinner (14:00–17:00); ideal for a quick, deeply satisfying bowl of ramen.',
+        vi: 'Nghỉ Thứ 3 và nghỉ giữa ca từ 14:00 đến 17:00; rất hợp cho bữa trưa gọn nhẹ hoặc bữa tối ấm bụng.'
+      }
+    },
+    {
       id: 'dam-market',
       category: 'shopping',
       subcategory: 'markets',
