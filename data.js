@@ -5,15 +5,11 @@ window.NHA_TRANG_DATA = {
   subcategories: {
     dining: [
       { id: 'all', en: 'All types', vi: 'Tất cả loại hình' },
-      { id: 'western', en: 'Western', vi: 'Món Âu & Mỹ' },
-      { id: 'street-food', en: 'Local Street Food', vi: 'Ẩm thực đường phố' },
       { id: 'vietnamese', en: 'Vietnamese', vi: 'Món Việt' },
-      { id: 'seafood', en: 'Seafood', vi: 'Hải sản & Ven biển' },
-      { id: 'cafe-bar', en: 'Cafe and Bar', vi: 'Cà phê & Bar' },
-      { id: 'thai', en: 'Thai', vi: 'Món Thái' },
-      { id: 'chinese', en: 'Chinese', vi: 'Món Hoa' },
-      { id: 'korean', en: 'Korean', vi: 'Món Hàn' },
-      { id: 'japanese', en: 'Japanese', vi: 'Món Nhật' }
+      { id: 'western', en: 'Western', vi: 'Món Âu & Mỹ' },
+      { id: 'asian', en: 'Asian', vi: 'Món Á' },
+      { id: 'cafe-bakery', en: 'Cafe & Bakery', vi: 'Cà phê & Tiệm bánh' },
+      { id: 'bars', en: 'Bars & Lounges', vi: 'Bar & Lounge' }
     ],
     shopping: [
       { id: 'all', en: 'All shopping', vi: 'Tất cả mua sắm' },
@@ -74,7 +70,7 @@ window.NHA_TRANG_DATA = {
     {
       id: 'sailing-club',
       category: 'dining',
-      subcategory: 'seafood',
+      subcategory: 'bars',
       lat: 12.2355,
       lng: 109.1965,
       priceTier: '$$$',
@@ -212,7 +208,7 @@ window.NHA_TRANG_DATA = {
     {
       id: 'ye',
       category: 'dining',
-      subcategory: 'seafood',
+      subcategory: 'western',
       lat: 12.2905,
       lng: 109.2044,
       priceTier: '$',
@@ -329,7 +325,7 @@ window.NHA_TRANG_DATA = {
     {
       id: 'kiwami',
       category: 'dining',
-      subcategory: 'japanese',
+      subcategory: 'asian',
       lat: 12.2415,
       lng: 109.1888,
       priceTier: '$$$',
@@ -368,7 +364,7 @@ window.NHA_TRANG_DATA = {
     {
       id: 'ramen-kaji',
       category: 'dining',
-      subcategory: 'japanese',
+      subcategory: 'asian',
       lat: 12.2433,
       lng: 109.1904,
       priceTier: '$',
@@ -405,7 +401,7 @@ window.NHA_TRANG_DATA = {
     {
       id: 'roy-sushiya',
       category: 'dining',
-      subcategory: 'japanese',
+      subcategory: 'asian',
       lat: 12.2442,
       lng: 109.1887,
       priceTier: '$$',
@@ -520,7 +516,7 @@ window.NHA_TRANG_DATA = {
     {
       id: 'sam-lor-thai',
       category: 'dining',
-      subcategory: 'thai',
+      subcategory: 'asian',
       lat: 12.2422,
       lng: 109.1895,
       priceTier: '$$',
@@ -820,6 +816,128 @@ window.NHA_TRANG_DATA = {
   /* Editorial Notes & SEO Travel Essays */
   notes: [
     {
+      id: 'nha-trang-best-things-to-do-guide',
+      topic: 'travel-guide',
+      topicLabel: { en: 'Travel Guide', vi: 'Cẩm nang du lịch' },
+      date: '2026-12-09',
+      readTime: { en: '9 min read', vi: '9 phút đọc' },
+      image: 'assets/hero-bay.jpg',
+      imageAlt: {
+        en: 'Panoramic view of Nha Trang Bay and Tran Phu Beach under clear morning light',
+        vi: 'Toàn cảnh vịnh Nha Trang và bãi biển Trần Phú nước xanh trong ánh nắng sớm'
+      },
+      relatedPlaces: ['po-nagar', 'long-son-pagoda', 'dam-market', 'xom-moi-market', 'oceanographic-museum', 'yersin-museum', 'sailing-club', 'ye'],
+      relatedNotes: ['morning-light-tran-phu', 'cham-brick-and-coastal-craft', 'where-to-eat-in-nha-trang', 'flavours-of-nha-trang', 'nha-trang-green-chili-salt-recipe'],
+      title: {
+        en: 'Best Things to Do in Nha Trang: An Editorial Travel Guide Beyond the City Beach',
+        vi: 'Cẩm Nang Du Lịch Nha Trang: 16 Trải Nghiệm Đáng Đi Từ Biển Đảo Đến Núi Rừng'
+      },
+      excerpt: {
+        en: 'Discover the best things to do in Nha Trang: serene beaches, island-hopping, Po Nagar Towers, mineral mud baths, hidden northern bays, Hon Ba Reserve, and a curated 2-day itinerary.',
+        vi: 'Cẩm nang du lịch Nha Trang chọn lọc: biển đảo, Tháp Bà Ponagar, vịnh Vân Phong, tắm bùn khoáng, cung đường Hòn Bà, mùa đẹp nhất và lịch trình 2 ngày tinh gọn từ góc nhìn bản địa.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'Nha Trang at a Glance: Setting the Right Rhythm',
+            html: '<p>The <strong>best things to do in Nha Trang</strong> reach far beyond its six-kilometer curve of palm-lined sand. Set inside a sheltered south-central bay backed by green mountains and framed by offshore islands, Khanh Hoa’s coastal capital rewards travelers who look past the beachfront strip—from accessible coral diving and eighth-century Cham brick towers to hillside mineral mud baths and misty forest drives up Hon Ba.</p><p>Rather than the preserved wooden lanes of Hoi An or the imperial quiet of Hue, Nha Trang’s appeal lies in effortless coastal access: pairing urban comfort and a growing independent dining scene with islands, waterfalls, mountains, and living heritage within an hour’s drive. For most travelers, <strong>two to three days</strong> is the sweet spot; stay longer to take a diving course or unwind along the quieter northern bays. <em>(Following Vietnam’s mid-2025 administrative merger of Ninh Thuan into Khanh Hoa province, Nha Trang remains the provincial capital, with day-to-day travel unchanged.)</em></p>'
+          },
+          {
+            heading: 'Part 1: Beaches, Diving & Island Escapes',
+            html: '<h3>1. Relax on Tran Phu Beach and Quieter Outlying Sands</h3><p>Tran Phu Beach forms the lively spine of the city, best experienced between 05:30 and 07:30 when the bay lies glass-calm and locals swim before work—see our essay <a href="#/note/morning-light-tran-phu">Morning Light Along Tran Phu Bay</a> for a slow dawn route.</p><ul><li><strong>Bai Dai (Long Beach):</strong> A wide, natural stretch south toward Cam Ranh Airport with a calmer, more open horizon.</li><li><strong>Doc Let:</strong> Pale sand and shallow turquoise water roughly an hour north, ideal for an unhurried day trip.</li><li><strong>Northern Secluded Beaches (Jungle Beach area):</strong> A laid-back stretch further north for an off-the-grid night or two.</li></ul><h3>2. Go Scuba Diving in Nha Trang Bay</h3><p>With roughly 25 dive sites clustered around nearby islands and daily departures from established dive centers, Nha Trang is Vietnam’s most accessible place to learn to dive or take a try-dive. Visibility peaks between <strong>April and August</strong>, and <strong>Whale Island</strong> further north offers even clearer water and a quieter atmosphere.</p><h3>3. Take an Island-Hopping Boat Trip</h3><p>Cruising across Nha Trang Bay—stopping to swim and snorkel around <strong>Hon Mun</strong> (the marine-park island), <strong>Hon Tam</strong>, <strong>Hon Mot</strong>, or <strong>Monkey Island</strong>—remains a coastal classic. Boat styles vary widely, from loud party cruises to smaller snorkeling and seafood boats, so confirm the itinerary before booking.</p><h3>4. Ride the Over-Sea Cable Car to VinWonders</h3><p>Gliding over the bay on the cable car to Hon Tre Island offers sweeping coastal views before landing at <strong>VinWonders</strong>, a full-scale theme park with roller coasters, a water park, an aquarium, and gardens. It is unabashedly commercial yet genuinely enjoyable for families—set aside most of a day and pack swimwear.</p>'
+          },
+          {
+            heading: 'Part 2: Heritage, Landmarks & Local Markets',
+            html: '<h3>5. Explore the Po Nagar Cham Towers</h3><p>Perched on a low granite hill overlooking fishing boats at the Cai River mouth, <a href="#/place/po-nagar">Po Nagar Cham Towers</a> are Nha Trang’s defining cultural landmark. Built between the 7th and 12th centuries, the terracotta-brick sanctuaries remain in active worship. Visit early or after 15:30 for warm light and fewer crowds, and dress with shoulders and knees covered. Pair your visit with <a href="#/note/cham-brick-and-coastal-craft">Terracotta, Silk, and Agarwood</a>, featuring <a href="#/place/xq-silk">XQ Silk Embroidery Atelier</a> and <a href="#/place/agarwood-house">Khanh Hoa Agarwood House</a>.</p><h3>6. Visit Long Son Pagoda and the White Buddha</h3><p>Set at the base of Trai Thuy Hill, <a href="#/place/long-son-pagoda">Long Son Pagoda</a> welcomes visitors with ceramic-mosaic dragons and tranquil courtyards. Behind the main hall, stone steps climb past a reclining Buddha to the towering white seated Buddha overlooking the skyline. Entry is free; politely ignore anyone outside the gate asking for entrance fees or pushing incense.</p><h3>7. See Nha Trang Cathedral (Stone Church)</h3><p>Built in the 1930s in French Gothic style atop a rocky knoll near the railway station, Nha Trang Cathedral trades pastel ornamentation for understated grey stone blocks and luminous stained glass. Visit around mass hours when the doors are open; admission is free.</p><h3>8. Pause at Hon Chong Promontory</h3><p>On the northern shoreline, Hon Chong is a natural cluster of granite boulders stacked at the water’s edge, looking back across the bay toward the mountains. It is a low-key, breezy stop that pairs effortlessly with <a href="#/place/po-nagar">Po Nagar Cham Towers</a>.</p><h3>9. Browse Dam Market and Xom Moi Market</h3><p>Set inside a distinctive circular hall near the river, <a href="#/place/dam-market">Dam Market</a> is Nha Trang’s largest working market for woven goods, dried seafood, and coffee. For an even more grounded local morning, wander <a href="#/place/xom-moi-market">Xom Moi Neighborhood Market</a> and read <a href="#/note/flavours-of-nha-trang">Flavours of Nha Trang</a> to explore local produce and coastal provisions.</p><h3>10. Visit the National Oceanographic Museum</h3><p>Located at Cau Da, the <a href="#/place/oceanographic-museum">National Oceanographic Museum</a> is one of Vietnam’s oldest marine research institutes (founded in 1922), pairing reef-fish aquariums with archival specimen halls anchored by a massive whale skeleton—a reliable rainy-day backup.</p><h3>11. Stop by the Alexandre Yersin and Khanh Hoa Museums</h3><p>Inside the Pasteur Institute grounds on Tran Phu, the <a href="#/place/yersin-museum">Alexandre Yersin Museum</a> preserves the library, brass instruments, and coastal notebooks of the Swiss-French doctor who made Nha Trang his home. Next door, the Khanh Hoa Museum showcases regional history and Cham artefacts.</p>'
+          },
+          {
+            heading: 'Part 3: Countryside, Hidden Bays & Restorative Escapes',
+            html: '<h3>12. Soak in a Mineral Mud Bath</h3><p>Nha Trang’s mineral mud baths offer a restorative half-day ritual: soaking in warm mineral mud before rinsing under hydrotherapy jets and relaxing in hillside pools, with options ranging from family resorts to quieter private tubs.</p><h3>13. Swim at Ba Ho Waterfalls</h3><p>About 20 km north of the city, Ba Ho Waterfalls wind through forest terrain in a chain of three cascades and cool natural swimming pools. Wear grippy shoes for the boulder scramble between pools and aim for a weekday morning.</p><h3>14. Escape to the Hidden Northern Bays</h3><ul><li><strong>Van Phong Bay:</strong> Roughly 60 km north, lined with empty stretches of white sand and dunes, serving as the gateway to Doc Let and Diep Son’s low-tide sandbar walk.</li><li><strong>Ninh Van Bay:</strong> A secluded, boat-access-only bay framed by granite boulders and forest, home to private hideaway resorts built for slow luxury stays.</li></ul><h3>15. Catch Sunrise at the Hon Khoi Salt Fields</h3><p>Driving north near Doc Let (about 45 km from Nha Trang), you pass the vast evaporation pans of the Hon Khoi salt fields. During the harvest season (<strong>roughly January to June</strong>), workers rake gleaming white salt mounds in the cool dawn light—best visited at sunrise before heading to Doc Let Beach.</p><h3>16. Drive Up to Hon Ba Nature Reserve</h3><p>About 60 km southwest of town, a winding 37 km mountain road climbs from coastal heat into cool, misty jungle at Hon Ba Nature Reserve, topped by a modest wooden reconstruction of Dr. Yersin’s highland research house. Midway up near the 19 km mark, <strong>Kong Forest</strong> offers canopy ziplining, jungle ATV trails, and stream rafting. Fuel up before the ascent, pack a light jacket, and check the weather before riding.</p>'
+          },
+          {
+            heading: 'Best Time to Visit & Where to Stay',
+            html: '<ul><li><strong>February to May (Peak Season):</strong> Warm, dry, and sunny with calm seas—the best window for beaches and island-hopping.</li><li><strong>June to August:</strong> Hotter and livelier, with the clearest underwater visibility for diving. Every two years (usually around June), the <strong>Nha Trang Sea Festival</strong> fills the seafront with concerts and water sports.</li><li><strong>September to December (Rainy Season):</strong> Wettest in October and November, when swells can cancel boat trips—expect quieter streets, softer hotel rates, and easy indoor alternatives.</li></ul><p>For accommodation, choose <strong>Tran Phu & Pham Van Dong</strong> for direct beach access, <strong>Tan Lap & Loc Tho</strong> a few blocks inland for quieter streets and proximity to independent dining, or <strong>Hon Tre & Ninh Van Bay</strong> for boat-access resort seclusion.</p>'
+          },
+          {
+            heading: 'Getting Around & Curated 2-Day Itinerary',
+            html: '<p>Cam Ranh International Airport (CXR) lies ~30 km south (40–50 minutes by taxi or coastal shuttle bus), while Nha Trang Railway Station sits right in the center (~8 hours from Ho Chi Minh City or Da Nang). Around town, walk or cycle along the flat seafront, use <strong>Grab</strong> for city hops, or rent a motorbike (~100,000–150,000 VND/day) for coastal day trips.</p><h3>Day 1 — Coastline, Heritage & Evening Dining</h3><ul><li><strong>Early Morning:</strong> Swim along Tran Phu Beach and wander <a href="#/place/xom-moi-market">Xom Moi Market</a> for iced coffee and breakfast.</li><li><strong>Mid-Morning:</strong> Visit <a href="#/place/po-nagar">Po Nagar Cham Towers</a> and catch the sea breeze at Hon Chong.</li><li><strong>Afternoon:</strong> Stop by <a href="#/place/long-son-pagoda">Long Son Pagoda</a> and <a href="#/place/dam-market">Dam Market</a>, then unwind with a mineral mud bath.</li><li><strong>Evening:</strong> Dine in Tan Lap or by the water—explore <a href="#/note/where-to-eat-in-nha-trang">Where to Eat in Nha Trang</a>, from sunset tables at <a href="#/place/sailing-club">Sailing Club</a> to coastal fire at <a href="#/place/ye">YÉ Coastal House</a> or charcoal beef at <a href="#/place/lac-canh">Lac Canh</a>.</li></ul><h3>Day 2 — Islands or Mountain Escape</h3><ul><li><strong>Daytime:</strong> Choose an island-hopping snorkeling trip around Hon Mun and Hon Tam, a morning dive, VinWonders with family, or a northern trip to Ba Ho Waterfalls and Doc Let.</li><li><strong>Sunset & Dinner:</strong> Return for sunset drinks and grilled bay seafood served with bright green chili sea salt—recreate it at home with our <a href="#/note/nha-trang-green-chili-salt-recipe">Green Chili Seafood Salt Recipe</a>.</li></ul>'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Nha Trang có gì đặc biệt? Góc nhìn thực tế trước khi lên đường',
+            html: '<p>Nhắc đến <strong>du lịch Nha Trang</strong>, nhiều người thường hình dung ngay đường bờ biển dài sáu cây số rợp bóng dừa dọc đại lộ Trần Phú. Nhưng nếu đi chậm lại một nhịp, thủ phủ biển của Khánh Hòa còn cất giữ nhiều lớp trải nghiệm phong phú hơn thế: từ những chuyến tàu ra đảo nước trong vắt, cụm tháp gạch Chăm hơn nghìn năm tuổi, suối khoáng bùn nóng nép dưới chân đồi đến cung đường đèo mát lạnh dẫn lên khu bảo tồn thiên nhiên Hòn Bà.</p><p>Khác với nét trầm mặc cổ kính của Hội An hay Huế, sức hút của Nha Trang nằm ở sự cân bằng giữa tiện nghi đô thị và thiên nhiên đa dạng ngay sát tầm tay. Với hầu hết du khách, <strong>2 đến 3 ngày</strong> là khoảng thời gian lý tưởng để khám phá thành phố và các đảo lân cận; bạn có thể ở lâu hơn nếu muốn học lặn biển hoặc tìm về những vịnh vắng phía Bắc. <em>(Từ giữa năm 2025, Ninh Thuận đã sáp nhập vào tỉnh Khánh Hòa với Nha Trang tiếp tục là trung tâm hành chính — trải nghiệm du lịch thực tế tại phố biển vẫn giữ nguyên nhịp sống quen thuộc.)</em></p>'
+          },
+          {
+            heading: 'Phần 1: Biển xanh, lặn ngắm san hô và những hòn đảo ngoài khơi',
+            html: '<h3>1. Tận hưởng bãi biển Trần Phú và những dải cát vắng ngoại ô</h3><p>Bãi biển trung tâm dọc đường Trần Phú đẹp nhất từ 05:30 đến 07:30 sáng, khi mặt nước phẳng lặng và không khí còn trong trẻo — bạn có thể xem thêm bài <a href="#/note/morning-light-tran-phu">Nắng sớm bên vịnh Trần Phú</a> để lên lộ trình dạo bộ buổi sáng thật thư thái.</p><ul><li><strong>Bãi Dài (Cam Lâm):</strong> Dải cát dài, thoáng đãng hướng về sân bay Cam Ranh, giữ được vẻ tự nhiên và yên tĩnh hơn biển nội đô.</li><li><strong>Dốc Lết:</strong> Cách thành phố khoảng một giờ đi xe về phía Bắc, nổi bật với cát trắng mịn và mực nước nông, rất hợp cho chuyến đi trong ngày.</li><li><strong>Bãi biển hoang sơ phía Bắc (khu vực Jungle Beach):</strong> Nằm tách biệt xa hơn nữa về phía Bắc, phù hợp cho những ai muốn tạm rời nhịp phố một hai đêm.</li></ul><h3>2. Lặn biển khám phá vịnh Nha Trang</h3><p>Nha Trang là một trong những điểm lặn biển phổ biến và dễ tiếp cận nhất Việt Nam với khoảng 25 điểm lặn quanh các hòn đảo gần bờ, rất phù hợp cho người lần đầu thử lặn hoặc học chứng chỉ cơ bản. Mùa biển trong và tầm nhìn dưới nước tốt nhất thường rơi vào <strong>tháng 4 đến tháng 8</strong>; vùng biển quanh <strong>Đảo Cá Voi (Hòn Ông)</strong> ở phía Bắc còn yên tĩnh và trong hơn nữa.</p><h3>3. Đi tàu tham quan đảo trong vịnh (Island-hopping)</h3><p>Một ngày lênh đênh trên vịnh ghé qua <strong>Hòn Mun</strong> (khu bảo tồn biển nổi tiếng với hoạt động lặn ống thở), <strong>Hòn Tằm</strong>, <strong>Hòn Một</strong> hay <strong>Đảo Khỉ</strong> là trải nghiệm kinh điển. Các tour đảo có phong cách rất khác nhau — từ tàu tiệc sôi động đến ca nô nhóm nhỏ tập trung bơi lội và dùng bữa hải sản — nên hãy hỏi kỹ loại tàu trước khi đặt.</p><h3>4. Trải nghiệm cáp treo vượt biển sang VinWonders (Hòn Tre)</h3><p>Tuyến cáp treo nối đất liền ra đảo Hòn Tre mang đến góc nhìn toàn cảnh xuống mặt vịnh trước khi dừng chân tại <strong>VinWonders</strong> với công viên nước, thủy cung, vườn thực vật và trò chơi cảm giác mạnh. Dù mang sắc thái thương mại hơn nhịp sống bản địa, đây vẫn là điểm đến rất phù hợp nếu bạn đi cùng gia đình hoặc trẻ nhỏ.</p>'
+          },
+          {
+            heading: 'Phần 2: Di sản Chăm, kiến trúc cổ và nhịp sống phố biển',
+            html: '<h3>5. Chiêm ngưỡng Tháp Bà Ponagar bên cửa sông Cái</h3><p>Tọa lạc trên đồi Cù Lao nhìn xuống dòng sông Cái, <a href="#/place/po-nagar">Tháp Bà Ponagar</a> là quần thể đền tháp gạch nung do người Chăm xây dựng từ thế kỷ VII đến thế kỷ XII và đến nay vẫn là không gian tín ngưỡng sống động. Ghé thăm vào sáng sớm hoặc sau 15:30 để đón nắng chiều dịu nhẹ và mặc trang phục lịch sự che vai, đầu gối. Đọc thêm bài <a href="#/note/cham-brick-and-coastal-craft">Gạch Chăm, lụa thêu và trầm hương xứ Khánh Hòa</a> cùng hai điểm dừng chân <a href="#/place/xq-silk">XQ Sử Quán</a> và <a href="#/place/agarwood-house">Không gian Trầm Hương</a>.</p><h3>6. Ghé thăm Chùa Long Sơn và tượng Kim Thân Phật Tổ</h3><p>Nằm dưới chân đồi Trại Thủy, <a href="#/place/long-son-pagoda">Chùa Long Sơn</a> nổi bật với mái ngói khảm gốm sứ tinh xảo và tượng Phật trắng khổng lồ trên đỉnh đồi nhìn bao quát cả thành phố. Chùa mở cửa miễn phí; hãy lịch sự bỏ qua những người tự nhận bán vé hay mời mua nhang ngoài cổng.</p><h3>7. Ngắm kiến trúc đá tại Nhà thờ Núi (Nhà thờ Chánh Tòa)</h3><p>Xây dựng từ những năm 1930 theo phong cách Gothic Pháp trên ngọn đồi đá nhỏ gần ga Nha Trang, Nhà thờ Núi gây ấn tượng bởi những khối đá xám mộc mạc và ô kính màu đón nắng. Hãy ghé quanh khung giờ mở cửa trước hoặc sau thánh lễ (miễn phí vào cửa).</p><h3>8. Dạo chơi tại Hòn Chồng phía Bắc thành phố</h3><p>Hòn Chồng là cụm đá granite tự nhiên xếp chồng lên nhau ngay mép biển phía Bắc, có tầm nhìn thoáng đãng hướng về vịnh và dãy núi phía xa — rất tiện kết hợp cùng <a href="#/place/po-nagar">Tháp Bà Ponagar</a> trong một buổi sáng hoặc chiều muộn.</p><h3>9. Khám phá Chợ Đầm và Chợ Xóm Mới</h3><p><a href="#/place/dam-market">Chợ Đầm</a> với khối kiến trúc nhà tròn đặc trưng là khu chợ lớn nhất Nha Trang để mua hải sản khô, cà phê và đồ mây tre. Nếu muốn chạm vào nhịp ẩm thực thường nhật buổi sớm, hãy ghé <a href="#/place/xom-moi-market">Chợ Xóm Mới</a> và xem thêm bài <a href="#/note/flavours-of-nha-trang">Vị biển Nha Trang: Từ chợ sớm đến nước mắm nhĩ</a>.</p><h3>10. Tham quan Viện Hải Dương Học Nha Trang</h3><p>Nằm ở khu vực Cầu Đá, <a href="#/place/oceanographic-museum">Viện Hải Dương Học</a> là một trong những cơ sở nghiên cứu biển lâu đời nhất Việt Nam (từ 1922), kết hợp thủy cung sinh vật biển và phòng trưng bày mẫu vật nổi bật với bộ xương cá voi khổng lồ — lựa chọn lý tưởng cho ngày mưa.</p><h3>11. Dừng chân tại Bảo tàng Alexandre Yersin và Bảo tàng Khánh Hòa</h3><p>Ngay trên trục đường Trần Phú, <a href="#/place/yersin-museum">Bảo tàng Alexandre Yersin</a> lưu giữ thư viện, kính thiên văn và hiện vật gắn với vị bác sĩ Thụy Sĩ – Pháp đã dành trọn đời mình cho Nha Trang. Kế bên là Bảo tàng Khánh Hòa trưng bày lịch sử địa phương và cổ vật Chăm.</p>'
+          },
+          {
+            heading: 'Phần 3: Thiên nhiên ngoại ô, vịnh ẩn và trải nghiệm thư giãn',
+            html: '<h3>12. Tắm bùn khoáng nóng Nha Trang</h3><p>Ngâm mình trong bồn bùn khoáng ấm, tắm ôn tuyền thủy liệu pháp và thả lỏng bên hồ khoáng nóng nép dưới chân đồi là nét thư giãn rất riêng của Nha Trang, có đủ lựa chọn từ tổ hợp rộng rãi cho gia đình đến bồn riêng tư yên tĩnh.</p><h3>13. Chinh phục thác Ba Hồ</h3><p>Cách trung tâm khoảng 20 km về phía Bắc, thác Ba Hồ gồm ba tầng thác và hồ nước tự nhiên mát lạnh giữa rừng. Hãy mang giày có độ bám tốt để leo qua các tảng đá lớn và ưu tiên đi vào ngày thường.</p><h3>14. Tìm về những vịnh biển yên tĩnh phía Bắc</h3><ul><li><strong>Vịnh Vân Phong:</strong> Cách thành phố khoảng 60 km, sở hữu những bãi cát trắng trải dài gần như không bóng người, là cửa ngõ dẫn ra Dốc Lết và đảo Điệp Sơn.</li><li><strong>Vịnh Ninh Vân:</strong> Nằm tách biệt và chủ yếu tiếp cận bằng tàu, nơi quy tụ những khu nghỉ dưỡng ẩn mình giữa vách đá và rừng xanh cho kỳ nghỉ riêng tư cao cấp.</li></ul><h3>15. Ngắm bình minh trên cánh đồng muối Hòn Khói</h3><p>Cách trung tâm khoảng 45 km gần Dốc Lết, đồng muối Hòn Khói là một trong những vựa muối lớn nhất cả nước. Vào mùa thu hoạch (khoảng <strong>tháng 1 đến tháng 6</strong>), hãy xuất phát từ sáng sớm để ngắm những ụ muối trắng trong nắng bình minh rồi kết hợp ghé biển Dốc Lết gần đó.</p><h3>16. Lái xe lên Khu bảo tồn thiên nhiên Hòn Bà</h3><p>Cách Nha Trang khoảng 60 km về phía Tây Nam, cung đường đèo dài 37 km uốn lượn từ vùng biển lên đỉnh núi Hòn Bà mát lạnh với ngôi nhà gỗ phục dựng của bác sĩ A. Yersin. Giữa chặng đường (km 19) có khu du lịch sinh thái <strong>Kong Forest</strong> với trượt zipline xuyên tán rừng, lái xe ATV và chèo thuyền vượt suối. Nhớ đổ đầy xăng, mang áo khoác mỏng và xem thời tiết trước khi lên đèo.</p>'
+          },
+          {
+            heading: 'Đi Nha Trang mùa nào đẹp & Ở khu vực nào?',
+            html: '<ul><li><strong>Tháng 2 – Tháng 5 (Đẹp nhất):</strong> Trời nắng ấm, ít mưa, biển êm và trong xanh — lý tưởng cho mọi hoạt động biển đảo.</li><li><strong>Tháng 6 – Tháng 8:</strong> Nắng nhiều, tầm nhìn dưới nước tốt nhất để lặn biển. Vào các năm tổ chức (2 năm một lần, quanh tháng 6), thành phố còn có <strong>Festival Biển Nha Trang</strong>.</li><li><strong>Tháng 9 – Tháng 12 (Mùa mưa):</strong> Mưa tập trung nhiều nhất vào tháng 10–11; bù lại phố biển vắng khách, giá phòng mềm hơn và có nhiều trải nghiệm trong nhà thú vị.</li></ul><p>Về lưu trú, bạn có thể chọn dọc <strong>đường biển Trần Phú – Phạm Văn Đồng</strong> để tiện đi bộ ra cát, khu <strong>trung tâm Tân Lập – Lộc Thọ</strong> yên tĩnh và gần nhiều nhà hàng ngon, hoặc các <strong>khu nghỉ dưỡng trên đảo Hòn Tre và Vịnh Ninh Vân</strong> nếu ưu tiên sự biệt lập.</p>'
+          },
+          {
+            heading: 'Di chuyển & Gợi ý lịch trình Nha Trang 2 ngày tinh gọn',
+            html: '<p>Sân bay quốc tế Cam Ranh (CXR) cách trung tâm ~30 km (40–50 phút đi taxi hoặc xe buýt sân bay), còn Ga Nha Trang nằm ngay nội đô (~8 tiếng đi tàu từ TP.HCM hoặc Đà Nẵng). Trong phố, bạn có thể đi bộ, đạp xe, đặt <strong>Grab</strong> hoặc thuê xe máy (~100.000 – 150.000 VNĐ/ngày) để tự khám phá ngoại ô.</p><h3>Ngày 1: Di sản, phố biển và ẩm thực tuyển chọn</h3><ul><li><strong>Sáng sớm:</strong> Bơi biển Trần Phú và ghé <a href="#/place/xom-moi-market">Chợ Xóm Mới</a> uống cà phê, ăn sáng.</li><li><strong>Giữa sáng:</strong> Tham quan <a href="#/place/po-nagar">Tháp Bà Ponagar</a> và đón gió biển tại Hòn Chồng.</li><li><strong>Trưa – Chiều:</strong> Ghé <a href="#/place/long-son-pagoda">Chùa Long Sơn</a>, dạo <a href="#/place/dam-market">Chợ Đầm</a> rồi thư giãn với liệu trình tắm bùn khoáng nóng.</li><li><strong>Tối:</strong> Dùng bữa tại khu Tân Lập hoặc ven vịnh — xem <a href="#/note/where-to-eat-in-nha-trang">Cẩm nang ăn gì ở Nha Trang</a>, từ <a href="#/place/sailing-club">Sailing Club</a> ven cát đến <a href="#/place/ye">YÉ Coastal House</a> hay <a href="#/place/lac-canh">Bò Nướng Lạc Cảnh</a>.</li></ul><h3>Ngày 2: Vịnh đảo hoặc thiên nhiên ngoại ô</h3><ul><li><strong>Ban ngày:</strong> Đi tour đảo lặn ngắm san hô quanh Hòn Mun – Hòn Tằm, học lặn biển, sang VinWonders cùng gia đình hoặc đổi gió lên thác Ba Hồ – Dốc Lết.</li><li><strong>Chiều muộn:</strong> Ngắm hoàng hôn và thưởng thức hải sản chấm muối ớt xanh — bạn có thể tự pha tại nhà theo <a href="#/note/nha-trang-green-chili-salt-recipe">Công thức muối ớt xanh chuẩn vị biển Nha Trang</a>.</li></ul>'
+          }
+        ]
+      },
+      faqs: {
+        en: [
+          {
+            q: 'How many days do you need in Nha Trang?',
+            a: 'Two to three days is enough to cover Nha Trang’s cultural landmarks, enjoy a mineral mud bath, and take an island-hopping trip. Plan 4–5 days if you want to take a diving course or stay at a secluded bay resort.'
+          },
+          {
+            q: 'When is the best time to visit Nha Trang?',
+            a: 'The best overall weather runs from February to May, with dry skies and calm seas. April to August offers the clearest underwater visibility for diving, whereas October and November bring the heaviest rain.'
+          },
+          {
+            q: 'What can you do in Nha Trang when it rains?',
+            a: 'Rainy days pair well with indoor mineral mud baths, the National Oceanographic Museum, the Alexandre Yersin Museum, covered Dam Market stalls, and unhurried dining in Tan Lap.'
+          },
+          {
+            q: 'How far is Cam Ranh Airport from Nha Trang?',
+            a: 'Cam Ranh International Airport (CXR) sits about 30 km south of downtown Nha Trang, a 40-to-50-minute ride by taxi, private transfer, or coastal airport shuttle bus.'
+          },
+          {
+            q: 'Should I visit Dam Market or Xom Moi Market?',
+            a: 'Visit Dam Market for its iconic circular hall, dried seafood, and woven goods; head to Xom Moi Market early in the morning for an authentic local produce market and street breakfast.'
+          }
+        ],
+        vi: [
+          {
+            q: 'Đi du lịch Nha Trang mấy ngày là đủ?',
+            a: 'Khoảng 2 đến 3 ngày là vừa đủ để khám phá các điểm văn hóa trung tâm (Tháp Bà Ponagar, Chùa Long Sơn, Chợ Đầm), tắm bùn khoáng và dành trọn một ngày đi đảo. Nếu muốn học lặn biển hoặc nghỉ dưỡng tại Vịnh Ninh Vân, hãy lên kế hoạch 4–5 ngày.'
+          },
+          {
+            q: 'Nha Trang mùa nào đẹp nhất để đi biển và lặn san hô?',
+            a: 'Thời điểm đẹp nhất là từ tháng 2 đến tháng 5 khi trời nắng ráo, biển êm và trong xanh. Từ tháng 4 đến tháng 8 là khung thời gian có tầm nhìn dưới nước tốt nhất cho hoạt động lặn biển, trong khi tháng 10–11 thường có mưa và sóng lớn.'
+          },
+          {
+            q: 'Chơi gì ở Nha Trang khi trời mưa?',
+            a: 'Vào những ngày mưa, bạn vẫn có thể trải nghiệm tắm bùn khoáng nóng, tham quan Viện Hải Dương Học, Bảo tàng Alexandre Yersin, dạo Chợ Đầm có mái che hoặc khám phá các nhà hàng và tiệm cà phê đặc sản tại khu Tân Lập.'
+          },
+          {
+            q: 'Từ sân bay Cam Ranh về trung tâm Nha Trang bao xa?',
+            a: 'Sân bay quốc tế Cam Ranh (CXR) cách trung tâm Nha Trang khoảng 30 km về phía Nam, mất khoảng 40–50 phút di chuyển bằng taxi, xe đặt trước hoặc xe buýt sân bay chạy dọc đường Trần Phú.'
+          },
+          {
+            q: 'Nên đi Chợ Đầm hay Chợ Xóm Mới ở Nha Trang?',
+            a: 'Ghé Chợ Đầm nếu bạn muốn ngắm kiến trúc nhà tròn biểu tượng và mua hải sản khô, đồ mây tre làm quà. Chọn Chợ Xóm Mới vào sáng sớm nếu bạn muốn trải nghiệm chợ dân sinh thực thụ với đồ ăn sáng địa phương và nông sản tươi.'
+          }
+        ]
+      }
+    },
+    {
       id: 'where-to-eat-in-nha-trang',
       topic: 'dining',
       topicLabel: { en: 'Dining Guide', vi: 'Cẩm nang ẩm thực' },
@@ -827,6 +945,7 @@ window.NHA_TRANG_DATA = {
       readTime: { en: '5 min read', vi: '5 phút đọc' },
       image: 'assets/chapter-dining.jpg',
       relatedPlaces: ['livin', 'lola', 'barrique', 'ye', 'sailing-club', 'lac-canh'],
+      relatedNotes: ['nha-trang-best-things-to-do-guide', 'flavours-of-nha-trang', 'nha-trang-green-chili-salt-recipe'],
       title: {
         en: 'Where to Eat in Nha Trang: From Smokehouses and Tapas to Coastal Fire',
         vi: 'Ăn gì ở Nha Trang: Từ bếp nướng Mỹ, tapas Tây Ban Nha đến ẩm thực biển'
@@ -874,6 +993,7 @@ window.NHA_TRANG_DATA = {
       readTime: { en: '4 min read', vi: '4 phút đọc' },
       image: 'assets/hero-bay.jpg',
       relatedPlaces: ['xom-moi-market', 'yersin-museum', 'dam-market'],
+      relatedNotes: ['nha-trang-best-things-to-do-guide', 'flavours-of-nha-trang'],
       title: {
         en: 'Morning Light Along Tran Phu Bay: A Slow Walk Before Nine',
         vi: 'Nắng sớm bên vịnh Trần Phú: Một vòng dạo phố biển trước 9 giờ sáng'
@@ -921,6 +1041,7 @@ window.NHA_TRANG_DATA = {
       readTime: { en: '4 min read', vi: '4 phút đọc' },
       image: 'assets/chapter-art.jpg',
       relatedPlaces: ['po-nagar', 'xq-silk', 'agarwood-house', 'long-thanh-gallery'],
+      relatedNotes: ['nha-trang-best-things-to-do-guide', 'morning-light-tran-phu'],
       title: {
         en: 'Terracotta, Silk, and Agarwood: Living Craft in Khanh Hoa',
         vi: 'Gạch Chăm, lụa thêu và trầm hương: Dấu ấn thủ công xứ Khánh Hòa'
@@ -968,6 +1089,7 @@ window.NHA_TRANG_DATA = {
       readTime: { en: '5 min read', vi: '5 phút đọc' },
       image: 'assets/places/dining/lacala.jpg',
       relatedPlaces: ['xom-moi-market', 'dam-market', 'barrique', 'bottega-26', 'ye', 'la-cala'],
+      relatedNotes: ['nha-trang-best-things-to-do-guide', 'where-to-eat-in-nha-trang', 'nha-trang-green-chili-salt-recipe'],
       title: {
         en: 'Flavours of Nha Trang: Morning Markets, Liquid Amber, and Coastal Provisions',
         vi: 'Vị biển Nha Trang: Từ chợ sớm, nước mắm nhĩ đến những tiệm đặc sản tuyển chọn'
@@ -1023,6 +1145,7 @@ window.NHA_TRANG_DATA = {
       readTime: { en: '3 min read', vi: '3 phút đọc' },
       image: 'assets/places/dining/ye-2.jpg',
       relatedPlaces: ['xom-moi-market', 'ye', 'sailing-club', 'lac-canh'],
+      relatedNotes: ['nha-trang-best-things-to-do-guide', 'flavours-of-nha-trang', 'where-to-eat-in-nha-trang'],
       title: {
         en: 'Take Nha Trang Home: The Recipe for Coastal Green Chili Seafood Salt',
         vi: 'Mang vị Nha Trang về nhà: Công thức muối ớt xanh chấm hải sản chuẩn vị biển'
@@ -1207,6 +1330,8 @@ window.TRANSLATIONS = {
     readNoteCta: 'Read note',
     backToNotes: 'Back to Notes',
     mentionedPlacesTitle: 'Places mentioned in this note',
+    relatedNotesTitle: 'Continue reading',
+    noteFaqTitle: 'Frequently asked questions',
     diningFlavoursEyebrow: 'Flavours of Nha Trang',
     diningFlavoursLead: 'Beyond the dinner table: trace the city’s coastal pantry from dawn markets and artisan delis to a house-made recipe you can take home.',
     diningCardMarketsEyebrow: 'Journal Essay',
@@ -1352,6 +1477,8 @@ window.TRANSLATIONS = {
     readNoteCta: 'Đọc bài viết',
     backToNotes: 'Quay lại Tản mạn',
     mentionedPlacesTitle: 'Các địa điểm xuất hiện trong bài',
+    relatedNotesTitle: 'Bài viết liên quan',
+    noteFaqTitle: 'Câu hỏi thường gặp',
     diningFlavoursEyebrow: 'Vị biển Nha Trang',
     diningFlavoursLead: 'Không chỉ dừng ở bàn tiệc tối: khám phá hành trình ẩm thực phố biển từ chợ sớm, tiệm đặc sản – hầm rượu đến công thức mang về nhà.',
     diningCardMarketsEyebrow: 'Bài viết chuyên đề',

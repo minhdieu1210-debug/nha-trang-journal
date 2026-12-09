@@ -377,11 +377,12 @@
           ? catPlaces.length
           : catPlaces.filter((p) => p.subcategory === sub.id).length;
 
+      if (count === 0 && sub.id !== 'all') return;
+
       const li = document.createElement('li');
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = `sidebar-sub-btn${state.subcategory === sub.id ? ' is-active' : ''}`;
-      btn.disabled = count === 0 && sub.id !== 'all';
       btn.innerHTML = `<span>${sub[state.lang]}</span><span class="sidebar-sub-count">(${count})</span>`;
       btn.addEventListener('click', () => {
         navigateTo(sub.id === 'all' ? `#/${cat}` : `#/${cat}/${sub.id}`);
@@ -1021,6 +1022,52 @@
     if (metaDesc) metaDesc.setAttribute('content', note.excerpt[state.lang]);
 
     const mentioned = (note.relatedPlaces || []).map(placeById).filter(Boolean);
+    const relatedNotes = (note.relatedNotes || [])
+      .map((id) => (DATA.notes || []).find((n) => n.id === id))
+      .filter(Boolean);
+    const faqs = (note.faqs && note.faqs[state.lang]) || [];
+    const heroAlt = (note.imageAlt && note.imageAlt[state.lang]) || note.title[state.lang];
+
+    // Inject dynamic JSON-LD (Article + BreadcrumbList + optional FAQPage)
+    let ldScript = document.getElementById('note-jsonld');
+    if (!ldScript) {
+      ldScript = document.createElement('script');
+      ldScript.id = 'note-jsonld';
+      ldScript.type = 'application/ld+json';
+      document.head.appendChild(ldScript);
+    }
+    const graph = [
+      {
+        '@type': 'Article',
+        headline: note.title[state.lang],
+        description: note.excerpt[state.lang],
+        datePublished: note.date,
+        dateModified: note.date,
+        inLanguage: state.lang === 'vi' ? 'vi-VN' : 'en',
+        image: new URL(note.image, window.location.href).href,
+        author: { '@type': 'Organization', name: t('brand') },
+        publisher: { '@type': 'Organization', name: t('brand') }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: t('navHome'), item: new URL('#/', window.location.href).href },
+          { '@type': 'ListItem', position: 2, name: t('notesPageTitle'), item: new URL('#/notes', window.location.href).href },
+          { '@type': 'ListItem', position: 3, name: note.title[state.lang], item: window.location.href }
+        ]
+      }
+    ];
+    if (faqs.length > 0) {
+      graph.push({
+        '@type': 'FAQPage',
+        mainEntity: faqs.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a }
+        }))
+      });
+    }
+    ldScript.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
 
     bodyEl.innerHTML = `
       <header class="note-article-head">
@@ -1034,7 +1081,7 @@
       </header>
 
       <figure class="note-article-hero">
-        <img src="${note.image}" alt="${note.title[state.lang]}" fetchpriority="high" decoding="async">
+        <img src="${note.image}" alt="${heroAlt}" fetchpriority="high" decoding="async">
       </figure>
 
       <div class="note-prose">
@@ -1043,17 +1090,56 @@
             (sec) => `
           <section class="note-prose-section">
             <h2>${sec.heading}</h2>
-            <p>${sec.body}</p>
+            ${sec.html ? sec.html : `<p>${sec.body}</p>`}
           </section>`
           )
           .join('')}
       </div>
 
       ${
+        faqs.length > 0
+          ? `<section class="note-faq" aria-labelledby="note-faq-heading">
+              <h2 id="note-faq-heading">${t('noteFaqTitle')}</h2>
+              <div class="note-faq-list">
+                ${faqs
+                  .map(
+                    (item, idx) => `
+                  <details class="note-faq-item"${idx === 0 ? ' open' : ''}>
+                    <summary>${item.q}</summary>
+                    <p>${item.a}</p>
+                  </details>`
+                  )
+                  .join('')}
+              </div>
+            </section>`
+          : ''
+      }
+
+      ${
         mentioned.length > 0
           ? `<section class="note-mentioned">
               <h2>${t('mentionedPlacesTitle')}</h2>
               <div class="collection-grid" id="note-mentioned-grid"></div>
+            </section>`
+          : ''
+      }
+
+      ${
+        relatedNotes.length > 0
+          ? `<section class="note-related-notes">
+              <h2>${t('relatedNotesTitle')}</h2>
+              <div class="related-notes-grid">
+                ${relatedNotes
+                  .map(
+                    (rn) => `
+                  <a href="#/note/${rn.id}" class="related-note-card">
+                    <span class="related-note-meta">${rn.topicLabel[state.lang]} · ${rn.readTime[state.lang]}</span>
+                    <strong>${rn.title[state.lang]}</strong>
+                    <p>${rn.excerpt[state.lang]}</p>
+                  </a>`
+                  )
+                  .join('')}
+              </div>
             </section>`
           : ''
       }
