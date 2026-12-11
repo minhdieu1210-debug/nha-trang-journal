@@ -17,10 +17,12 @@
     lastCategoryRoute: 'dining',
     colSearch: '',
     colOpenNow: false,
+    colMood: null,
     wsSearch: '',
     wsCat: 'all',
     wsPrice: 'all',
     wsOpenNow: false,
+    wsMood: null,
     userPos: null,
     activeDay: 1,
     itinerary: { 1: [], 2: [] },
@@ -237,6 +239,29 @@
     fitMapToDay(state.activeDay);
   }
 
+  function loadSignature3DayItinerary() {
+    const plan = DATA.signature3DayItinerary;
+    if (!plan) return;
+    state.itinerary = {
+      1: [...(plan[1] || [])],
+      2: [...(plan[2] || [])],
+      3: [...(plan[3] || [])]
+    };
+    state.activeDay = 1;
+    saveStorage();
+    if (state.route !== 'trip') {
+      navigateTo('#/trip');
+    } else {
+      renderCurrentView();
+      fitMapToDay(1);
+    }
+    const status = document.getElementById('trip-status-line');
+    if (status) {
+      status.textContent = t('loaded3DayToast');
+      setTimeout(() => (status.textContent = ''), 3200);
+    }
+  }
+
   function buildGmapsUrl(dayNum) {
     const stops = (state.itinerary[dayNum] || []).map(placeById).filter(Boolean);
     if (stops.length === 0) return 'https://www.google.com/maps/search/?api=1&query=Nha+Trang+Vietnam';
@@ -399,6 +424,7 @@
     const filtered = catPlaces.filter((p) => {
       if (state.subcategory !== 'all' && p.subcategory !== state.subcategory) return false;
       if (state.colOpenNow && !isPlaceOpenNow(p.id)) return false;
+      if (state.colMood && DATA.moodFilters && DATA.moodFilters[state.colMood] && !DATA.moodFilters[state.colMood].includes(p.id)) return false;
       if (!q) return true;
       return [p.name.en, p.name.vi, p.neighborhood.en, p.neighborhood.vi, p.summary.en, p.summary.vi]
         .join(' ')
@@ -678,6 +704,7 @@
       if (state.wsCat !== 'all' && p.category !== state.wsCat) return false;
       if (state.wsPrice !== 'all' && p.priceTier !== state.wsPrice) return false;
       if (state.wsOpenNow && !isPlaceOpenNow(p.id)) return false;
+      if (state.wsMood && DATA.moodFilters && DATA.moodFilters[state.wsMood] && !DATA.moodFilters[state.wsMood].includes(p.id)) return false;
       if (!q) return true;
       return [p.name.en, p.name.vi, p.neighborhood.en, p.neighborhood.vi, p.address]
         .join(' ')
@@ -1262,6 +1289,18 @@
       e.currentTarget.setAttribute('aria-pressed', String(state.colOpenNow));
       renderCollectionView();
     });
+    document.querySelectorAll('[data-col-mood]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mood = btn.getAttribute('data-col-mood');
+        state.colMood = state.colMood === mood ? null : mood;
+        document.querySelectorAll('[data-col-mood]').forEach((b) => {
+          const active = b.getAttribute('data-col-mood') === state.colMood;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        renderCollectionView();
+      });
+    });
     document.getElementById('col-search').addEventListener('input', (e) => {
       state.colSearch = e.target.value;
       renderCollectionView();
@@ -1285,7 +1324,28 @@
       e.currentTarget.setAttribute('aria-pressed', String(state.wsOpenNow));
       renderWorkspace();
     });
+    document.querySelectorAll('[data-ws-mood]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mood = btn.getAttribute('data-ws-mood');
+        state.wsMood = state.wsMood === mood ? null : mood;
+        document.querySelectorAll('[data-ws-mood]').forEach((b) => {
+          const active = b.getAttribute('data-ws-mood') === state.wsMood;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        renderWorkspace();
+      });
+    });
     document.getElementById('ws-gps-btn').addEventListener('click', requestGPS);
+
+    const load3DayBtn = document.getElementById('load-3day-btn');
+    if (load3DayBtn) load3DayBtn.addEventListener('click', loadSignature3DayItinerary);
+    document.addEventListener('click', (e) => {
+      if (e.target.closest('[data-load-3day]')) {
+        e.preventDefault();
+        loadSignature3DayItinerary();
+      }
+    });
 
     document.getElementById('preset-walk-select').addEventListener('change', (e) => {
       if (e.target.value) {

@@ -12,17 +12,17 @@ window.NHA_TRANG_DATA = {
       { id: 'bars', en: 'Bars & Lounges', vi: 'Bar & Lounge' }
     ],
     shopping: [
-      { id: 'all', en: 'All shopping', vi: 'Tất cả mua sắm' },
+      { id: 'all', en: 'All shopping & wellness', vi: 'Tất cả mua sắm & thư giãn' },
       { id: 'markets', en: 'Local Markets', vi: 'Chợ địa phương' },
-      { id: 'silk-craft', en: 'Silk and Craft', vi: 'Lụa & Thủ công' },
       { id: 'agarwood', en: 'Agarwood and Scent', vi: 'Trầm hương' },
-      { id: 'boutiques', en: 'Boutiques', vi: 'Cửa hàng & Tổ hợp' }
+      { id: 'boutiques', en: 'Boutiques', vi: 'Cửa hàng & Tổ hợp' },
+      { id: 'wellness', en: 'Mud Baths & Hot Springs', vi: 'Tắm bùn & Khoáng nóng' }
     ],
     art: [
-      { id: 'all', en: 'All art and heritage', vi: 'Tất cả nghệ thuật' },
+      { id: 'all', en: 'All art and heritage', vi: 'Tất cả nghệ thuật & di sản' },
       { id: 'heritage', en: 'Cham and Heritage', vi: 'Di sản & Cổ tự' },
-      { id: 'galleries', en: 'Galleries', vi: 'Phòng trưng bày' },
-      { id: 'museums', en: 'Museums', vi: 'Bảo tàng' }
+      { id: 'museums', en: 'Museums', vi: 'Bảo tàng' },
+      { id: 'performing-arts', en: 'Theaters & Sea Escapes', vi: 'Nhà hát & Biển đảo' }
     ]
   },
   places: [
@@ -43,12 +43,12 @@ window.NHA_TRANG_DATA = {
       tags: { en: ['American BBQ', 'Smokehouse', 'Craft Beer'], vi: ['BBQ Mỹ', 'Thịt xông khói', 'Bia thủ công'] },
       links: {
         googleMaps: 'https://www.google.com/maps/search/?api=1&query=LIVIN+Barbecue+Steakhouse+5A+Ngo+Thoi+Nhiem+Nha+Trang',
-        website: 'https://livin.vn',
+        website: 'https://livin.vn/?utm_source=nhatrangjournal&utm_medium=citymap&utm_campaign=livin_place',
         facebook: 'https://www.facebook.com/livincollective',
         instagram: 'https://www.instagram.com/livin.nhatrang',
         phone: '+84 258 351 0889',
         zalo: 'https://zalo.me/842583510889',
-        whatsapp: 'https://wa.me/842583510889'
+        whatsapp: 'https://wa.me/842583510889?text=Hi%20LIVIN%2C%20I%20found%20you%20on%20Nha%20Trang%20Journal%20and%20would%20like%20to%20book%20a%20table.'
       },
       name: { en: 'LIVIN Barbecue & Steakhouse', vi: 'Nhà hàng LIVIN Barbecue & Steakhouse' },
       neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
@@ -115,6 +115,9 @@ window.NHA_TRANG_DATA = {
       lng: 109.1912,
       priceTier: '$$',
       address: '77 Nguyen Binh Khiem, Xuong Huan',
+      images: [
+        'assets/places/dining/lac-canh-1.jpg'
+      ],
       name: { en: 'Lac Canh Grilled Beef', vi: 'Bò Nướng Lạc Cảnh' },
       neighborhood: { en: 'Xuong Huan', vi: 'Xương Huân' },
       hours: { en: '10:30 to 22:00', vi: '10:30 đến 22:00' },
@@ -149,7 +152,7 @@ window.NHA_TRANG_DATA = {
         instagram: 'https://www.instagram.com/lolataperia.nt',
         phone: '+84 258 351 0889',
         zalo: 'https://zalo.me/842583510889',
-        whatsapp: 'https://wa.me/842583510889'
+        whatsapp: 'https://wa.me/842583510889?text=Hola%20Lola%20Taperia%2C%20I%20found%20you%20on%20Nha%20Trang%20Journal%20and%20would%20like%20to%20reserve%20a%20table.'
       },
       name: { en: 'Lola Taperia', vi: 'Nhà hàng Lola Tapería' },
       neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
@@ -552,6 +555,83 @@ window.NHA_TRANG_DATA = {
       }
     },
     {
+      id: 'la-bonita',
+      category: 'dining',
+      subcategory: 'western',
+      lat: 12.2882,
+      lng: 109.2054,
+      priceTier: '$$$',
+      address: 'Level 1, Tower A, voco Scenia Bay, 25–26 Pham Van Dong',
+      images: [
+        'assets/places/dining/labonita-1.jpg',
+        'assets/places/dining/labonita-2.jpg',
+        'assets/places/dining/labonita-3.jpg',
+        'assets/places/dining/labonita-4.jpg',
+        'assets/places/dining/labonita-5.jpg'
+      ],
+      tags: { en: ['Mediterranean', 'Spanish & Italian', 'Open Kitchen'], vi: ['Địa Trung Hải', 'Tây Ban Nha & Ý', 'Bếp mở & Vang'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=La+Bonita+voco+Scenia+Bay+Nha+Trang',
+        facebook: 'https://www.facebook.com/LaBonitaNhaTrang',
+        phone: '+84 88 852 17 68',
+        zalo: 'https://zalo.me/84888521768',
+        whatsapp: 'https://wa.me/84888521768'
+      },
+      name: { en: 'La Bonita Mediterranean Restaurant', vi: 'Nhà hàng Địa Trung Hải La Bonita' },
+      neighborhood: { en: 'Bac Nha Trang (Pham Van Dong)', vi: 'Bắc Nha Trang (Phạm Văn Đồng)' },
+      hours: { en: '17:00 to 23:00', vi: '17:00 đến 23:00' },
+      duration: { en: '2 hrs', vi: '2 giờ' },
+      summary: {
+        en: 'Warm Spanish-and-Italian Mediterranean dining room at voco Scenia Bay featuring lobster paella, wood-fired pizzas, handmade pastas, Josper grills, and Iberian wines.',
+        vi: 'Không gian ẩm thực Địa Trung Hải (Tây Ban Nha & Ý) tại voco Scenia Bay với cơm paella tôm hùm, pizza lò củi, mì tươi thủ công, nướng Josper và hầm vang chọn lọc.'
+      },
+      story: {
+        en: 'Located on Level 1 of Tower A at voco Scenia Bay along northern Nha Trang’s Pham Van Dong coast, La Bonita brings lively Mediterranean conviviality to the evening table. Centered around an interactive open kitchen and wood-fired oven, the menu pairs Spanish classics like saffron seafood paella and Josper-grilled cuts with handmade Italian pastas, blistered pizzas, vermouth aperitivos, and Iberian bottles.',
+        vi: 'Tọa lạc tại tầng 1 Tháp A khách sạn voco Scenia Bay bên cung đường biển Phạm Văn Đồng phía Bắc, La Bonita mang tinh thần ẩm thực Địa Trung Hải phóng khoáng cho những buổi tối thong thả. Quây quần quanh khu bếp mở và lò củi ấm áp, thực đơn kết hợp paella hải sản Tây Ban Nha, thịt nướng lò Josper cùng mì tươi Ý thủ công, pizza nướng giòn và danh mục rượu vang phong phú.'
+      },
+      note: {
+        en: 'Arrive around sunset for aperitivo drinks before dinner; ideal for couples and celebratory coastal evenings.',
+        vi: 'Nên đến từ lúc hoàng hôn để nhâm nhi aperitivo trước bữa tối; rất phù hợp cho cặp đôi hoặc buổi tối kỷ niệm.'
+      }
+    },
+    {
+      id: 'bakeboy',
+      category: 'dining',
+      subcategory: 'cafe-bakery',
+      lat: 12.2738,
+      lng: 109.2038,
+      priceTier: '$',
+      address: 'Kiot 04–06, OC1A Muong Thanh Vien Trieu, 5 Pham Van Dong',
+      images: [
+        'assets/places/dining/bakeboy-1.jpg',
+        'assets/places/dining/bakeboy-2.jpg'
+      ],
+      tags: { en: ['Artisan Bakery', 'All-Day Brunch', 'Specialty Coffee'], vi: ['Tiệm bánh Âu', 'Brunch cả ngày', 'Cà phê đặc sản'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Bakeboy+Bakery+Coffee+5+Pham+Van+Dong+Nha+Trang',
+        website: 'https://bakeboy.vn',
+        facebook: 'https://www.facebook.com/bakeboycoffee',
+        phone: '+84 98 194 86 94',
+        zalo: 'https://zalo.me/84981948694'
+      },
+      name: { en: 'Bakeboy — Bakery & Coffee', vi: 'Bakeboy — Tiệm bánh & Cà phê' },
+      neighborhood: { en: 'Hon Chong (Pham Van Dong)', vi: 'Hòn Chồng (Phạm Văn Đồng)' },
+      hours: { en: '07:00 to 22:00', vi: '07:00 đến 22:00' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Sunlit European-style bakery and coffee house near Hon Chong serving freshly laminated croissants, sourdough brunch plates, cakes, and specialty coffee.',
+        vi: 'Tiệm bánh Âu và cà phê tràn ngập nắng gần Hòn Chồng với bánh croissant nướng mới mỗi sáng, thực đơn brunch hiện đại, bánh ngọt và cà phê đặc sản.'
+      },
+      story: {
+        en: 'Set along the northern promenade at Muong Thanh Vien Trieu just steps from Hon Chong beach, Bakeboy pairs playful contemporary design with serious European baking. Mornings fill with the scent of flaky croissants, brioche, and fresh espresso, alongside hearty brunch plates like salmon avocado toast and eggs Benedict.',
+        vi: 'Nằm ngay khối đế Mường Thanh Viễn Triều cách bãi biển Hòn Chồng vài bước chân, Bakeboy kết hợp không gian trẻ trung đầy nắng với quầy bánh nướng phong cách châu Âu chuẩn mực. Buổi sáng ở đây thơm lừng mùi croissant giòn xốp, bánh ngọt thủ công và cà phê pha máy, đi kèm các đĩa brunch như bánh mì bơ cá hồi và trứng chần Benedict.'
+      },
+      note: {
+        en: 'Popular during the 08:00–10:30 morning rush; visit after 11:00 for a quieter pastry and coffee break.',
+        vi: 'Khá đông vào khung giờ ăn sáng 08:00–10:30; ghé sau 11:00 sẽ dễ chọn bàn yên tĩnh hơn.'
+      }
+    },
+    {
       id: 'dam-market',
       category: 'shopping',
       subcategory: 'markets',
@@ -559,6 +639,9 @@ window.NHA_TRANG_DATA = {
       lng: 109.1917,
       priceTier: '$',
       address: 'Ben Cho, Van Thanh',
+      images: [
+        'assets/places/shopping/dam-market-1.jpg'
+      ],
       name: { en: 'Dam Market', vi: 'Chợ Đầm Nha Trang' },
       neighborhood: { en: 'Van Thanh', vi: 'Vạn Thạnh' },
       hours: { en: '06:00 to 18:00', vi: '06:00 đến 18:00' },
@@ -573,27 +656,6 @@ window.NHA_TRANG_DATA = {
       }
     },
     {
-      id: 'xq-silk',
-      category: 'shopping',
-      subcategory: 'silk-craft',
-      lat: 12.2371,
-      lng: 109.1962,
-      priceTier: '$$$',
-      address: '64 Tran Phu, Loc Tho',
-      name: { en: 'XQ Silk Embroidery Atelier', vi: 'XQ Sử Quán Thêu Tay' },
-      neighborhood: { en: 'Tran Phu', vi: 'Trần Phú' },
-      hours: { en: '08:00 to 21:00', vi: '08:00 đến 21:00' },
-      duration: { en: '1 hr', vi: '1 giờ' },
-      summary: {
-        en: 'Quiet silk hand-embroidery workshop and gallery where artisans stitch coastal scenes and fine textiles.',
-        vi: 'Không gian trưng bày và xưởng thêu tay lụa tơ tằm tinh xảo với các tác phẩm phong cảnh biển Việt Nam.'
-      },
-      note: {
-        en: 'Watch artisans working at wooden frames in the inner courtyard; smaller embroidered scarves travel easily.',
-        vi: 'Bạn có thể quan sát nghệ nhân thêu trực tiếp tại sân trong và chọn khăn lụa thêu làm quà tinh tế.'
-      }
-    },
-    {
       id: 'agarwood-house',
       category: 'shopping',
       subcategory: 'agarwood',
@@ -601,6 +663,9 @@ window.NHA_TRANG_DATA = {
       lng: 109.1960,
       priceTier: '$$',
       address: '2/4 Square, Tran Phu, Loc Tho',
+      images: [
+        'assets/places/shopping/agarwood-house-1.jpg'
+      ],
       name: { en: 'Khanh Hoa Agarwood House', vi: 'Không gian Trầm Hương Khánh Hòa' },
       neighborhood: { en: '2/4 Square', vi: 'Quảng trường 2/4' },
       hours: { en: '08:30 to 21:30', vi: '08:30 đến 21:30' },
@@ -622,6 +687,9 @@ window.NHA_TRANG_DATA = {
       lng: 109.1955,
       priceTier: '$$',
       address: '20 Tran Phu, Loc Tho',
+      images: [
+        'assets/places/shopping/nha-trang-center-1.jpg'
+      ],
       name: { en: 'Nha Trang Center Promenade', vi: 'Tổ hợp Mua sắm Nha Trang Center' },
       neighborhood: { en: 'North Tran Phu', vi: 'Bắc Trần Phú' },
       hours: { en: '09:00 to 22:00', vi: '09:00 đến 22:00' },
@@ -643,6 +711,9 @@ window.NHA_TRANG_DATA = {
       lng: 109.1879,
       priceTier: '$',
       address: '49 Ngo Gia Tu, Tan Lap',
+      images: [
+        'assets/places/shopping/xom-moi-market-1.jpg'
+      ],
       name: { en: 'Xom Moi Neighborhood Market', vi: 'Chợ Xóm Mới' },
       neighborhood: { en: 'Tan Lap', vi: 'Tân Lập' },
       hours: { en: '05:30 to 17:30', vi: '05:30 đến 17:30' },
@@ -664,6 +735,9 @@ window.NHA_TRANG_DATA = {
       lng: 109.1955,
       priceTier: '$',
       address: '61 Hai Thang Tu, Vinh Phuoc',
+      images: [
+        'assets/places/art/po-nagar-1.jpg'
+      ],
       name: { en: 'Po Nagar Cham Towers', vi: 'Tháp Bà Ponagar' },
       neighborhood: { en: 'Cai River Estuary', vi: 'Cửa sông Cái' },
       hours: { en: '06:00 to 17:30', vi: '06:00 đến 17:30' },
@@ -678,27 +752,6 @@ window.NHA_TRANG_DATA = {
       }
     },
     {
-      id: 'long-thanh-gallery',
-      category: 'art',
-      subcategory: 'galleries',
-      lat: 12.2530,
-      lng: 109.1915,
-      priceTier: 'Free',
-      address: '126 Hoang Van Thu, Phuong Sai',
-      name: { en: 'Long Thanh Art Gallery', vi: 'Phòng Tranh Ảnh Nghệ Thuật Long Thành' },
-      neighborhood: { en: 'Phuong Sai', vi: 'Phương Sài' },
-      hours: { en: '08:00 to 17:30', vi: '08:00 đến 17:30' },
-      duration: { en: '1 hr', vi: '1 giờ' },
-      summary: {
-        en: 'Intimate fine-art studio dedicated to monochrome silver-gelatin photography of Vietnam coastal life.',
-        vi: 'Phòng trưng bày nghệ thuật nổi tiếng với các tác phẩm ảnh đen trắng in rọi thủ công về đời sống Việt Nam.'
-      },
-      note: {
-        en: 'Quiet, contemplative gallery space; original signed prints can be wrapped for safe travel.',
-        vi: 'Không gian tĩnh lặng giàu cảm xúc; các bản in nghệ thuật có chữ ký được đóng gói gọn cho hành lý.'
-      }
-    },
-    {
       id: 'yersin-museum',
       category: 'art',
       subcategory: 'museums',
@@ -706,6 +759,9 @@ window.NHA_TRANG_DATA = {
       lng: 109.1953,
       priceTier: '$',
       address: '10 Tran Phu, Xuong Huan',
+      images: [
+        'assets/places/art/yersin-museum-1.jpg'
+      ],
       name: { en: 'Alexandre Yersin Museum', vi: 'Bảo tàng A. Yersin' },
       neighborhood: { en: 'Xuong Huan', vi: 'Xương Huân' },
       hours: { en: '08:00 to 11:30, 14:00 to 16:30', vi: '08:00 đến 11:30, 14:00 đến 16:30' },
@@ -726,18 +782,34 @@ window.NHA_TRANG_DATA = {
       lat: 12.2078,
       lng: 109.2145,
       priceTier: '$',
-      address: '1 Cau Da, Vinh Nguyen',
-      name: { en: 'National Oceanographic Museum', vi: 'Viện Hải Dương Học' },
+      address: '1 Cau Da, Nha Trang',
+      images: [
+        'assets/places/art/haiduonghoc-2.jpg',
+        'assets/places/art/haiduonghoc-1.webp',
+        'assets/places/art/haiduonghoc-3.jpg',
+        'assets/places/art/haiduonghoc-4.jpg'
+      ],
+      tags: { en: ['Marine Museum', 'Est. 1922', 'Family Friendly'], vi: ['Bảo tàng biển', 'Thành lập 1922', 'Phù hợp gia đình'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=National+Oceanographic+Museum+1+Cau+Da+Nha+Trang',
+        website: 'https://baotanghdh.vn/',
+        facebook: 'https://www.facebook.com/baotanghaiduonghoc'
+      },
+      name: { en: 'National Oceanographic Museum', vi: 'Bảo tàng Hải Dương Học' },
       neighborhood: { en: 'Cau Da', vi: 'Cầu Đá' },
       hours: { en: '06:00 to 18:00', vi: '06:00 đến 18:00' },
       duration: { en: '1.5 hrs', vi: '1,5 giờ' },
       summary: {
-        en: 'Historic 1922 French-colonial marine institute displaying living coral reefs and natural history archives.',
-        vi: 'Viện nghiên cứu biển thành lập từ năm 1922 với kiến trúc Pháp cổ, khu san hô sống và kho mẫu vật tự nhiên.'
+        en: 'Historic 1922 French-colonial marine institute at Cau Da headland displaying living coral reefs, coastal aquariums, and a giant whale skeleton archive.',
+        vi: 'Bảo tàng thuộc Viện Hải Dương Học thành lập từ năm 1922 bên mũi Cầu Đá, nổi tiếng với khu thủy cung san hô sống và kho mẫu vật sinh vật biển đồ sộ.'
+      },
+      story: {
+        en: 'Founded in 1922 on a rocky promontory overlooking Nha Trang Bay, the National Oceanographic Museum is Vietnam’s oldest marine research archive. Visitors move from sunlit outdoor tanks of reef sharks, sea turtles, and living coral into atmospheric specimen halls anchored by a 26-meter humpback whale skeleton and tens of thousands of preserved marine species.',
+        vi: 'Thành lập từ năm 1922 trên mũi đá nhìn thẳng ra vịnh Nha Trang, Bảo tàng Hải Dương Học là trung tâm lưu giữ và nghiên cứu sinh vật biển lâu đời nhất Việt Nam. Hành trình tham quan dẫn qua khu hồ nuôi sinh vật biển ngoài trời, đường hầm thủy cung san hô và phòng trưng bày hơn 20.000 mẫu vật quý với điểm nhấn là bộ xương cá voi khổng lồ.'
       },
       note: {
-        en: 'Combine this southern headland visit with a slow seaside lunch at nearby Ana Beach House.',
-        vi: 'Rất thuận tiện kết hợp tham quan khu Cầu Đá cùng bữa trưa ven biển tại Ana Beach House gần đó.'
+        en: 'Open daily 06:00–18:00 (adult ticket ~40,000 VND); an ideal morning or rainy-day visit near Cau Da.',
+        vi: 'Mở cửa hằng ngày 06:00–18:00 (vé người lớn 40.000 VNĐ, sinh viên 20.000 VNĐ, học sinh 10.000 VNĐ); rất hợp ghé buổi sáng hoặc ngày mưa.'
       }
     },
     {
@@ -748,6 +820,9 @@ window.NHA_TRANG_DATA = {
       lng: 109.1806,
       priceTier: 'Free',
       address: '22 Duong 23 Thang 10, Phuong Son',
+      images: [
+        'assets/places/art/long-son-pagoda-1.jpg'
+      ],
       name: { en: 'Long Son Pagoda', vi: 'Chùa Long Sơn' },
       neighborhood: { en: 'Trai Thuy Hill', vi: 'Đồi Trại Thủy' },
       hours: { en: '07:00 to 17:30', vi: '07:00 đến 17:30' },
@@ -760,38 +835,263 @@ window.NHA_TRANG_DATA = {
         en: 'Dress modestly for the sanctuary halls and climb the shaded stone steps slowly for panoramic bay views.',
         vi: 'Mặc trang phục lịch sự khi vào chánh điện và thong thả bước theo bậc đá rợp bóng cây lên đỉnh đồi.'
       }
+    },
+    {
+      id: 'brasa',
+      category: 'dining',
+      subcategory: 'western',
+      lat: 12.2402,
+      lng: 109.1921,
+      priceTier: '$',
+      address: '5A+B Ngo Thoi Nhiem, Tan Lap (GrabFood Kitchen)',
+      images: [
+        'assets/places/dining/brasa-1.jpg'
+      ],
+      tags: { en: ['Tex-Mex', 'Smoked Meats', 'GrabFood Delivery'], vi: ['Ẩm thực Tex-Mex', 'Thịt hun khói', 'Giao hàng GrabFood'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=LIVIN+5A+Ngo+Thoi+Nhiem+Nha+Trang',
+        phone: '+84 258 351 0889',
+        whatsapp: 'https://wa.me/842583510889?text=Hi%20BRASA%2C%20I%20saw%20you%20on%20Nha%20Trang%20Journal!'
+      },
+      name: { en: 'BRASA Tex-Mex Kitchen', vi: 'BRASA — Bếp Tex-Mex & Giao Hàng' },
+      neighborhood: { en: 'Tan Lap (Delivery & Takeaway)', vi: 'Tân Lập (Giao tận nơi)' },
+      hours: { en: '11:00 to 22:30', vi: '11:00 đến 22:30' },
+      duration: { en: '45 mins', vi: '45 phút' },
+      summary: {
+        en: 'Craft Tex-Mex tacos, burritos, and quesadillas built around real hardwood-smoked brisket and pulled pork—delivered straight to your hotel or villa via GrabFood.',
+        vi: 'Tacos, burritos và quesadillas chuẩn vị Tex-Mex kết hợp thịt bò brisket và heo hun khói củi chậm — lựa chọn giao hàng tận khách sạn/villa nhanh gọn qua GrabFood.'
+      },
+      story: {
+        en: 'Sharing the wood-fired smokehouse heritage of LIVIN on Ngo Thoi Nhiem Street, BRASA translates 14-hour smoked brisket, pulled pork, house salsas, and Hass avocado guacamole into vibrant Tex-Mex comfort food. Designed primarily for effortless GrabFood delivery and takeaway, it is the city’s go-to answer for rainy afternoons, beach picnics, or relaxed hotel-room dinners.',
+        vi: 'Thừa hưởng lò nướng hun khói củi tự nhiên từ bếp LIVIN tại Ngô Thời Nhiệm, BRASA đưa thịt bò brisket hun khói nhiều giờ, thịt heo xé mềm, sốt salsa tươi và bơ Hass nghiền vào các món tacos, burritos và quesadillas đậm chất Tex-Mex. Hoạt động chủ lực trên GrabFood với bao bì giữ nhiệt chỉn chu, đây là lựa chọn lý tưởng cho ngày mưa, buổi dã ngoại biển hoặc bữa tối thư giãn ngay tại phòng khách sạn.'
+      },
+      note: {
+        en: 'Search "BRASA" on the GrabFood app anywhere in central Nha Trang for hot hotel or villa delivery.',
+        vi: 'Tìm từ khóa "BRASA" trên ứng dụng GrabFood tại trung tâm Nha Trang để đặt giao nóng tận nơi.'
+      }
+    },
+    {
+      id: 'i-resort',
+      category: 'shopping',
+      subcategory: 'wellness',
+      lat: 12.2858,
+      lng: 109.1764,
+      priceTier: '$$',
+      address: 'Group 19, Xuan Ngoc, Vinh Ngoc',
+      images: [
+        'assets/places/shopping/i-resort-1.jpg'
+      ],
+      tags: { en: ['Mineral Mud Bath', 'Hot Springs', 'Vernacular Architecture'], vi: ['Tắm bùn khoáng nóng', 'Suối khoáng', 'Kiến trúc bản địa'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=I-Resort+Nha+Trang+Vinh+Ngoc',
+        website: 'https://iresort.vn/',
+        facebook: 'https://www.facebook.com/iresortnhatrang',
+        phone: '+84 258 383 8838'
+      },
+      name: { en: 'I-Resort Mineral Mud Bath & Hot Springs', vi: 'Khu Suối Khoáng Nóng & Tắm Bùn I-Resort' },
+      neighborhood: { en: 'Vinh Ngoc (Cai River Hills)', vi: 'Vĩnh Ngọc (Ven sông Cái)' },
+      hours: { en: '08:00 to 17:30', vi: '08:00 đến 17:30' },
+      duration: { en: '2.5 hrs', vi: '2,5 giờ' },
+      summary: {
+        en: 'Award-winning stone, timber, and palm-thatch sanctuary tucked into riverside hills for warm mineral mud soaks and thermal cascades.',
+        vi: 'Không gian tắm bùn khoáng nóng và ôn tuyền thủy liệu pháp ẩn mình dưới chân đồi ven sông Cái với kiến trúc đá, gỗ và lá dừa đạt giải thưởng châu Á.'
+      },
+      story: {
+        en: 'Ten minutes inland from Po Nagar Cham Towers along the Cai River, I-Resort reimagines Nha Trang’s signature mineral mud bath ritual through serene vernacular architecture. Shaded pavilions crafted from local stone, timber, and coconut thatch frame individual warm mud tubs, herbal mineral soaks, and cascading thermal pools—a deeply restorative escape on sunny mornings and rainy afternoons alike.',
+        vi: 'Chỉ cách Tháp Bà Ponagar khoảng 10 phút đi dọc bờ sông Cái, I-Resort nâng tầm trải nghiệm tắm bùn khoáng trứ danh của Nha Trang bằng ngôn ngữ kiến trúc mộc mạc hòa quyện thiên nhiên. Dưới những mái vòm gỗ, đá và lá dừa rợp bóng cây là hệ thống bồn bùn khoáng ấm riêng tư, bồn ngâm thảo dược và thác khoáng nóng tự nhiên giúp phục hồi năng lượng trọn vẹn.'
+      },
+      note: {
+        en: 'Book a private mud-and-herbal tub package in the morning or mid-afternoon; swimwear is available on site if needed.',
+        vi: 'Nên chọn gói bồn bùn và ngâm thảo dược riêng tư vào sáng sớm hoặc sau 14:30; khu nghỉ có chuẩn bị sẵn đồ bơi cho khách.'
+      }
+    },
+    {
+      id: 'stone-church',
+      category: 'art',
+      subcategory: 'heritage',
+      lat: 12.2469,
+      lng: 109.1882,
+      priceTier: 'Free',
+      address: '01 Thai Nguyen, Phuoc Tan',
+      images: [
+        'assets/places/art/stone-church-1.jpg'
+      ],
+      tags: { en: ['French Gothic', 'Est. 1928', 'Stained Glass'], vi: ['Kiến trúc Gothic', 'Xây dựng 1928', 'Nhà thờ Đá'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Nha+Trang+Cathedral+1+Thai+Nguyen+Nha+Trang'
+      },
+      name: { en: 'Nha Trang Cathedral (Stone Church)', vi: 'Nhà thờ Núi (Nhà thờ Chánh Tòa Nha Trang)' },
+      neighborhood: { en: 'Phuoc Tan', vi: 'Phước Tân (Ngã Sáu)' },
+      hours: { en: '08:00 to 11:00, 14:00 to 16:30', vi: '08:00 đến 11:00, 14:00 đến 16:30' },
+      duration: { en: '45 mins', vi: '45 phút' },
+      summary: {
+        en: '1930s French Gothic cathedral built from hand-dressed grey stone blocks atop a low hill overlooking central Nha Trang.',
+        vi: 'Công trình kiến trúc Gothic Pháp thập niên 1930 xây dựng từ những khối đá xám lập thể trên đồi Hoàng Lân ngay trung tâm phố biển.'
+      },
+      story: {
+        en: 'Begun in 1928 atop a levelled granite knoll near Nha Trang Railway Station, the city’s cathedral foregoes pastel colonial plaster for austere grey stone masonry, ribbed vaults, and jewel-toned stained-glass lancets. Stepping through its arched wooden doors offers cool stillness above the swirl of Ngã Sáu roundabout below.',
+        vi: 'Khởi công từ năm 1928 trên đỉnh đồi đá nhỏ gần Ga Nha Trang, Nhà thờ Núi gây ấn tượng mạnh bởi vẻ đẹp trầm mặc của những khối đá xám đẽo gọt vuông vức, mái vòm cuốn nhọn cao vút và những khung kính màu rực rỡ đón nắng. Một khoảng lặng kiến trúc bình yên nằm ngay phía trên vòng xoay Ngã Sáu nhộn nhịp.'
+      },
+      note: {
+        en: 'Free entry outside Mass hours; dress respectfully with shoulders and knees covered, and never pay unofficial guides at the gate.',
+        vi: 'Vào cửa hoàn toàn miễn phí ngoài giờ lễ; vui lòng mặc trang phục kín đáo lịch sự khi tham quan khuôn viên thánh đường.'
+      }
+    },
+    {
+      id: 'hon-chong',
+      category: 'art',
+      subcategory: 'heritage',
+      lat: 12.2725,
+      lng: 109.2062,
+      priceTier: '$',
+      address: 'Hon Chong Promontory, Vinh Phuoc',
+      images: [
+        'assets/places/art/hon-chong-1.jpg'
+      ],
+      tags: { en: ['Granite Headland', 'Bay Panorama', 'Traditional Music'], vi: ['Mũi đá tự nhiên', 'Ngắm toàn cảnh vịnh', 'Nhạc cụ dân tộc'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Hon+Chong+Promontory+Nha+Trang'
+      },
+      name: { en: 'Hon Chong Coastal Promontory', vi: 'Danh thắng Hòn Chồng' },
+      neighborhood: { en: 'Hon Chong (North Bay)', vi: 'Hòn Chồng (Bắc Nha Trang)' },
+      hours: { en: '07:00 to 18:00', vi: '07:00 đến 18:00' },
+      duration: { en: '1 hr', vi: '1 giờ' },
+      summary: {
+        en: 'Sculptural cluster of giant sea-weathered granite boulders jutting into the northern bay with sweeping views back toward Tran Phu skyline.',
+        vi: 'Quần thể những tảng đá granite khổng lồ xếp chồng tự nhiên vươn ra mặt biển phía Bắc, mở ra góc nhìn tuyệt đẹp hướng về toàn cảnh vịnh Nha Trang.'
+      },
+      story: {
+        en: 'Just north of the Cai River mouth, Hon Chong is a wind-carved promontory where massive granite boulders balance effortlessly above clear shallow water. Inside the nearby coastal pavilion, regular performances of Vietnamese lithophone (đàn đá) and traditional string instruments echo softly against the sound of the surf.',
+        vi: 'Nằm ngay phía Bắc cửa sông Cái, Hòn Chồng là mũi đá tự nhiên kỳ thú nơi những khối đá granite khổng lồ chồng lên nhau giữa sóng biển trong xanh. Tại hội quán ven đồi, du khách còn được thưởng thức tiếng đàn đá Khánh Hòa và nhạc cụ dân tộc mộc mạc hòa cùng tiếng gió biển.'
+      },
+      note: {
+        en: 'Ticket ~30,000 VND; pairs naturally with Po Nagar Cham Towers and a pastry stop at Bakeboy nearby.',
+        vi: 'Vé tham quan ~30.000 VNĐ; rất tiện kết hợp cùng Tháp Bà Ponagar và ghé thưởng thức bánh nướng tại Bakeboy ngay đối diện.'
+      }
+    },
+    {
+      id: 'do-theatre',
+      category: 'art',
+      subcategory: 'performing-arts',
+      lat: 12.3018,
+      lng: 109.2165,
+      priceTier: '$$$',
+      address: 'Bai Tien, Pham Van Dong Boulevard, Vinh Hoa',
+      images: [
+        'assets/places/art/do-theatre-1.jpg'
+      ],
+      tags: { en: ['Contemporary Architecture', 'Life Puppets Show', 'Northern Coast'], vi: ['Kiến trúc đương đại', 'Show Rối Mơ', 'Bãi Tiên'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Do+Theatre+Bai+Tien+Nha+Trang',
+        website: 'https://dotheatre.com.vn/',
+        facebook: 'https://www.facebook.com/dotheatrenhatrang'
+      },
+      name: { en: 'Đó Theatre — Life Puppets', vi: 'Nhà Hát Đó — Show Rối Mơ' },
+      neighborhood: { en: 'Bai Tien (Vinh Hoa)', vi: 'Bãi Tiên (Vĩnh Hòa)' },
+      hours: { en: '09:00 to 20:00 (Shows Wed, Fri, Sat, Sun at 18:00)', vi: '09:00 đến 20:00 (Diễn lúc 18:00 Thứ 4, 6, 7, CN)' },
+      duration: { en: '1.5 hrs', vi: '1,5 giờ' },
+      summary: {
+        en: 'Iconic woven-fish-trap architectural landmark on the northern coast staging "Life Puppets (Rối Mơ)"—a poetic fusion of water, bamboo, and shadow puppetry with live indigenous orchestra.',
+        vi: 'Tuyệt tác kiến trúc lấy cảm hứng từ chiếc đó bắt cá truyền thống bên vịnh Bãi Tiên, nơi trình diễn vở "Rối Mơ" kết hợp rối nước, rối tre, rối bóng và dàn nhạc dân tộc bản địa SEASOUL.'
+      },
+      story: {
+        en: 'Replacing Nha Trang’s old municipal stage on modern cultural itineraries, Đó Theatre rises beside the northern bay in the sculptural form of a giant Vietnamese bamboo fish trap (cái đó). Inside, the resident production "Life Puppets (Rối Mơ)" weaves water puppetry, contemporary dance, and live indigenous instruments into one of Vietnam’s most moving evening performances.',
+        vi: 'Vươn mình bên bờ biển Bãi Tiên phía Bắc với hình khối chiếc đó đan tre khổng lồ đầy nghệ thuật, Nhà Hát Đó đã trở thành điểm hẹn văn hóa đương đại tiêu biểu nhất của Nha Trang. Vở diễn độc quyền "Rối Mơ" (Life Puppets) hòa quyện rối nước cải tiến, rối dây, múa đương đại cùng dàn nhạc dân tộc sống trực tiếp 100%, mang lại xúc cảm thẩm mỹ sâu lắng.'
+      },
+      note: {
+        en: 'Check weekly 18:00 show dates in advance; pair an early evening performance with coastal fire dining nearby at YÉ or La Bonita.',
+        vi: 'Kiểm tra lịch diễn khung 18:00 trước khi đi; rất lý tưởng để xem show xong rồi ghé ăn tối gần đó tại YÉ Coastal House hoặc La Bonita.'
+      }
+    },
+    {
+      id: 'sailing-club-divers',
+      category: 'art',
+      subcategory: 'performing-arts',
+      lat: 12.2356,
+      lng: 109.1964,
+      priceTier: '$$$',
+      address: '72–74 Tran Phu, Loc Tho',
+      images: [
+        'assets/places/art/sailing-club-divers-1.jpg'
+      ],
+      tags: { en: ['PADI 5-Star Dive Center', 'Bay Snorkeling', 'Marine Conservation'], vi: ['Trung tâm lặn PADI 5 sao', 'Lặn ngắm san hô', 'Khám phá vịnh'] },
+      links: {
+        googleMaps: 'https://www.google.com/maps/search/?api=1&query=Sailing+Club+Divers+72+Tran+Phu+Nha+Trang',
+        website: 'https://sailingclubdivers.com/',
+        facebook: 'https://www.facebook.com/sailingclubdivers',
+        phone: '+84 258 352 1629'
+      },
+      name: { en: 'Sailing Club Divers', vi: 'Trung Tâm Lặn Biển Sailing Club Divers' },
+      neighborhood: { en: 'Tran Phu Beachfront', vi: 'Bờ biển Trần Phú' },
+      hours: { en: '07:30 to 20:00', vi: '07:30 đến 20:00' },
+      duration: { en: '5 hrs', vi: '5 giờ (Tour sáng)' },
+      summary: {
+        en: 'Long-established PADI 5-Star IDC dive center guiding small-group morning scuba and snorkeling trips to Nha Trang Bay’s permitted coral sites.',
+        vi: 'Trung tâm lặn biển chuẩn PADI 5 sao lâu năm tại Nha Trang, chuyên tổ chức các chuyến lặn bình khí và ống thở nhóm nhỏ tới các rạn san hô được cấp phép trong vịnh.'
+      },
+      story: {
+        en: 'For travelers eager to experience Nha Trang underwater with international safety standards and conservation ethics, Sailing Club Divers runs unhurried morning boat departures with multilingual PADI instructors. Because core zones around Hon Mun remain protected for coral recovery, their captains route divers to the clearest permitted reefs around Hon Tam, Madonna Rock, and nearby outer islands.',
+        vi: 'Dành cho du khách muốn khám phá đại dương Nha Trang theo tiêu chuẩn an toàn quốc tế PADI 5 sao và tôn trọng bảo tồn biển, Sailing Club Divers tổ chức các chuyến tàu lặn nhóm nhỏ khởi hành mỗi sáng. Trong giai đoạn vùng lõi Hòn Mun đang được bảo vệ phục hồi san hô, đội ngũ huấn luyện viên sẽ dẫn khách tới những điểm rạn được cấp phép có tầm nhìn trong nhất quanh Hòn Tằm và các đảo lân cận.'
+      },
+      note: {
+        en: 'Morning boats depart around 07:30 and return by early afternoon—leaving plenty of time to rest before a wood-fired steak dinner at LIVIN.',
+        vi: 'Tàu lặn thường khởi hành lúc 07:30 sáng và về bến đầu giờ chiều — rất vừa vặn để nghỉ ngơi rồi thưởng thức bữa tối bít tết nướng củi giàu năng lượng tại LIVIN.'
+      }
     }
   ],
 
   curatedRoutes: [
     {
       id: 'coastal-walk',
-      title: { en: 'Coastal Promenade and Craft', vi: 'Dạo biển Trần Phú và Thủ công' },
+      title: { en: 'Coastal Promenade, Archives & Wood-Fired Dinner', vi: 'Dạo biển Trần Phú, Bảo tàng & Bữa tối Nướng củi' },
       summary: {
-        en: 'A gentle full-day arc from silk embroidery and Yersin archives to sunset on the sand and wood-fired dinner.',
-        vi: 'Hành trình thư thái trọn ngày từ xưởng thêu lụa, bảo tàng Yersin đến hoàng hôn trên bãi cát và bữa tối nướng than.'
+        en: 'A gentle full-day arc from Yersin’s coastal archives and native agarwood to sunset on the sand and wood-fired smokehouse dinner.',
+        vi: 'Hành trình thư thái trọn ngày từ bảo tàng Yersin, không gian trầm hương đến hoàng hôn trên bãi cát và bữa tối nướng củi tại LIVIN.'
       },
-      stops: ['xq-silk', 'yersin-museum', 'agarwood-house', 'sailing-club', 'livin']
+      stops: ['yersin-museum', 'agarwood-house', 'sailing-club', 'livin']
     },
     {
       id: 'old-quarter',
-      title: { en: 'Old Quarter Flavors and Photography', vi: 'Phố cũ, Ẩm thực và Nhiếp ảnh' },
+      title: { en: 'Old Quarter Markets, Stone Cathedral & Bistro', vi: 'Chợ phố cũ, Nhà Thờ Đá & Ẩm thực lâu đời' },
       summary: {
-        en: 'Explore morning markets, monochrome fine-art prints, French bistro lunch, and historic charcoal-grilled beef.',
-        vi: 'Khám phá chợ sớm Xóm Mới, ảnh đen trắng nghệ thuật, bữa trưa kiểu Pháp tại Barrique và bò nướng Lạc Cảnh.'
+        en: 'Explore morning markets, French Gothic stonework, bistro lunch at Barrique, and historic charcoal-grilled beef.',
+        vi: 'Khám phá chợ sớm Xóm Mới, kiến trúc đá Nhà thờ Núi, Chợ Đầm, bữa trưa kiểu Pháp tại Barrique và bò nướng Lạc Cảnh.'
       },
-      stops: ['xom-moi-market', 'long-thanh-gallery', 'dam-market', 'barrique', 'lac-canh']
+      stops: ['xom-moi-market', 'stone-church', 'dam-market', 'barrique', 'lac-canh']
     },
     {
       id: 'heritage-bay',
-      title: { en: 'Cham Heritage to Northern Coast', vi: 'Di sản Chăm đến Bờ biển Bắc' },
+      title: { en: 'Cham Heritage, Đó Theatre & Northern Coast', vi: 'Di sản Chăm, Nhà Hát Đó & Bờ biển Bắc' },
       summary: {
-        en: 'Begin with morning light at Po Nagar Towers, pause at Long Son hill, and finish with wine and coastal plates in Vinh Hoa.',
-        vi: 'Đón nắng sớm tại Tháp Bà Ponagar, dừng chân nơi chùa Long Sơn và khép lại bằng ẩm thực biển nướng lửa tại Vĩnh Hòa.'
+        en: 'Begin with morning light at Po Nagar Towers and Hon Chong, catch the 18:00 Life Puppets performance at Đó Theatre, and finish with coastal fire dining in Vinh Hoa.',
+        vi: 'Đón nắng sớm tại Tháp Bà Ponagar và Hòn Chồng, thưởng thức show Rối Mơ lúc 18:00 tại Nhà Hát Đó và khép lại bằng ẩm thực biển nướng lửa tại Vĩnh Hòa.'
       },
-      stops: ['long-son-pagoda', 'po-nagar', 'ye']
+      stops: ['po-nagar', 'hon-chong', 'bakeboy', 'do-theatre', 'ye']
+    },
+    {
+      id: 'restore-and-tapas',
+      title: { en: 'Hillside Pagoda, Mud Bath & Spanish Tapas', vi: 'Cổ tự Long Sơn, Tắm Bùn Khoáng & Tapas Tây Ban Nha' },
+      summary: {
+        en: 'Climb to the White Buddha at Long Son Pagoda, soak in riverside mineral mud baths at I-Resort, and linger over Iberian tapas, paella, and Spanish wine at Lola Taperia.',
+        vi: 'Viếng chùa Long Sơn trên đồi Trại Thủy, thư giãn tắm bùn khoáng nóng I-Resort bên sông Cái và khép lại buổi tối ấm cúng với tapas, paella cùng rượu vang tại Lola Tapería.'
+      },
+      stops: ['long-son-pagoda', 'i-resort', 'lola']
     }
   ],
+
+  /* 1-Click Signature 3-Day Slow Itinerary */
+  signature3DayItinerary: {
+    1: ['xom-moi-market', 'stone-church', 'yersin-museum', 'chuon-chuon-kim', 'po-nagar', 'hon-chong', 'livin'],
+    2: ['sailing-club-divers', 'bottega-26', 'i-resort', 'lola'],
+    3: ['dam-market', 'agarwood-house', 'barrique', 'do-theatre', 'ye']
+  },
+
+  /* Contextual Mood & Weather Quick Filters */
+  moodFilters: {
+    'midday-shade': ['yersin-museum', 'oceanographic-museum', 'stone-church', 'nha-trang-center', 'barrique', 'bottega-26', 'chuon-chuon-kim', 'ramen-kaji', 'kiwami', 'roy-sushiya', 'sam-lor-thai', 'la-cala', 'bakeboy', 'brasa'],
+    'sunset-wine': ['sailing-club', 'lola', 'livin', 'barrique', 'la-bonita', 'ye', 'la-cala', 'hon-chong', 'do-theatre'],
+    'rainy-day': ['brasa', 'i-resort', 'yersin-museum', 'oceanographic-museum', 'nha-trang-center', 'livin', 'lola', 'barrique', 'bottega-26', 'kiwami', 'ramen-kaji', 'roy-sushiya', 'la-bonita', 'do-theatre']
+  },
 
   /* Structured opening schedules (Vietnam UTC+7) and suggested visit durations in minutes */
   schedules: {
@@ -801,16 +1101,30 @@ window.NHA_TRANG_DATA = {
     lola: { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[16 * 60, 23 * 60]], durationMins: 120 },
     barrique: { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[11 * 60 + 30, 14 * 60 + 30], [17 * 60 + 30, 23 * 60]], durationMins: 90 },
     ye: { days: [0, 3, 4, 5, 6], ranges: [[14 * 60, 22 * 60]], durationMins: 120 },
+    'la-cala': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[11 * 60, 22 * 60 + 30]], durationMins: 90 },
+    'bottega-26': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 23 * 60]], durationMins: 90 },
+    kiwami: { days: [0, 1, 3, 4, 5, 6], ranges: [[11 * 60 + 30, 13 * 60 + 30], [17 * 60, 22 * 60]], durationMins: 90 },
+    'ramen-kaji': { days: [0, 1, 3, 4, 5, 6], ranges: [[11 * 60, 14 * 60], [17 * 60, 21 * 60]], durationMins: 60 },
+    'roy-sushiya': { days: [0, 1, 2, 4, 5, 6], ranges: [[11 * 60, 22 * 60]], durationMins: 90 },
+    'chuon-chuon-kim': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[10 * 60 + 30, 21 * 60]], durationMins: 60 },
+    'nha-trang-xua': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[9 * 60, 21 * 60]], durationMins: 120 },
+    'sam-lor-thai': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[11 * 60, 21 * 60 + 30]], durationMins: 90 },
+    'la-bonita': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[17 * 60, 23 * 60]], durationMins: 120 },
+    bakeboy: { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[7 * 60, 22 * 60]], durationMins: 60 },
     'dam-market': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[6 * 60, 18 * 60]], durationMins: 90 },
-    'xq-silk': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 21 * 60]], durationMins: 60 },
     'agarwood-house': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60 + 30, 21 * 60 + 30]], durationMins: 45 },
     'nha-trang-center': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[9 * 60, 22 * 60]], durationMins: 60 },
     'xom-moi-market': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[5 * 60 + 30, 17 * 60 + 30]], durationMins: 60 },
     'po-nagar': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[6 * 60, 17 * 60 + 30]], durationMins: 90 },
-    'long-thanh-gallery': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 17 * 60 + 30]], durationMins: 60 },
     'yersin-museum': { days: [1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 11 * 60 + 30], [14 * 60, 16 * 60 + 30]], durationMins: 60 },
     'oceanographic-museum': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[6 * 60, 18 * 60]], durationMins: 90 },
-    'long-son-pagoda': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[7 * 60, 17 * 60 + 30]], durationMins: 60 }
+    'long-son-pagoda': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[7 * 60, 17 * 60 + 30]], durationMins: 60 },
+    brasa: { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[11 * 60, 22 * 60 + 30]], durationMins: 45 },
+    'i-resort': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 17 * 60 + 30]], durationMins: 150 },
+    'stone-church': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[8 * 60, 11 * 60], [14 * 60, 16 * 60 + 30]], durationMins: 45 },
+    'hon-chong': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[7 * 60, 18 * 60]], durationMins: 60 },
+    'do-theatre': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[9 * 60, 20 * 60]], durationMins: 90 },
+    'sailing-club-divers': { days: [0, 1, 2, 3, 4, 5, 6], ranges: [[7 * 60 + 30, 20 * 60]], durationMins: 300 }
   },
 
   /* Editorial Notes & SEO Travel Essays */
@@ -826,7 +1140,7 @@ window.NHA_TRANG_DATA = {
         en: 'Panoramic view of Nha Trang Bay and Tran Phu Beach under clear morning light',
         vi: 'Toàn cảnh vịnh Nha Trang và bãi biển Trần Phú nước xanh trong ánh nắng sớm'
       },
-      relatedPlaces: ['po-nagar', 'long-son-pagoda', 'dam-market', 'xom-moi-market', 'oceanographic-museum', 'yersin-museum', 'sailing-club', 'ye'],
+      relatedPlaces: ['po-nagar', 'long-son-pagoda', 'stone-church', 'hon-chong', 'i-resort', 'do-theatre', 'sailing-club-divers', 'livin', 'lola'],
       relatedNotes: ['morning-light-tran-phu', 'cham-brick-and-coastal-craft', 'where-to-eat-in-nha-trang', 'flavours-of-nha-trang', 'nha-trang-green-chili-salt-recipe'],
       title: {
         en: 'Best Things to Do in Nha Trang: An Editorial Travel Guide Beyond the City Beach',
@@ -844,15 +1158,15 @@ window.NHA_TRANG_DATA = {
           },
           {
             heading: 'Part 1: Beaches, Diving & Island Escapes',
-            html: '<h3>1. Relax on Tran Phu Beach and Quieter Outlying Sands</h3><p>Tran Phu Beach forms the lively spine of the city, best experienced between 05:30 and 07:30 when the bay lies glass-calm and locals swim before work—see our essay <a href="#/note/morning-light-tran-phu">Morning Light Along Tran Phu Bay</a> for a slow dawn route.</p><ul><li><strong>Bai Dai (Long Beach):</strong> A wide, natural stretch south toward Cam Ranh Airport with a calmer, more open horizon.</li><li><strong>Doc Let:</strong> Pale sand and shallow turquoise water roughly an hour north, ideal for an unhurried day trip.</li><li><strong>Northern Secluded Beaches (Jungle Beach area):</strong> A laid-back stretch further north for an off-the-grid night or two.</li></ul><h3>2. Go Scuba Diving in Nha Trang Bay</h3><p>With roughly 25 dive sites clustered around nearby islands and daily departures from established dive centers, Nha Trang is Vietnam’s most accessible place to learn to dive or take a try-dive. Visibility peaks between <strong>April and August</strong>, and <strong>Whale Island</strong> further north offers even clearer water and a quieter atmosphere.</p><h3>3. Take an Island-Hopping Boat Trip</h3><p>Cruising across Nha Trang Bay—stopping to swim and snorkel around <strong>Hon Mun</strong> (the marine-park island), <strong>Hon Tam</strong>, <strong>Hon Mot</strong>, or <strong>Monkey Island</strong>—remains a coastal classic. Boat styles vary widely, from loud party cruises to smaller snorkeling and seafood boats, so confirm the itinerary before booking.</p><h3>4. Ride the Over-Sea Cable Car to VinWonders</h3><p>Gliding over the bay on the cable car to Hon Tre Island offers sweeping coastal views before landing at <strong>VinWonders</strong>, a full-scale theme park with roller coasters, a water park, an aquarium, and gardens. It is unabashedly commercial yet genuinely enjoyable for families—set aside most of a day and pack swimwear.</p>'
+            html: '<h3>1. Relax on Tran Phu Beach and Quieter Outlying Sands</h3><p>Tran Phu Beach forms the lively spine of the city, best experienced between 05:30 and 07:30 when the bay lies glass-calm and locals swim before work—see our essay <a href="#/note/morning-light-tran-phu">Morning Light Along Tran Phu Bay</a> for a slow dawn route.</p><ul><li><strong>Bai Dai (Long Beach):</strong> A wide, natural stretch south toward Cam Ranh Airport with a calmer, more open horizon.</li><li><strong>Doc Let:</strong> Pale sand and shallow turquoise water roughly an hour north, ideal for an unhurried day trip.</li><li><strong>Northern Secluded Beaches (Jungle Beach area):</strong> A laid-back stretch further north for an off-the-grid night or two.</li></ul><h3>2. Go Scuba Diving in Nha Trang Bay</h3><p>With daily morning departures from established PADI centers like <a href="#/place/sailing-club-divers">Sailing Club Divers</a>, Nha Trang remains Vietnam’s most accessible place to learn to dive. <em>Important 2026 Conservation Note:</em> Swimming and scuba diving inside the <strong>strictly protected core reef zone of Hon Mun Island</strong> remain suspended for coral recovery; reputable operators instead guide divers to vibrant permitted sites around <strong>Hon Tam</strong>, <strong>Coral Bay (Vịnh San Hô)</strong>, and <strong>Hon Mot</strong>. Visibility peaks between <strong>April and August</strong>.</p><h3>3. Take an Island-Hopping Boat Trip & Evening Cultural Show</h3><p>Cruising across Nha Trang Bay—passing Hon Mun’s dramatic cliffs and stopping to swim around <strong>Hon Tam</strong> or <strong>Mini Beach</strong>—remains a coastal classic. Back on the mainland in the early evening, catch the contemporary bamboo-and-water puppetry production <em>Life Puppets</em> at the iconic fish-trap-shaped <a href="#/place/do-theatre">Đó Theatre</a>.</p><h3>4. Ride the Over-Sea Cable Car to VinWonders</h3><p>Gliding over the bay on the cable car to Hon Tre Island offers sweeping coastal views before landing at <strong>VinWonders</strong>, a full-scale theme park with roller coasters, a water park, an aquarium, and gardens. It is unabashedly commercial yet genuinely enjoyable for families—set aside most of a day and pack swimwear.</p>'
           },
           {
             heading: 'Part 2: Heritage, Landmarks & Local Markets',
-            html: '<h3>5. Explore the Po Nagar Cham Towers</h3><p>Perched on a low granite hill overlooking fishing boats at the Cai River mouth, <a href="#/place/po-nagar">Po Nagar Cham Towers</a> are Nha Trang’s defining cultural landmark. Built between the 7th and 12th centuries, the terracotta-brick sanctuaries remain in active worship. Visit early or after 15:30 for warm light and fewer crowds, and dress with shoulders and knees covered. Pair your visit with <a href="#/note/cham-brick-and-coastal-craft">Terracotta, Silk, and Agarwood</a>, featuring <a href="#/place/xq-silk">XQ Silk Embroidery Atelier</a> and <a href="#/place/agarwood-house">Khanh Hoa Agarwood House</a>.</p><h3>6. Visit Long Son Pagoda and the White Buddha</h3><p>Set at the base of Trai Thuy Hill, <a href="#/place/long-son-pagoda">Long Son Pagoda</a> welcomes visitors with ceramic-mosaic dragons and tranquil courtyards. Behind the main hall, stone steps climb past a reclining Buddha to the towering white seated Buddha overlooking the skyline. Entry is free; politely ignore anyone outside the gate asking for entrance fees or pushing incense.</p><h3>7. See Nha Trang Cathedral (Stone Church)</h3><p>Built in the 1930s in French Gothic style atop a rocky knoll near the railway station, Nha Trang Cathedral trades pastel ornamentation for understated grey stone blocks and luminous stained glass. Visit around mass hours when the doors are open; admission is free.</p><h3>8. Pause at Hon Chong Promontory</h3><p>On the northern shoreline, Hon Chong is a natural cluster of granite boulders stacked at the water’s edge, looking back across the bay toward the mountains. It is a low-key, breezy stop that pairs effortlessly with <a href="#/place/po-nagar">Po Nagar Cham Towers</a>.</p><h3>9. Browse Dam Market and Xom Moi Market</h3><p>Set inside a distinctive circular hall near the river, <a href="#/place/dam-market">Dam Market</a> is Nha Trang’s largest working market for woven goods, dried seafood, and coffee. For an even more grounded local morning, wander <a href="#/place/xom-moi-market">Xom Moi Neighborhood Market</a> and read <a href="#/note/flavours-of-nha-trang">Flavours of Nha Trang</a> to explore local produce and coastal provisions.</p><h3>10. Visit the National Oceanographic Museum</h3><p>Located at Cau Da, the <a href="#/place/oceanographic-museum">National Oceanographic Museum</a> is one of Vietnam’s oldest marine research institutes (founded in 1922), pairing reef-fish aquariums with archival specimen halls anchored by a massive whale skeleton—a reliable rainy-day backup.</p><h3>11. Stop by the Alexandre Yersin and Khanh Hoa Museums</h3><p>Inside the Pasteur Institute grounds on Tran Phu, the <a href="#/place/yersin-museum">Alexandre Yersin Museum</a> preserves the library, brass instruments, and coastal notebooks of the Swiss-French doctor who made Nha Trang his home. Next door, the Khanh Hoa Museum showcases regional history and Cham artefacts.</p>'
+            html: '<h3>5. Explore the Po Nagar Cham Towers</h3><p>Perched on a low granite hill overlooking fishing boats at the Cai River mouth, <a href="#/place/po-nagar">Po Nagar Cham Towers</a> are Nha Trang’s defining cultural landmark. Built between the 7th and 12th centuries, the terracotta-brick sanctuaries remain in active worship. Visit early or after 15:30 for warm light and fewer crowds, and dress with shoulders and knees covered. Pair your visit with <a href="#/note/cham-brick-and-coastal-craft">Cham Terracotta, Traditional Craft, and Agarwood</a> and <a href="#/place/agarwood-house">Khanh Hoa Agarwood House</a>.</p><h3>6. Visit Long Son Pagoda and the White Buddha</h3><p>Set at the base of Trai Thuy Hill, <a href="#/place/long-son-pagoda">Long Son Pagoda</a> welcomes visitors with ceramic-mosaic dragons and tranquil courtyards. Behind the main hall, stone steps climb past a reclining Buddha to the towering white seated Buddha overlooking the skyline. Entry is free; politely ignore anyone outside the gate asking for entrance fees or pushing incense.</p><h3>7. See Nha Trang Cathedral (Stone Church)</h3><p>Built in the 1930s in French Gothic style atop a rocky knoll near the railway station, <a href="#/place/stone-church">Nha Trang Cathedral</a> trades pastel ornamentation for understated grey stone blocks and luminous stained glass. Visit around mass hours when the doors are open; admission is free.</p><h3>8. Pause at Hon Chong Promontory</h3><p>On the northern shoreline, <a href="#/place/hon-chong">Hon Chong</a> is a natural cluster of granite boulders stacked at the water’s edge, looking back across the bay toward the mountains. It is a low-key, breezy stop that pairs effortlessly with <a href="#/place/po-nagar">Po Nagar Cham Towers</a>.</p><h3>9. Browse Dam Market and Xom Moi Market</h3><p>Set inside a distinctive circular hall near the river, <a href="#/place/dam-market">Dam Market</a> is Nha Trang’s largest working market for woven goods, dried seafood, and coffee. For an even more grounded local morning, wander <a href="#/place/xom-moi-market">Xom Moi Neighborhood Market</a> and read <a href="#/note/flavours-of-nha-trang">Flavours of Nha Trang</a> to explore local produce and coastal provisions.</p><h3>10. Visit the National Oceanographic Museum</h3><p>Located at Cau Da, the <a href="#/place/oceanographic-museum">National Oceanographic Museum</a> is one of Vietnam’s oldest marine research institutes (founded in 1922), pairing reef-fish aquariums with archival specimen halls anchored by a massive whale skeleton—a reliable rainy-day backup.</p><h3>11. Stop by the Alexandre Yersin and Khanh Hoa Museums</h3><p>Inside the Pasteur Institute grounds on Tran Phu, the <a href="#/place/yersin-museum">Alexandre Yersin Museum</a> preserves the library, brass instruments, and coastal notebooks of the Swiss-French doctor who made Nha Trang his home. Next door, the Khanh Hoa Museum showcases regional history and Cham artefacts.</p>'
           },
           {
             heading: 'Part 3: Countryside, Hidden Bays & Restorative Escapes',
-            html: '<h3>12. Soak in a Mineral Mud Bath</h3><p>Nha Trang’s mineral mud baths offer a restorative half-day ritual: soaking in warm mineral mud before rinsing under hydrotherapy jets and relaxing in hillside pools, with options ranging from family resorts to quieter private tubs.</p><h3>13. Swim at Ba Ho Waterfalls</h3><p>About 20 km north of the city, Ba Ho Waterfalls wind through forest terrain in a chain of three cascades and cool natural swimming pools. Wear grippy shoes for the boulder scramble between pools and aim for a weekday morning.</p><h3>14. Escape to the Hidden Northern Bays</h3><ul><li><strong>Van Phong Bay:</strong> Roughly 60 km north, lined with empty stretches of white sand and dunes, serving as the gateway to Doc Let and Diep Son’s low-tide sandbar walk.</li><li><strong>Ninh Van Bay:</strong> A secluded, boat-access-only bay framed by granite boulders and forest, home to private hideaway resorts built for slow luxury stays.</li></ul><h3>15. Catch Sunrise at the Hon Khoi Salt Fields</h3><p>Driving north near Doc Let (about 45 km from Nha Trang), you pass the vast evaporation pans of the Hon Khoi salt fields. During the harvest season (<strong>roughly January to June</strong>), workers rake gleaming white salt mounds in the cool dawn light—best visited at sunrise before heading to Doc Let Beach.</p><h3>16. Drive Up to Hon Ba Nature Reserve</h3><p>About 60 km southwest of town, a winding 37 km mountain road climbs from coastal heat into cool, misty jungle at Hon Ba Nature Reserve, topped by a modest wooden reconstruction of Dr. Yersin’s highland research house. Midway up near the 19 km mark, <strong>Kong Forest</strong> offers canopy ziplining, jungle ATV trails, and stream rafting. Fuel up before the ascent, pack a light jacket, and check the weather before riding.</p>'
+            html: '<h3>12. Soak in a Mineral Mud Bath</h3><p>Nha Trang’s mineral mud baths offer a restorative half-day ritual: soaking in warm mineral mud beneath stone-and-thatch pavilions at <a href="#/place/i-resort">I-Resort</a> before rinsing under hydrotherapy jets and relaxing in cascading thermal pools.</p><h3>13. Swim at Ba Ho Waterfalls</h3><p>About 20 km north of the city, Ba Ho Waterfalls wind through forest terrain in a chain of three cascades and cool natural swimming pools. Wear grippy shoes for the boulder scramble between pools and aim for a weekday morning.</p><h3>14. Escape to the Hidden Northern Bays</h3><ul><li><strong>Van Phong Bay:</strong> Roughly 60 km north, lined with empty stretches of white sand and dunes, serving as the gateway to Doc Let and Diep Son’s low-tide sandbar walk.</li><li><strong>Ninh Van Bay:</strong> A secluded, boat-access-only bay framed by granite boulders and forest, home to private hideaway resorts built for slow luxury stays.</li></ul><h3>15. Catch Sunrise at the Hon Khoi Salt Fields</h3><p>Driving north near Doc Let (about 45 km from Nha Trang), you pass the vast evaporation pans of the Hon Khoi salt fields. During the harvest season (<strong>roughly January to June</strong>), workers rake gleaming white salt mounds in the cool dawn light—best visited at sunrise before heading to Doc Let Beach.</p><h3>16. Drive Up to Hon Ba Nature Reserve</h3><p>About 60 km southwest of town, a winding 37 km mountain road climbs from coastal heat into cool, misty jungle at Hon Ba Nature Reserve, topped by a modest wooden reconstruction of Dr. Yersin’s highland research house. Midway up near the 19 km mark, <strong>Kong Forest</strong> offers canopy ziplining, jungle ATV trails, and stream rafting. Fuel up before the ascent, pack a light jacket, and check the weather before riding.</p>'
           },
           {
             heading: 'Best Time to Visit & Where to Stay',
@@ -870,15 +1184,15 @@ window.NHA_TRANG_DATA = {
           },
           {
             heading: 'Phần 1: Biển xanh, lặn ngắm san hô và những hòn đảo ngoài khơi',
-            html: '<h3>1. Tận hưởng bãi biển Trần Phú và những dải cát vắng ngoại ô</h3><p>Bãi biển trung tâm dọc đường Trần Phú đẹp nhất từ 05:30 đến 07:30 sáng, khi mặt nước phẳng lặng và không khí còn trong trẻo — bạn có thể xem thêm bài <a href="#/note/morning-light-tran-phu">Nắng sớm bên vịnh Trần Phú</a> để lên lộ trình dạo bộ buổi sáng thật thư thái.</p><ul><li><strong>Bãi Dài (Cam Lâm):</strong> Dải cát dài, thoáng đãng hướng về sân bay Cam Ranh, giữ được vẻ tự nhiên và yên tĩnh hơn biển nội đô.</li><li><strong>Dốc Lết:</strong> Cách thành phố khoảng một giờ đi xe về phía Bắc, nổi bật với cát trắng mịn và mực nước nông, rất hợp cho chuyến đi trong ngày.</li><li><strong>Bãi biển hoang sơ phía Bắc (khu vực Jungle Beach):</strong> Nằm tách biệt xa hơn nữa về phía Bắc, phù hợp cho những ai muốn tạm rời nhịp phố một hai đêm.</li></ul><h3>2. Lặn biển khám phá vịnh Nha Trang</h3><p>Nha Trang là một trong những điểm lặn biển phổ biến và dễ tiếp cận nhất Việt Nam với khoảng 25 điểm lặn quanh các hòn đảo gần bờ, rất phù hợp cho người lần đầu thử lặn hoặc học chứng chỉ cơ bản. Mùa biển trong và tầm nhìn dưới nước tốt nhất thường rơi vào <strong>tháng 4 đến tháng 8</strong>; vùng biển quanh <strong>Đảo Cá Voi (Hòn Ông)</strong> ở phía Bắc còn yên tĩnh và trong hơn nữa.</p><h3>3. Đi tàu tham quan đảo trong vịnh (Island-hopping)</h3><p>Một ngày lênh đênh trên vịnh ghé qua <strong>Hòn Mun</strong> (khu bảo tồn biển nổi tiếng với hoạt động lặn ống thở), <strong>Hòn Tằm</strong>, <strong>Hòn Một</strong> hay <strong>Đảo Khỉ</strong> là trải nghiệm kinh điển. Các tour đảo có phong cách rất khác nhau — từ tàu tiệc sôi động đến ca nô nhóm nhỏ tập trung bơi lội và dùng bữa hải sản — nên hãy hỏi kỹ loại tàu trước khi đặt.</p><h3>4. Trải nghiệm cáp treo vượt biển sang VinWonders (Hòn Tre)</h3><p>Tuyến cáp treo nối đất liền ra đảo Hòn Tre mang đến góc nhìn toàn cảnh xuống mặt vịnh trước khi dừng chân tại <strong>VinWonders</strong> với công viên nước, thủy cung, vườn thực vật và trò chơi cảm giác mạnh. Dù mang sắc thái thương mại hơn nhịp sống bản địa, đây vẫn là điểm đến rất phù hợp nếu bạn đi cùng gia đình hoặc trẻ nhỏ.</p>'
+            html: '<h3>1. Tận hưởng bãi biển Trần Phú và những dải cát vắng ngoại ô</h3><p>Bãi biển trung tâm dọc đường Trần Phú đẹp nhất từ 05:30 đến 07:30 sáng, khi mặt nước phẳng lặng và không khí còn trong trẻo — bạn có thể xem thêm bài <a href="#/note/morning-light-tran-phu">Nắng sớm bên vịnh Trần Phú</a> để lên lộ trình dạo bộ buổi sáng thật thư thái.</p><ul><li><strong>Bãi Dài (Cam Lâm):</strong> Dải cát dài, thoáng đãng hướng về sân bay Cam Ranh, giữ được vẻ tự nhiên và yên tĩnh hơn biển nội đô.</li><li><strong>Dốc Lết:</strong> Cách thành phố khoảng một giờ đi xe về phía Bắc, nổi bật với cát trắng mịn và mực nước nông, rất hợp cho chuyến đi trong ngày.</li><li><strong>Bãi biển hoang sơ phía Bắc (khu vực Jungle Beach):</strong> Nằm tách biệt xa hơn nữa về phía Bắc, phù hợp cho những ai muốn tạm rời nhịp phố một hai đêm.</li></ul><h3>2. Lặn biển khám phá vịnh Nha Trang</h3><p>Với các chuyến tàu sáng khởi hành hằng ngày từ trung tâm chuẩn PADI 5 sao như <a href="#/place/sailing-club-divers">Sailing Club Divers</a>, Nha Trang là điểm học và trải nghiệm lặn biển thuận tiện nhất Việt Nam. <em>Lưu ý bảo tồn cập nhật 2026:</em> Hoạt động bơi và lặn biển trực tiếp tại <strong>vùng lõi bảo tồn nghiêm ngặt đảo Hòn Mun</strong> hiện vẫn tạm dừng để phục hồi rạn san hô; các trung tâm uy tín sẽ đưa bạn tới các rạn được cấp phép nước trong đẹp quanh <strong>Hòn Tằm</strong>, <strong>Vịnh San Hô</strong> và <strong>Hòn Một</strong>. Tầm nhìn dưới nước đẹp nhất từ <strong>tháng 4 đến tháng 8</strong>.</p><h3>3. Đi tàu tham quan đảo & Xem biểu diễn Rối Mơ buổi tối</h3><p>Một ngày lênh đênh trên vịnh ngắm vách đá Hòn Mun từ xa và bơi lội tại <strong>Hòn Tằm</strong>, <strong>Hòn Một</strong> là trải nghiệm kinh điển. Khi trở về đất liền lúc chiều muộn, đừng bỏ lỡ vở diễn nghệ thuật đương đại <em>Rối Mơ (Life Puppets)</em> tại <a href="#/place/do-theatre">Nhà Hát Đó</a> bên vịnh Bãi Tiên.</p><h3>4. Trải nghiệm cáp treo vượt biển sang VinWonders (Hòn Tre)</h3><p>Tuyến cáp treo nối đất liền ra đảo Hòn Tre mang đến góc nhìn toàn cảnh xuống mặt vịnh trước khi dừng chân tại <strong>VinWonders</strong> với công viên nước, thủy cung, vườn thực vật và trò chơi cảm giác mạnh. Dù mang sắc thái thương mại hơn nhịp sống bản địa, đây vẫn là điểm đến rất phù hợp nếu bạn đi cùng gia đình hoặc trẻ nhỏ.</p>'
           },
           {
             heading: 'Phần 2: Di sản Chăm, kiến trúc cổ và nhịp sống phố biển',
-            html: '<h3>5. Chiêm ngưỡng Tháp Bà Ponagar bên cửa sông Cái</h3><p>Tọa lạc trên đồi Cù Lao nhìn xuống dòng sông Cái, <a href="#/place/po-nagar">Tháp Bà Ponagar</a> là quần thể đền tháp gạch nung do người Chăm xây dựng từ thế kỷ VII đến thế kỷ XII và đến nay vẫn là không gian tín ngưỡng sống động. Ghé thăm vào sáng sớm hoặc sau 15:30 để đón nắng chiều dịu nhẹ và mặc trang phục lịch sự che vai, đầu gối. Đọc thêm bài <a href="#/note/cham-brick-and-coastal-craft">Gạch Chăm, lụa thêu và trầm hương xứ Khánh Hòa</a> cùng hai điểm dừng chân <a href="#/place/xq-silk">XQ Sử Quán</a> và <a href="#/place/agarwood-house">Không gian Trầm Hương</a>.</p><h3>6. Ghé thăm Chùa Long Sơn và tượng Kim Thân Phật Tổ</h3><p>Nằm dưới chân đồi Trại Thủy, <a href="#/place/long-son-pagoda">Chùa Long Sơn</a> nổi bật với mái ngói khảm gốm sứ tinh xảo và tượng Phật trắng khổng lồ trên đỉnh đồi nhìn bao quát cả thành phố. Chùa mở cửa miễn phí; hãy lịch sự bỏ qua những người tự nhận bán vé hay mời mua nhang ngoài cổng.</p><h3>7. Ngắm kiến trúc đá tại Nhà thờ Núi (Nhà thờ Chánh Tòa)</h3><p>Xây dựng từ những năm 1930 theo phong cách Gothic Pháp trên ngọn đồi đá nhỏ gần ga Nha Trang, Nhà thờ Núi gây ấn tượng bởi những khối đá xám mộc mạc và ô kính màu đón nắng. Hãy ghé quanh khung giờ mở cửa trước hoặc sau thánh lễ (miễn phí vào cửa).</p><h3>8. Dạo chơi tại Hòn Chồng phía Bắc thành phố</h3><p>Hòn Chồng là cụm đá granite tự nhiên xếp chồng lên nhau ngay mép biển phía Bắc, có tầm nhìn thoáng đãng hướng về vịnh và dãy núi phía xa — rất tiện kết hợp cùng <a href="#/place/po-nagar">Tháp Bà Ponagar</a> trong một buổi sáng hoặc chiều muộn.</p><h3>9. Khám phá Chợ Đầm và Chợ Xóm Mới</h3><p><a href="#/place/dam-market">Chợ Đầm</a> với khối kiến trúc nhà tròn đặc trưng là khu chợ lớn nhất Nha Trang để mua hải sản khô, cà phê và đồ mây tre. Nếu muốn chạm vào nhịp ẩm thực thường nhật buổi sớm, hãy ghé <a href="#/place/xom-moi-market">Chợ Xóm Mới</a> và xem thêm bài <a href="#/note/flavours-of-nha-trang">Vị biển Nha Trang: Từ chợ sớm đến nước mắm nhĩ</a>.</p><h3>10. Tham quan Viện Hải Dương Học Nha Trang</h3><p>Nằm ở khu vực Cầu Đá, <a href="#/place/oceanographic-museum">Viện Hải Dương Học</a> là một trong những cơ sở nghiên cứu biển lâu đời nhất Việt Nam (từ 1922), kết hợp thủy cung sinh vật biển và phòng trưng bày mẫu vật nổi bật với bộ xương cá voi khổng lồ — lựa chọn lý tưởng cho ngày mưa.</p><h3>11. Dừng chân tại Bảo tàng Alexandre Yersin và Bảo tàng Khánh Hòa</h3><p>Ngay trên trục đường Trần Phú, <a href="#/place/yersin-museum">Bảo tàng Alexandre Yersin</a> lưu giữ thư viện, kính thiên văn và hiện vật gắn với vị bác sĩ Thụy Sĩ – Pháp đã dành trọn đời mình cho Nha Trang. Kế bên là Bảo tàng Khánh Hòa trưng bày lịch sử địa phương và cổ vật Chăm.</p>'
+            html: '<h3>5. Chiêm ngưỡng Tháp Bà Ponagar bên cửa sông Cái</h3><p>Tọa lạc trên đồi Cù Lao nhìn xuống dòng sông Cái, <a href="#/place/po-nagar">Tháp Bà Ponagar</a> là quần thể đền tháp gạch nung do người Chăm xây dựng từ thế kỷ VII đến thế kỷ XII và đến nay vẫn là không gian tín ngưỡng sống động. Ghé thăm vào sáng sớm hoặc sau 15:30 để đón nắng chiều dịu nhẹ và mặc trang phục lịch sự che vai, đầu gối. Đọc thêm bài <a href="#/note/cham-brick-and-coastal-craft">Gạch Chăm, làng nghề xưa và trầm hương xứ Khánh Hòa</a> cùng điểm dừng chân <a href="#/place/agarwood-house">Không gian Trầm Hương</a>.</p><h3>6. Ghé thăm Chùa Long Sơn và tượng Kim Thân Phật Tổ</h3><p>Nằm dưới chân đồi Trại Thủy, <a href="#/place/long-son-pagoda">Chùa Long Sơn</a> nổi bật với mái ngói khảm gốm sứ tinh xảo và tượng Phật trắng khổng lồ trên đỉnh đồi nhìn bao quát cả thành phố. Chùa mở cửa miễn phí; hãy lịch sự bỏ qua những người tự nhận bán vé hay mời mua nhang ngoài cổng.</p><h3>7. Ngắm kiến trúc đá tại Nhà thờ Núi (Nhà thờ Chánh Tòa)</h3><p>Xây dựng từ những năm 1930 theo phong cách Gothic Pháp trên ngọn đồi đá nhỏ gần ga Nha Trang, <a href="#/place/stone-church">Nhà thờ Núi</a> gây ấn tượng bởi những khối đá xám mộc mạc và ô kính màu đón nắng. Hãy ghé quanh khung giờ mở cửa trước hoặc sau thánh lễ (miễn phí vào cửa).</p><h3>8. Dạo chơi tại Hòn Chồng phía Bắc thành phố</h3><p><a href="#/place/hon-chong">Hòn Chồng</a> là cụm đá granite tự nhiên xếp chồng lên nhau ngay mép biển phía Bắc, có tầm nhìn thoáng đãng hướng về vịnh và dãy núi phía xa — rất tiện kết hợp cùng <a href="#/place/po-nagar">Tháp Bà Ponagar</a> trong một buổi sáng hoặc chiều muộn.</p><h3>9. Khám phá Chợ Đầm và Chợ Xóm Mới</h3><p><a href="#/place/dam-market">Chợ Đầm</a> với khối kiến trúc nhà tròn đặc trưng là khu chợ lớn nhất Nha Trang để mua hải sản khô, cà phê và đồ mây tre. Nếu muốn chạm vào nhịp ẩm thực thường nhật buổi sớm, hãy ghé <a href="#/place/xom-moi-market">Chợ Xóm Mới</a> và xem thêm bài <a href="#/note/flavours-of-nha-trang">Vị biển Nha Trang: Từ chợ sớm đến nước mắm nhĩ</a>.</p><h3>10. Tham quan Viện Hải Dương Học Nha Trang</h3><p>Nằm ở khu vực Cầu Đá, <a href="#/place/oceanographic-museum">Viện Hải Dương Học</a> là một trong những cơ sở nghiên cứu biển lâu đời nhất Việt Nam (từ 1922), kết hợp thủy cung sinh vật biển và phòng trưng bày mẫu vật nổi bật với bộ xương cá voi khổng lồ — lựa chọn lý tưởng cho ngày mưa.</p><h3>11. Dừng chân tại Bảo tàng Alexandre Yersin và Bảo tàng Khánh Hòa</h3><p>Ngay trên trục đường Trần Phú, <a href="#/place/yersin-museum">Bảo tàng Alexandre Yersin</a> lưu giữ thư viện, kính thiên văn và hiện vật gắn với vị bác sĩ Thụy Sĩ – Pháp đã dành trọn đời mình cho Nha Trang. Kế bên là Bảo tàng Khánh Hòa trưng bày lịch sử địa phương và cổ vật Chăm.</p>'
           },
           {
             heading: 'Phần 3: Thiên nhiên ngoại ô, vịnh ẩn và trải nghiệm thư giãn',
-            html: '<h3>12. Tắm bùn khoáng nóng Nha Trang</h3><p>Ngâm mình trong bồn bùn khoáng ấm, tắm ôn tuyền thủy liệu pháp và thả lỏng bên hồ khoáng nóng nép dưới chân đồi là nét thư giãn rất riêng của Nha Trang, có đủ lựa chọn từ tổ hợp rộng rãi cho gia đình đến bồn riêng tư yên tĩnh.</p><h3>13. Chinh phục thác Ba Hồ</h3><p>Cách trung tâm khoảng 20 km về phía Bắc, thác Ba Hồ gồm ba tầng thác và hồ nước tự nhiên mát lạnh giữa rừng. Hãy mang giày có độ bám tốt để leo qua các tảng đá lớn và ưu tiên đi vào ngày thường.</p><h3>14. Tìm về những vịnh biển yên tĩnh phía Bắc</h3><ul><li><strong>Vịnh Vân Phong:</strong> Cách thành phố khoảng 60 km, sở hữu những bãi cát trắng trải dài gần như không bóng người, là cửa ngõ dẫn ra Dốc Lết và đảo Điệp Sơn.</li><li><strong>Vịnh Ninh Vân:</strong> Nằm tách biệt và chủ yếu tiếp cận bằng tàu, nơi quy tụ những khu nghỉ dưỡng ẩn mình giữa vách đá và rừng xanh cho kỳ nghỉ riêng tư cao cấp.</li></ul><h3>15. Ngắm bình minh trên cánh đồng muối Hòn Khói</h3><p>Cách trung tâm khoảng 45 km gần Dốc Lết, đồng muối Hòn Khói là một trong những vựa muối lớn nhất cả nước. Vào mùa thu hoạch (khoảng <strong>tháng 1 đến tháng 6</strong>), hãy xuất phát từ sáng sớm để ngắm những ụ muối trắng trong nắng bình minh rồi kết hợp ghé biển Dốc Lết gần đó.</p><h3>16. Lái xe lên Khu bảo tồn thiên nhiên Hòn Bà</h3><p>Cách Nha Trang khoảng 60 km về phía Tây Nam, cung đường đèo dài 37 km uốn lượn từ vùng biển lên đỉnh núi Hòn Bà mát lạnh với ngôi nhà gỗ phục dựng của bác sĩ A. Yersin. Giữa chặng đường (km 19) có khu du lịch sinh thái <strong>Kong Forest</strong> với trượt zipline xuyên tán rừng, lái xe ATV và chèo thuyền vượt suối. Nhớ đổ đầy xăng, mang áo khoác mỏng và xem thời tiết trước khi lên đèo.</p>'
+            html: '<h3>12. Tắm bùn khoáng nóng Nha Trang</h3><p>Ngâm mình trong bồn bùn khoáng ấm dưới những mái vòm đá, gỗ và lá dừa bản địa tại <a href="#/place/i-resort">I-Resort</a>, tắm ôn tuyền thủy liệu pháp và thả lỏng bên thác khoáng nóng nép dưới chân đồi là nét thư giãn rất riêng của Nha Trang.</p><h3>13. Chinh phục thác Ba Hồ</h3><p>Cách trung tâm khoảng 20 km về phía Bắc, thác Ba Hồ gồm ba tầng thác và hồ nước tự nhiên mát lạnh giữa rừng. Hãy mang giày có độ bám tốt để leo qua các tảng đá lớn và ưu tiên đi vào ngày thường.</p><h3>14. Tìm về những vịnh biển yên tĩnh phía Bắc</h3><ul><li><strong>Vịnh Vân Phong:</strong> Cách thành phố khoảng 60 km, sở hữu những bãi cát trắng trải dài gần như không bóng người, là cửa ngõ dẫn ra Dốc Lết và đảo Điệp Sơn.</li><li><strong>Vịnh Ninh Vân:</strong> Nằm tách biệt và chủ yếu tiếp cận bằng tàu, nơi quy tụ những khu nghỉ dưỡng ẩn mình giữa vách đá và rừng xanh cho kỳ nghỉ riêng tư cao cấp.</li></ul><h3>15. Ngắm bình minh trên cánh đồng muối Hòn Khói</h3><p>Cách trung tâm khoảng 45 km gần Dốc Lết, đồng muối Hòn Khói là một trong những vựa muối lớn nhất cả nước. Vào mùa thu hoạch (khoảng <strong>tháng 1 đến tháng 6</strong>), hãy xuất phát từ sáng sớm để ngắm những ụ muối trắng trong nắng bình minh rồi kết hợp ghé biển Dốc Lết gần đó.</p><h3>16. Lái xe lên Khu bảo tồn thiên nhiên Hòn Bà</h3><p>Cách Nha Trang khoảng 60 km về phía Tây Nam, cung đường đèo dài 37 km uốn lượn từ vùng biển lên đỉnh núi Hòn Bà mát lạnh với ngôi nhà gỗ phục dựng của bác sĩ A. Yersin. Giữa chặng đường (km 19) có khu du lịch sinh thái <strong>Kong Forest</strong> với trượt zipline xuyên tán rừng, lái xe ATV và chèo thuyền vượt suối. Nhớ đổ đầy xăng, mang áo khoác mỏng và xem thời tiết trước khi lên đèo.</p>'
           },
           {
             heading: 'Đi Nha Trang mùa nào đẹp & Ở khu vực nào?',
@@ -944,7 +1258,7 @@ window.NHA_TRANG_DATA = {
       date: '2026-12-04',
       readTime: { en: '5 min read', vi: '5 phút đọc' },
       image: 'assets/chapter-dining.jpg',
-      relatedPlaces: ['livin', 'lola', 'barrique', 'ye', 'sailing-club', 'lac-canh'],
+      relatedPlaces: ['livin', 'lola', 'brasa', 'barrique', 'ye', 'sailing-club', 'lac-canh'],
       relatedNotes: ['nha-trang-best-things-to-do-guide', 'flavours-of-nha-trang', 'nha-trang-green-chili-salt-recipe'],
       title: {
         en: 'Where to Eat in Nha Trang: From Smokehouses and Tapas to Coastal Fire',
@@ -958,7 +1272,7 @@ window.NHA_TRANG_DATA = {
         en: [
           {
             heading: 'Central Tan Lap: The Evening Dining Quarter',
-            body: 'Walk two blocks inland from Tran Phu beach into the leafy grid of Tan Lap ward and the pace shifts immediately. Along Ngo Thoi Nhiem Street, a single address houses two distinct evening moods: LIVIN Barbecue & Steakhouse downstairs for hardwood-smoked brisket and Vietnamese craft beer, and Lola Taperia upstairs for Iberian tapas, saffron paella, and unhurried glasses of Spanish wine.'
+            body: 'Walk two blocks inland from Tran Phu beach into the leafy grid of Tan Lap ward and the pace shifts immediately. Along Ngo Thoi Nhiem Street, a single address houses two distinct evening moods: LIVIN Barbecue & Steakhouse downstairs for hardwood-smoked brisket and Vietnamese craft beer, and Lola Taperia upstairs for Iberian tapas, saffron paella, and unhurried glasses of Spanish wine. Staying in at your hotel or villa on a rainy evening? Their sister kitchen BRASA delivers hardwood-smoked brisket tacos and burritos hot via GrabFood.'
           },
           {
             heading: 'French Conviviality and Historic Charcoal Grills',
@@ -972,7 +1286,7 @@ window.NHA_TRANG_DATA = {
         vi: [
           {
             heading: 'Khu phố Tân Lập: Tâm điểm ẩm thực buổi tối',
-            body: 'Chỉ cần đi sâu vào khu bàn cờ rợp bóng cây của phường Tân Lập cách biển vài phút đi bộ, nhịp sống du lịch ồn ào nhường chỗ cho những không gian ẩm thực chỉn chu. Ngay trên phố Ngô Thời Nhiệm, cùng một địa chỉ mang đến hai sắc thái khác biệt: tầng trệt là LIVIN Barbecue & Steakhouse với thịt hun khói củi chậm và bia thủ công, còn lầu một là Lola Tapería dành cho tapas, cơm paella nghệ tây và rượu vang Tây Ban Nha.'
+            body: 'Chỉ cần đi sâu vào khu bàn cờ rợp bóng cây của phường Tân Lập cách biển vài phút đi bộ, nhịp sống du lịch ồn ào nhường chỗ cho những không gian ẩm thực chỉn chu. Ngay trên phố Ngô Thời Nhiệm, cùng một địa chỉ mang đến hai sắc thái khác biệt: tầng trệt là LIVIN Barbecue & Steakhouse với thịt hun khói củi chậm và bia thủ công, còn lầu một là Lola Tapería dành cho tapas, cơm paella nghệ tây và rượu vang Tây Ban Nha. Nếu muốn thưởng thức đồ ngon ngay tại phòng khách sạn vào một chiều mưa, bếp người anh em BRASA luôn sẵn sàng giao nóng tacos và burritos nhân thịt bò hun khói củi chậm qua ứng dụng GrabFood.'
           },
           {
             heading: 'Bistro Pháp thanh lịch và ký ức bếp than lâu đời',
@@ -1037,18 +1351,18 @@ window.NHA_TRANG_DATA = {
       id: 'cham-brick-and-coastal-craft',
       topic: 'culture',
       topicLabel: { en: 'Art and Heritage', vi: 'Nghệ thuật & Di sản' },
-      date: '2026-11-28',
+      date: '2026-12-11',
       readTime: { en: '4 min read', vi: '4 phút đọc' },
       image: 'assets/chapter-art.jpg',
-      relatedPlaces: ['po-nagar', 'xq-silk', 'agarwood-house', 'long-thanh-gallery'],
+      relatedPlaces: ['po-nagar', 'nha-trang-xua', 'agarwood-house', 'do-theatre'],
       relatedNotes: ['nha-trang-best-things-to-do-guide', 'morning-light-tran-phu'],
       title: {
-        en: 'Terracotta, Silk, and Agarwood: Living Craft in Khanh Hoa',
-        vi: 'Gạch Chăm, lụa thêu và trầm hương: Dấu ấn thủ công xứ Khánh Hòa'
+        en: 'Cham Terracotta, Heritage Craft, and Agarwood: Living Culture in Khanh Hoa',
+        vi: 'Gạch Chăm, làng nghề xưa và trầm hương: Dấu ấn thủ công xứ Khánh Hòa'
       },
       excerpt: {
-        en: 'From eighth-century Cham sanctuary brickwork above the Cai River to hand-embroidered silk ateliers and native agarwood incense, explore the tactile craft traditions of Nha Trang.',
-        vi: 'Từ kiến trúc gạch nung thế kỷ VIII trên đồi Cù Lao đến xưởng thêu tay lụa tơ tằm và hương trầm mộc đặc sản, khám phá những giá trị thủ công tinh tế của Nha Trang.'
+        en: 'From eighth-century Cham sanctuary brickwork above the Cai River to 200-year-old timber craft houses, bamboo puppetry, and native agarwood incense, explore Nha Trang’s living traditions.',
+        vi: 'Từ kiến trúc gạch nung thế kỷ VIII trên đồi Cù Lao đến nếp nhà cổ làng nghề 200 năm, nghệ thuật rối tre đương đại và hương trầm mộc đặc sản của Nha Trang.'
       },
       sections: {
         en: [
@@ -1057,12 +1371,12 @@ window.NHA_TRANG_DATA = {
             body: 'Rising on a granite knoll overlooking fishing boats at the Cai River mouth, Po Nagar Cham Towers remain the spiritual anchor of Nha Trang. Visit after 15:30 when low sun turns the mortarless terracotta brick a deep ochre and frangipani trees cast long shadows across the courtyard.'
           },
           {
-            heading: 'Silk Needlework and Silver-Gelatin Prints',
-            body: 'Back in the center, XQ Silk Embroidery Atelier invites visitors to watch artisans stitch coastal landscapes thread by thread on wooden frames. A short ride away, Long Thanh Art Gallery presents decades of hand-printed monochrome photography capturing Vietnam quiet grace.'
+            heading: 'Heritage Timber Houses and Contemporary Bamboo Stagecraft',
+            body: 'Fifteen minutes inland amid lotus ponds, Nha Trang Xua Craft Village preserves traditional weaving, mat-making, and antique wooden architecture alongside countryside cooking. On the northern bay, Đó Theatre carries local bamboo craft into the contemporary era through its fish-trap architecture and the poetic Life Puppets performance.'
           },
           {
             heading: 'The Scent of Native Agarwood',
-            body: 'Khanh Hoa province has been celebrated for centuries as Vietnam land of agarwood. Pausing at Khanh Hoa Agarwood House near 2/4 Square to sample raw-wood incense and botanical oils offers a sensory souvenir that carries the calm of the bay home.'
+            body: 'Khanh Hoa province has been celebrated for centuries as Vietnam’s land of agarwood. Pausing at Khanh Hoa Agarwood House near 2/4 Square to sample raw-wood incense and botanical oils offers a sensory souvenir that carries the calm of the bay home.'
           }
         ],
         vi: [
@@ -1071,8 +1385,8 @@ window.NHA_TRANG_DATA = {
             body: 'Tọa lạc trên đồi Cù Lao nhìn ra những con thuyền đánh cá nơi cửa sông Cái, Tháp Bà Ponagar là biểu tượng di sản lâu đời nhất của Nha Trang. Ghé thăm sau 15:30, nắng chiều xiên nhuộm sắc gạch nung đỏ thẫm ấm áp dưới tán hoa sứ cổ thụ.'
           },
           {
-            heading: 'Nghệ thuật thêu tay và ảnh đen trắng thủ công',
-            body: 'Trở về trung tâm, XQ Sử Quán mở ra không gian yên tĩnh nơi nghệ nhân tỉ mỉ thêu từng sợi lụa tơ tằm trên khung gỗ. Cách đó không xa, Phòng tranh ảnh nghệ thuật Long Thành trưng bày những bức ảnh đen trắng in rọi thủ công giàu cảm xúc về đời sống Việt Nam.'
+            heading: 'Nếp nhà gỗ làng nghề xưa và sân khấu tre đương đại',
+            body: 'Cách trung tâm khoảng mười lăm phút giữa đầm sen yên ả, Làng nghề Nha Trang Xưa lưu giữ những nếp nhà cổ 200 năm cùng nghề dệt chiếu, đan lát truyền thống. Trong khi đó ở bờ biển phía Bắc, Nhà Hát Đó đưa kỹ nghệ đan tre Việt Nam bước lên tầm kiến trúc đương đại với vở diễn Rối Mơ đầy cảm xúc.'
           },
           {
             heading: 'Hương trầm bản địa xứ Khánh Hòa',
@@ -1192,6 +1506,332 @@ window.NHA_TRANG_DATA = {
           }
         ]
       }
+    },
+    {
+      id: 'beyond-seafood-stalls-tan-lap',
+      topic: 'dining-guide',
+      topicLabel: { en: 'Dining Guide', vi: 'Ẩm thực tuyển chọn' },
+      date: '2026-12-11',
+      readTime: { en: '6 min read', vi: '6 phút đọc' },
+      image: 'assets/places/dining/livin-1.jpeg',
+      relatedPlaces: ['livin', 'lola', 'brasa', 'barrique', 'bottega-26', 'la-cala'],
+      relatedNotes: ['where-to-eat-in-nha-trang', 'nha-trang-mineral-mud-bath-ritual', 'three-days-in-nha-trang-itinerary'],
+      title: {
+        en: 'Beyond Seafood Stalls: Nha Trang’s Wood-Fired Smokehouses, Wine Bars, and Independent Kitchens',
+        vi: 'Nha Trang không chỉ có hải sản: Bản đồ bếp nướng củi, quán vang và những căn bếp độc lập ở Tân Lập'
+      },
+      excerpt: {
+        en: 'By day three on the coast, even devoted seafood lovers crave smoke, oak, and a chilled glass of Spanish wine. Welcome to Tan Lap—Nha Trang’s walkable culinary quarter.',
+        vi: 'Đến ngày thứ ba ở phố biển, ngay cả những tín đồ hải sản cũng muốn đổi vị với khói gỗ sồi, thịt nướng chậm và ly vang mát lạnh. Chào mừng đến Tân Lập — khu phố ẩm thực đi bộ tinh tế nhất Nha Trang.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'Why Day-Three Seafood Fatigue Happens—and Where Locals Go Instead',
+            body: 'Nha Trang’s shoreline is famous for live seafood tanks and charcoal-grilled shellfish, yet most travelers staying three to five nights hit a quiet turning point by evening two or three. Just three blocks inland from Tran Phu Beach, Tan Lap Ward—centered around Ngo Thoi Nhiem, Le Dai Hanh, To Hien Thanh, and Bach Dang—has evolved into the city’s most rewarding neighborhood for independent kitchens.'
+          },
+          {
+            heading: 'Wood-Fired Smokehouse & Craft Beer at LIVIN',
+            body: 'At 5A+B Ngo Thoi Nhiem, LIVIN Barbecue & Steakhouse anchors the Tan Lap dining scene with 14-hour oak-and-longan-wood smoked beef brisket, flame-seared steaks, and rotating Vietnamese craft beers on tap. It is the natural post-island feast when you want bold, savory depth without leaving the walkable center.'
+          },
+          {
+            heading: 'Spanish Tapas, Saffron Bay Paella & Iberian Wine at Lola Taperia',
+            body: 'Directly upstairs at Lola Taperia, the pace shifts to unhurried evening conversation: crisp patatas bravas, jamon croquettes, saffron seafood paella cooked with local bay catch, and one of Nha Trang’s most thoughtful Spanish wine and sherry lists.'
+          },
+          {
+            heading: 'French Bistros, Italian Delis & Late-Night Tacos',
+            body: 'Pair your Tan Lap evenings with French cellar plates at Barrique, morning-to-night focaccia and cured meats at Bottega 26, alley-tucked pasta at La Cala, or hot smoked-meat burritos delivered to your hotel via BRASA Tex-Mex Kitchen on GrabFood.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Khi thực khách muốn đổi vị sau hai ngày ăn hải sản',
+            body: 'Bờ biển Nha Trang nổi tiếng với những hàng quán hải sản tươi sống, nhưng du khách lưu trú từ 3 đến 5 ngày thường bắt đầu tìm kiếm hương vị mới đậm đà hơn từ tối ngày thứ hai. Chỉ cách bãi biển Trần Phú vài phút đi bộ, cụm phố Tân Lập quanh các tuyến Ngô Thời Nhiệm, Lê Đại Hành, Tô Hiến Thành và Bạch Đằng đang là khu ẩm thực độc lập giàu bản sắc nhất thành phố.'
+          },
+          {
+            heading: 'Bếp nướng củi 14 giờ & bia thủ công tại LIVIN',
+            body: 'Tại 5A+B Ngô Thời Nhiệm, LIVIN Barbecue & Steakhouse chinh phục thực khách bằng ức bò Mỹ hun khói gỗ nhãn – gỗ sồi suốt 14 giờ, bít tết nướng lửa và bia thủ công Việt Nam rót tươi tại vòi — điểm hẹn lý tưởng sau một ngày bơi lặn ngoài vịnh.'
+          },
+          {
+            heading: 'Tapas, cơm Paella hải sản vịnh & rượu vang Tây Ban Nha tại Lola Tapería',
+            body: 'Ngay tầng trên tại Lola Tapería, nhịp điệu buổi tối trở nên chậm rãi và tinh tế với các đĩa tapas chia sẻ, chảo cơm paella nghệ tây nấu cùng hải sản vịnh Nha Trang và danh mục vang Tây Ban Nha tuyển chọn.'
+          },
+          {
+            heading: 'Bistro Pháp, Deli Ý & Tex-Mex giao tận phòng',
+            body: 'Hoàn thiện bản đồ ẩm thực Tân Lập với bistro Pháp Barrique, tiệm deli Bottega 26, quán Ý trong hẻm La Cala hay những phần taco, burrito thịt xông khói nóng hổi từ BRASA đặt qua GrabFood.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'nha-trang-mineral-mud-bath-ritual',
+      topic: 'wellness-guide',
+      topicLabel: { en: 'Wellness & Slow Living', vi: 'Thư giãn & Khoáng nóng' },
+      date: '2026-12-11',
+      readTime: { en: '5 min read', vi: '5 phút đọc' },
+      image: 'assets/places/shopping/i-resort-1.jpg',
+      relatedPlaces: ['i-resort', 'long-son-pagoda', 'lola', 'livin'],
+      relatedNotes: ['beyond-seafood-stalls-tan-lap', 'stepping-out-of-your-resort-downtown-nha-trang', 'three-days-in-nha-trang-itinerary'],
+      title: {
+        en: 'The Nha Trang Mineral Mud Bath Ritual: When to Go, What to Expect, and Where to Dine After',
+        vi: 'Cẩm nang tắm bùn khoáng nóng Nha Trang: Khung giờ đẹp nhất, kinh nghiệm thực tế và ăn tối ở đâu sau khi ngâm khoáng'
+      },
+      excerpt: {
+        en: 'Silky mineral-rich mud beneath stone pavilions and coconut palms—here is how to time your I-Resort soak and turn the afternoon into a seamless evening in town.',
+        vi: 'Trải nghiệm ngâm bùn khoáng ấm dưới những mái vòm đá và rặng dừa xanh — hướng dẫn chọn khung giờ lý tưởng tại I-Resort và kết nối trọn vẹn với bữa tối ấm cúng ở trung tâm.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'Why Nha Trang’s Mineral Mud Is Different',
+            body: 'Unlike crowded tourist spas, Nha Trang sits atop natural geothermal mineral springs and fine inorganic mud deposits along the Cai River valley. At I-Resort, stone-and-thatch pavilions frame terraced hot mineral pools and private wooden tubs surrounded by hills.'
+          },
+          {
+            heading: 'The Ideal Afternoon Timing (14:30 – 17:00)',
+            body: 'Arrive around 14:30 once morning tour buses depart. Spend 20 minutes in warm mineral mud, rinse under open-air hydrotherapy jets, and soak in herbal-infused hot spring water until 17:00. Swimwear and towels are available on site, so you can travel light.'
+          },
+          {
+            heading: 'From Riverside Soak to Candlelit Dinner in 12 Minutes',
+            body: 'A mineral soak leaves you deeply relaxed and genuinely hungry. A quick 12-minute taxi or Grab ride south along the Cai River brings you straight to Tan Lap for dinner: share Iberian tapas, saffron paella, and Spanish wine at Lola Taperia, or head downstairs for wood-fired steaks at LIVIN.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Vì sao tắm bùn khoáng Nha Trang là trải nghiệm không thể bỏ qua',
+            body: 'Nha Trang sở hữu mạch khoáng nóng tự nhiên và nguồn bùn khoáng vô cơ mịn dọc thung lũng sông Cái. Tại I-Resort, kiến trúc gỗ – đá – lá dừa mộc mạc ôm trọn các hồ khoáng nóng bậc thang và bồn ngâm riêng tư giữa thiên nhiên yên tĩnh.'
+          },
+          {
+            heading: 'Khung giờ vàng buổi chiều (14:30 – 17:00)',
+            body: 'Hãy ghé sau 14:30 khi các đoàn khách sáng đã rời đi. Trình tự chuẩn gồm 20 phút ngâm bùn ấm, xả sạch dưới thác khoáng thủy lực và thư giãn trong hồ khoáng thảo dược tới 17:00. Khu nghỉ có sẵn đồ bơi và khăn tắm nên bạn không cần mang nhiều hành lý.'
+          },
+          {
+            heading: '12 phút từ suối khoáng về bàn tiệc tối ấm cúng',
+            body: 'Sau 2 tiếng rưỡi ngâm khoáng, cơ thể thư thái và rất dễ thấy đói. Chỉ 12 phút đi Grab dọc sông Cái về trung tâm Tân Lập, bạn đã sẵn sàng cho bữa tối tapas, cơm paella hải sản và vang Tây Ban Nha tại Lola Tapería hoặc thịt nướng củi tại LIVIN.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'stepping-out-of-your-resort-downtown-nha-trang',
+      topic: 'travel-guide',
+      topicLabel: { en: 'Resort Escape', vi: 'Lịch trình từ Resort' },
+      date: '2026-12-11',
+      readTime: { en: '5 min read', vi: '5 phút đọc' },
+      image: 'assets/places/dining/lola-1.jpg',
+      relatedPlaces: ['po-nagar', 'yersin-museum', 'sailing-club', 'lola', 'livin', 'agarwood-house'],
+      relatedNotes: ['beyond-seafood-stalls-tan-lap', 'nha-trang-mineral-mud-bath-ritual', 'three-days-in-nha-trang-itinerary'],
+      title: {
+        en: 'Stepping Out of Your Resort: A Polished Afternoon-to-Evening Itinerary in Downtown Nha Trang',
+        vi: 'Một buổi chiều rời Resort vào phố: Lịch trình văn hóa, mua sắm nhẹ và ăn tối tinh tế tại trung tâm Nha Trang'
+      },
+      excerpt: {
+        en: 'Staying at a secluded bay resort in Cam Ranh, Ninh Van, or Bai Tien? Use this effortless 15:30-to-late downtown loop for heritage, sunset drinks, and memorable dining.',
+        vi: 'Dành riêng cho du khách nghỉ dưỡng tại Cam Ranh, Ninh Vân Bay hay Bãi Tiên muốn vào trung tâm một buổi chiều tối gọn gàng: di sản, ngắm hoàng hôn và ăn tối có gu.'
+      },
+      sections: {
+        en: [
+          {
+            heading: '15:30 — Heritage & Coastal Archives Before Dusk',
+            body: 'Leave the resort mid-afternoon when the coastal light turns warm gold. Begin at Po Nagar Cham Towers above the Cai River or step inside the Alexandre Yersin Museum on Tran Phu before 16:30 closing.'
+          },
+          {
+            heading: '17:00 — Promenade Stroll & Sunset Aperitif',
+            body: 'Stroll along Tran Phu promenade past Khanh Hoa Agarwood House, then pause with toes in the sand for a sunset cocktail at Sailing Club Nha Trang as fishing boats light up the horizon.'
+          },
+          {
+            heading: '19:00 — An Unhurried Table in Tan Lap',
+            body: 'Skip noisy tourist buffets and walk three blocks inland to Ngo Thoi Nhiem Street. Reserve a table at Lola Taperia for Spanish wine, tapas, and seafood paella, or settle into LIVIN Barbecue & Steakhouse for oak-smoked brisket and craft beer before heading back to your resort.'
+          }
+        ],
+        vi: [
+          {
+            heading: '15:30 — Di sản & bảo tàng trong nắng chiều dịu nhẹ',
+            body: 'Rời resort vào giữa chiều khi nắng đã ngả vàng. Điểm dừng đầu tiên lý tưởng là Tháp Bà Ponagar trên đồi cửa sông Cái hoặc Bảo tàng A. Yersin trên đường Trần Phú trước giờ đóng cửa lúc 16:30.'
+          },
+          {
+            heading: '17:00 — Dạo biển Trần Phú & ly cocktail hoàng hôn',
+            body: 'Tản bộ ngang Không gian Trầm Hương Khánh Hòa, sau đó ghé Sailing Club Nha Trang thưởng thức ly cocktail hoàng hôn ngay trên bãi cát khi những con thuyền câu bắt đầu lên đèn.'
+          },
+          {
+            heading: '19:00 — Bữa tối tinh tế giữa khu phố Tân Lập',
+            body: 'Tránh xa các nhà hàng đoàn ồn ào để đi bộ vào phố Ngô Thời Nhiệm yên tĩnh. Đặt bàn trước tại Lola Tapería để thưởng thức tapas, paella và rượu vang Tây Ban Nha, hoặc dùng bữa tối thịt nướng củi và bia thủ công tại LIVIN trước khi xe đưa bạn về lại resort.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'nha-trang-in-the-rain',
+      topic: 'travel-guide',
+      topicLabel: { en: 'Seasonal Guide', vi: 'Cẩm nang mùa mưa' },
+      date: '2026-12-11',
+      readTime: { en: '5 min read', vi: '5 phút đọc' },
+      image: 'assets/places/dining/brasa-1.jpg',
+      relatedPlaces: ['i-resort', 'oceanographic-museum', 'yersin-museum', 'do-theatre', 'lola', 'livin', 'brasa'],
+      relatedNotes: ['nha-trang-mineral-mud-bath-ritual', 'beyond-seafood-stalls-tan-lap', 'midday-shelter-nha-trang'],
+      title: {
+        en: 'Nha Trang in the Rain: Warm Mud Baths, Historic Archives, Cozy Wine Bars, and Craft Delivery',
+        vi: 'Nha Trang ngày mưa đi đâu, ăn gì: Tắm khoáng nóng, bảo tàng cổ, góc rượu vang ấm và đồ ngon giao tận phòng'
+      },
+      excerpt: {
+        en: 'Tropical showers from October to December don’t have to derail your trip. Turn a rainy afternoon into hot mineral springs, indoor culture, and cozy dining.',
+        vi: 'Những cơn mưa nhiệt đới tháng 10–12 không làm chuyến đi mất vui nếu bạn biết cách tận hưởng suối khoáng nóng, bảo tàng lịch sử, sân khấu nghệ thuật và những bữa ăn ấm áp.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'Soak in Hot Mineral Springs While Rain Falls on the Valley',
+            body: 'Rainy afternoons are actually the most atmospheric time to visit I-Resort. Covered stone pavilions keep your mud tub dry while warm mineral pools steam gently against misty green hills.'
+          },
+          {
+            heading: 'Indoor Museums & Contemporary Stage at Đó Theatre',
+            body: 'Spend the morning inside the National Oceanographic Museum in Cau Da or the Alexandre Yersin Museum on Tran Phu. In the evening, book seats for the 18:00 Life Puppets (Roi Mo) performance inside Đó Theatre’s sheltered bamboo-inspired auditorium.'
+          },
+          {
+            heading: 'Cozy Wine & Smokehouse Tables—or Hot Delivery to Your Room',
+            body: 'When the evening downpour settles in, duck into Lola Taperia for warm tapas and red wine, or LIVIN for wood-fired comfort food. Prefer to stay in your hotel robe? Search BRASA Tex-Mex Kitchen on GrabFood for smoked-brisket burritos and tacos delivered hot to your door.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Ngâm khoáng nóng giữa làn mưa nhẹ bên thung lũng',
+            body: 'Ngày mưa lại chính là lúc I-Resort trở nên thi vị nhất. Các mái chòi gỗ – lá dừa che mưa giúp bạn thoải mái tắm bùn và ngâm mình trong hồ khoáng nóng bốc hơi nghi ngút.'
+          },
+          {
+            heading: 'Bảo tàng lịch sử & sân khấu Rối Mơ trong nhà',
+            body: 'Buổi sáng, bạn có thể tham quan Viện Hải Dương Học ở Cầu Đá hoặc Bảo tàng Yersin. Đến 18:00 tối, không gian khán phòng kín ấm cúng của Nhà Hát Đó sẽ mang đến vở diễn Rối Mơ mãn nhãn bất chấp thời tiết.'
+          },
+          {
+            heading: 'Góc vang ấm cúng hoặc đặt BRASA giao nóng tận phòng',
+            body: 'Trời mưa se lạnh rất hợp để ghé Lola Tapería nhâm nhi vang đỏ cùng tapas nóng, hay thưởng thức thịt nướng củi tại LIVIN. Nếu chỉ muốn nghỉ ngơi tại phòng khách sạn, hãy đặt BRASA Tex-Mex Kitchen trên GrabFood để nhận tacos và burrito thịt xông khói giao nóng tận sảnh.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'midday-shelter-nha-trang',
+      topic: 'travel-guide',
+      topicLabel: { en: 'Midday Guide', vi: 'Tránh nắng trưa' },
+      date: '2026-12-11',
+      readTime: { en: '4 min read', vi: '4 phút đọc' },
+      image: 'assets/places/art/yersin-museum-1.jpg',
+      relatedPlaces: ['yersin-museum', 'oceanographic-museum', 'barrique', 'bottega-26', 'chuon-chuon-kim', 'ramen-kaji', 'livin'],
+      relatedNotes: ['morning-light-tran-phu', 'beyond-seafood-stalls-tan-lap', 'three-days-in-nha-trang-itinerary'],
+      title: {
+        en: 'Midday Shelter in Nha Trang: Cool Museums and Unhurried Lunches Away from the Tropical Sun',
+        vi: 'Tránh nắng trưa ở Nha Trang: Từ bảo tàng rợp bóng cây đến những bữa trưa thong thả ngay trung tâm'
+      },
+      excerpt: {
+        en: 'Between 11:30 and 14:30, Nha Trang’s tropical sun is at its peak. Step off the promenade into shaded heritage rooms, air-conditioned bistros, and cool neighborhood cafes.',
+        vi: 'Từ 11:30 đến 14:30 là khung giờ nắng biển gắt nhất trong ngày. Hãy tạm rời bờ biển để bước vào những bảo tàng rợp bóng cây, quán ăn mát mẻ và tiệm deli yên tĩnh.'
+      },
+      sections: {
+        en: [
+          {
+            heading: '11:00 — Step Inside Shaded Heritage Rooms',
+            body: 'After an early beach walk or morning market visit, retreat into the cool, high-ceilinged rooms of the National Oceanographic Museum or the Alexandre Yersin Museum (morning session until 11:30), or browse the airy galleries of Nha Trang Center.'
+          },
+          {
+            heading: '12:00 – 14:00 — Unhurried Midday Tables in Town',
+            body: 'Settle into air-conditioned comfort for lunch: Vietnamese home-style plates at Chuon Chuon Kim, French bistro classics and chilled wine at Barrique (11:30–14:30), Italian panini and salads at Bottega 26, or rich tonkotsu broth at Ramen Kaji. Starting March 2027, LIVIN Barbecue & Steakhouse also welcomes midday guests six days a week with a dedicated smoked-meat lunch menu.'
+          }
+        ],
+        vi: [
+          {
+            heading: '11:00 — Tránh nắng trong các bảo tàng & không gian mát',
+            body: 'Sau buổi sáng dạo biển hoặc đi chợ sớm, hãy ghé Viện Hải Dương Học Cầu Đá, Bảo tàng Yersin (mở cửa sáng tới 11:30) hoặc dạo khu mua sắm máy lạnh tại Nha Trang Center.'
+          },
+          {
+            heading: '12:00 – 14:00 — Bữa trưa thong thả trong phố',
+            body: 'Chọn một bàn ăn mát mẻ để nạp năng lượng: cơm nhà Việt tinh tế tại Chuồn Chuồn Kim, bữa trưa kiểu Pháp tại Barrique (11:30–14:30), bánh mì Ý và salad tại Bottega 26, hoặc mì ramen tại Ramen Kaji. Từ tháng 03/2027, LIVIN Barbecue & Steakhouse cũng mở cửa phục vụ thực đơn bữa trưa 6 ngày/tuần ngay trung tâm Tân Lập.'
+          }
+        ]
+      }
+    },
+    {
+      id: 'three-days-in-nha-trang-itinerary',
+      topic: 'travel-guide',
+      topicLabel: { en: '3-Day Itinerary', vi: 'Lịch trình 3 ngày' },
+      date: '2026-12-11',
+      readTime: { en: '8 min read', vi: '8 phút đọc' },
+      image: 'assets/places/art/po-nagar-1.jpg',
+      relatedPlaces: ['xom-moi-market', 'stone-church', 'yersin-museum', 'chuon-chuon-kim', 'po-nagar', 'hon-chong', 'livin', 'sailing-club-divers', 'bottega-26', 'i-resort', 'lola', 'dam-market', 'agarwood-house', 'barrique', 'do-theatre', 'ye'],
+      relatedNotes: ['nha-trang-best-things-to-do-guide', 'beyond-seafood-stalls-tan-lap', 'nha-trang-mineral-mud-bath-ritual'],
+      title: {
+        en: '3 Days in Nha Trang: A Slow, Design-Led Itinerary (With Interactive Walking Map)',
+        vi: 'Lịch trình Nha Trang 3 ngày 2 đêm tinh gọn: Đi bộ, Di sản, Tắm bùn & Ẩm thực có gu (Kèm bản đồ tương tác)'
+      },
+      excerpt: {
+        en: 'Is three days in Nha Trang enough? Yes—if you skip tourist traps, use Grab and walkable streets instead of pricey private tours, and pair every morning with the right evening table.',
+        vi: '3 ngày ở Nha Trang có đủ không? Hoàn toàn đủ nếu bạn tránh các điểm đông đúc đại trà, tự di chuyển bằng Grab kết hợp đi bộ theo bản đồ tương tác miễn phí và chọn đúng điểm ăn uống theo từng khung giờ.'
+      },
+      sections: {
+        en: [
+          {
+            heading: 'Where to Base Yourself & How to Get Around Without a Guided Tour',
+            body: 'Stay in central Loc Tho or Tan Lap Ward—within a five-minute walk of Tran Phu Beach and Nha Trang’s best independent restaurants. Central Nha Trang is flat, compact, and effortless to navigate on foot and via Grab rides ($1–$3 USD per hop), meaning you can skip $60–$80 private city tours. Open My Trip to load all three days directly into your interactive offline phone map.'
+          },
+          {
+            heading: 'Day 1: Old-Quarter Heritage & Wood-Fired Smokehouse Dinner',
+            body: 'Start early at Xom Moi Neighborhood Market (07:30) for fresh fruit and Vietnamese iced coffee, then visit Gothic-style Nha Trang Cathedral (Stone Church) and the Alexandre Yersin Museum. Have a relaxed Vietnamese lunch at Chuon Chuon Kim, head north at 15:30 to Po Nagar Cham Towers and Hon Chong Promontory, and celebrate your first night with 14-hour smoked beef brisket and craft beer on tap at LIVIN Barbecue & Steakhouse.'
+          },
+          {
+            heading: 'Day 2: Bay Reefs, Mineral Mud Bath & Spanish Wine',
+            body: 'Join a morning snorkeling or PADI dive boat with Sailing Club Divers to permitted coral reefs (respecting Hon Mun core-zone conservation rules). Return to shore for a light Italian lunch at Bottega 26, then spend 14:30–17:00 soaking in mineral mud and hot springs at I-Resort. Finish the evening upstairs at Lola Taperia over Spanish tapas, saffron bay paella, and chilled Rioja or sangria.'
+          },
+          {
+            heading: 'Day 3: Coastal Craft, Contemporary Stage & Fire by the Sea',
+            body: 'Browse woven baskets and spices at Dam Market and native incense at Khanh Hoa Agarwood House before a French bistro lunch at Barrique. At 18:00, experience the contemporary Life Puppets (Roi Mo) show inside Đó Theatre on Bai Tien Bay, followed by a celebratory final dinner of wood-fired coastal catch at YE Coastal House or beachfront cocktails at Sailing Club.'
+          }
+        ],
+        vi: [
+          {
+            heading: 'Nên ở khu nào & tự di chuyển không cần mua tour',
+            body: 'Hãy chọn khách sạn quanh phường Lộc Thọ hoặc Tân Lập — chỉ cách biển Trần Phú và cụm nhà hàng ngon nhất vài phút đi bộ. Trung tâm Nha Trang bằng phẳng, dễ đi bộ kết hợp gọi Grab (chỉ 25.000–70.000đ/chuyến), giúp bạn tự chủ hoàn toàn mà không tốn tiền mua tour thành phố đắt đỏ. Bạn có thể nạp trọn bộ 3 ngày dưới đây vào bản đồ điện thoại chỉ với một cú bấm trong tab Lịch trình.'
+          },
+          {
+            heading: 'Ngày 1: Di sản phố cũ & Bữa tối bếp nướng củi LIVIN',
+            body: 'Khởi đầu lúc 07:30 tại Chợ Xóm Mới với cà phê sữa đá, tiếp nối bằng Nhà thờ Núi (Nhà thờ Đá) và Bảo tàng Yersin. Ăn trưa cơm nhà Việt tại Chuồn Chuồn Kim. Chiều 15:30 ngắm nắng vàng trên gạch đỏ Tháp Bà Ponagar và mũi đá Hòn Chồng, rồi khép lại ngày đầu tiên với ức bò hun khói 14 giờ và bia thủ công tươi tại LIVIN Barbecue & Steakhouse.'
+          },
+          {
+            heading: 'Ngày 2: Lặn biển vịnh Nha Trang, Tắm bùn khoáng & Vang Tây Ban Nha',
+            body: 'Buổi sáng đi tàu lặn biển hoặc snorkeling cùng trung tâm PADI 5 sao Sailing Club Divers tại các rạn san hô được cấp phép (tuân thủ quy định bảo tồn vùng lõi Hòn Mun). Trưa về phố ăn nhẹ kiểu Ý tại Bottega 26, chiều 14:30–17:00 ngâm bùn khoáng nóng phục hồi tại I-Resort, và tối thưởng thức tapas, paella hải sản cùng vang Tây Ban Nha tại Lola Tapería.'
+          },
+          {
+            heading: 'Ngày 3: Thủ công phố biển, Show Rối Mơ & Bữa tối ven vịnh',
+            body: 'Buổi sáng ghé Chợ Đầm và Không gian Trầm Hương Khánh Hòa mua quà tinh tế, sau đó ăn trưa tại bistro Pháp Barrique. Lúc 18:00, thưởng thức show nghệ thuật đương đại Rối Mơ tại Nhà Hát Đó bên vịnh Bãi Tiên, rồi khép lại chuyến đi bằng bữa tối hải sản nướng lửa tại YÉ Coastal House hoặc cocktail bên sóng biển Sailing Club.'
+          }
+        ]
+      },
+      faqs: {
+        en: [
+          {
+            q: 'Do I need a guided city tour in Nha Trang?',
+            a: 'No—central Nha Trang is compact, flat, and very easy to navigate on foot and via the Grab app for $1–$3 per ride. Use Nha Trang Journal’s free interactive Day-by-Day Map to connect Po Nagar Towers, Nha Trang Cathedral, Long Son Pagoda, and Tan Lap’s best restaurants at your own pace.'
+          },
+          {
+            q: 'Is Hon Mun open for scuba diving in 2026–2027?',
+            a: 'Strict marine conservation rules continue to restrict swimming and diving in Hon Mun’s core coral recovery zones. Certified operators such as Sailing Club Divers run ethical daily dive and snorkel trips to permitted reefs around Hon Tam and Coral Bay instead.'
+          },
+          {
+            q: 'Where should I eat in Nha Trang after a day of diving or island hopping?',
+            a: 'After five hours on the water, head to Ngo Thoi Nhiem Street in Tan Lap for 14-hour oak-smoked brisket and cold craft beer at LIVIN, or order hot smoked-meat burritos from BRASA on GrabFood straight to your hotel.'
+          }
+        ],
+        vi: [
+          {
+            q: 'Đi du lịch Nha Trang có cần mua City Tour hướng dẫn viên không?',
+            a: 'Không cần thiết — khu trung tâm Nha Trang rất gọn, bằng phẳng và dễ đi bộ kết hợp gọi Grab chỉ 25.000–70.000đ/chuyến. Bạn chỉ cần dùng bản đồ tương tác miễn phí trên Nha Trang Journal để tự kết nối Tháp Bà Ponagar, Nhà thờ Đá, Chùa Long Sơn và các nhà hàng ngon tại Tân Lập.'
+          },
+          {
+            q: 'Hòn Mun có mở cửa lặn biển trong năm 2026–2027 không?',
+            a: 'Khu vực lõi rạn san hô Hòn Mun vẫn áp dụng quy định bảo tồn nghiêm ngặt để phục hồi hệ sinh thái. Các trung tâm uy tín như Sailing Club Divers sẽ đưa bạn đến các điểm lặn và snorkeling được cấp phép quanh Hòn Tằm hoặc Vịnh San Hô.'
+          },
+          {
+            q: 'Đi tour đảo hoặc lặn biển về nên ăn tối ở đâu tại Nha Trang?',
+            a: 'Sau nhiều giờ vận động trên biển, bạn có thể ghé đường Ngô Thời Nhiệm (Tân Lập) thưởng thức thịt nướng củi và bia thủ công mát lạnh tại LIVIN, hoặc đặt BRASA Tex-Mex trên GrabFood giao nóng tận khách sạn.'
+          }
+        ]
+      }
     }
   ]
 };
@@ -1214,10 +1854,10 @@ window.TRANSLATIONS = {
     chapDiningDesc: 'From terracotta-pan street cakes and historic charcoal grills to open-air pavilions along Tran Phu.',
     chapDiningAction: 'Filter dining',
     chapShoppingTitle: 'Craft and Markets',
-    chapShoppingDesc: 'Hand-embroidered silk ateliers, native Khanh Hoa agarwood, and airy modernist market halls.',
+    chapShoppingDesc: 'Native Khanh Hoa agarwood, airy modernist market halls, and riverside mineral mud baths.',
     chapShoppingAction: 'Filter shopping',
     chapArtTitle: 'Art and Heritage',
-    chapArtDesc: 'Eighth-century Cham brickwork, monochrome silver-gelatin photography, and coastal scientific archives.',
+    chapArtDesc: 'Eighth-century Cham brickwork, French Gothic stonework, bamboo stagecraft, and marine archives.',
     chapArtAction: 'Filter art',
     plannerTitle: 'The City Index and Your Map',
     plannerLead: 'Select places from the index or directly on the map to assemble your personal day-by-day Nha Trang itinerary.',
@@ -1342,7 +1982,12 @@ window.TRANSLATIONS = {
     diningCardDelisDesc: 'Italian cold cuts, house-baked focaccia, and curated bottles to linger over.',
     diningCardRecipeEyebrow: 'Local Recipe',
     diningCardRecipeTitle: 'Green Chili Seafood Salt',
-    diningCardRecipeDesc: 'Five-minute recipe for Nha Trang’s signature citrusy green dipping sauce.'
+    diningCardRecipeDesc: 'Five-minute recipe for Nha Trang’s signature citrusy green dipping sauce.',
+    filterMoodShade: 'Midday Shade',
+    filterMoodSunset: 'Sunset & Wine',
+    filterMoodRain: 'Rainy-Day Proof',
+    load3DayBtn: 'Load 3-Day Signature Itinerary',
+    loaded3DayToast: '3-Day Signature Itinerary loaded into Days 1–3.'
   },
   vi: {
     brand: 'Nha Trang Journal',
@@ -1361,10 +2006,10 @@ window.TRANSLATIONS = {
     chapDiningDesc: 'Từ bánh căn khuôn đất, bò nướng than hồng lâu đời đến những không gian ẩm thực mở dọc bờ biển Trần Phú.',
     chapDiningAction: 'Xem nhà hàng',
     chapShoppingTitle: 'Mua sắm và Thủ công',
-    chapShoppingDesc: 'Xưởng thêu tay lụa tơ tằm, trầm hương đặc sản Khánh Hòa và những khu chợ địa phương giàu bản sắc.',
+    chapShoppingDesc: 'Trầm hương đặc sản Khánh Hòa, những khu chợ địa phương giàu bản sắc và suối khoáng bùn nóng ven sông.',
     chapShoppingAction: 'Xem mua sắm',
     chapArtTitle: 'Nghệ thuật và Di sản',
-    chapArtDesc: 'Tháp Chăm gạch nung thế kỷ VIII, ảnh nghệ thuật đen trắng thủ công và các bảo tàng biển lịch sử.',
+    chapArtDesc: 'Tháp Chăm gạch nung thế kỷ VIII, kiến trúc Nhà thờ Đá, sân khấu Rối Mơ và các bảo tàng biển lịch sử.',
     chapArtAction: 'Xem nghệ thuật',
     plannerTitle: 'Danh mục địa điểm và Bản đồ của bạn',
     plannerLead: 'Chọn địa điểm từ danh sách hoặc ghim trực tiếp trên bản đồ để sắp xếp lịch trình tham quan Nha Trang theo từng ngày.',
@@ -1489,6 +2134,11 @@ window.TRANSLATIONS = {
     diningCardDelisDesc: 'Thịt nguội phô mai Ý, bánh focaccia nướng và những chai vang tuyển chọn.',
     diningCardRecipeEyebrow: 'Công thức bản địa',
     diningCardRecipeTitle: 'Muối ớt xanh Nha Trang',
-    diningCardRecipeDesc: 'Công thức 5 phút tự làm nước chấm hải sản chuẩn vị phố biển tại nhà.'
+    diningCardRecipeDesc: 'Công thức 5 phút tự làm nước chấm hải sản chuẩn vị phố biển tại nhà.',
+    filterMoodShade: 'Tránh nắng trưa',
+    filterMoodSunset: 'Hoàng hôn & Vang',
+    filterMoodRain: 'Hợp ngày mưa',
+    load3DayBtn: 'Nạp lịch trình 3 ngày',
+    loaded3DayToast: 'Đã nạp Lịch trình 3 ngày vào Ngày 1–3.'
   }
 };

@@ -121,6 +121,9 @@
             </div>
             <div class="collection-tools">
               <button type="button" class="chip-btn is-open-filter" id="col-open-now" aria-pressed="false" data-i18n="filterOpenNow">Open now</button>
+              <button type="button" class="chip-btn" data-col-mood="midday-shade" aria-pressed="false" data-i18n="filterMoodShade">Midday Shade</button>
+              <button type="button" class="chip-btn" data-col-mood="sunset-wine" aria-pressed="false" data-i18n="filterMoodSunset">Sunset &amp; Wine</button>
+              <button type="button" class="chip-btn" data-col-mood="rainy-day" aria-pressed="false" data-i18n="filterMoodRain">Rainy-Day Proof</button>
               <label for="col-search" class="sr-only" data-i18n="searchPlaceholder">Search</label>
               <input type="search" id="col-search" class="collection-search" placeholder="Search places or neighborhoods...">
             </div>
@@ -189,6 +192,11 @@
               </select>
               <button type="button" class="chip-btn is-open-filter" id="ws-open-now" aria-pressed="false" data-i18n="filterOpenNow">Open now</button>
             </div>
+            <div class="mood-chips-row">
+              <button type="button" class="chip-btn" data-ws-mood="midday-shade" aria-pressed="false" data-i18n="filterMoodShade">Midday Shade</button>
+              <button type="button" class="chip-btn" data-ws-mood="sunset-wine" aria-pressed="false" data-i18n="filterMoodSunset">Sunset &amp; Wine</button>
+              <button type="button" class="chip-btn" data-ws-mood="rainy-day" aria-pressed="false" data-i18n="filterMoodRain">Rainy-Day Proof</button>
+            </div>
             <div class="status-line" id="ws-gps-status" role="status" aria-live="polite"></div>
           </div>
           <div class="ws-scroll-list" id="ws-explore-list"></div>
@@ -203,6 +211,7 @@
               <div><span class="metric-val" id="metric-time">0 hrs</span><span class="metric-lbl" data-i18n="tripSummaryTime">est. time</span></div>
               <div><span class="metric-val" id="metric-dist">0.0 km</span><span class="metric-lbl" data-i18n="tripSummaryDist">route</span></div>
             </div>
+            <button type="button" class="btn-3day-load" id="load-3day-btn" data-i18n="load3DayBtn">Load 3-Day Signature Itinerary</button>
             <div class="ws-search-row">
               <select id="preset-walk-select" class="compact-select" style="flex: 1 1 auto; min-height: 36px; font-size: var(--text-xs);" aria-label="Load curated walk"></select>
               <button type="button" class="pin-btn" id="clear-trip-btn" data-i18n="clearMap">Clear all</button>
