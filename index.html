@@ -14,6 +14,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" crossorigin="">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -121,9 +122,6 @@
             </div>
             <div class="collection-tools">
               <button type="button" class="chip-btn is-open-filter" id="col-open-now" aria-pressed="false" data-i18n="filterOpenNow">Open now</button>
-              <button type="button" class="chip-btn" data-col-mood="midday-shade" aria-pressed="false" data-i18n="filterMoodShade">Midday Shade</button>
-              <button type="button" class="chip-btn" data-col-mood="sunset-wine" aria-pressed="false" data-i18n="filterMoodSunset">Sunset &amp; Wine</button>
-              <button type="button" class="chip-btn" data-col-mood="rainy-day" aria-pressed="false" data-i18n="filterMoodRain">Rainy-Day Proof</button>
               <label for="col-search" class="sr-only" data-i18n="searchPlaceholder">Search</label>
               <input type="search" id="col-search" class="collection-search" placeholder="Search places or neighborhoods...">
             </div>
@@ -191,11 +189,6 @@
                 <option value="$$$">$$$</option>
               </select>
               <button type="button" class="chip-btn is-open-filter" id="ws-open-now" aria-pressed="false" data-i18n="filterOpenNow">Open now</button>
-            </div>
-            <div class="mood-chips-row">
-              <button type="button" class="chip-btn" data-ws-mood="midday-shade" aria-pressed="false" data-i18n="filterMoodShade">Midday Shade</button>
-              <button type="button" class="chip-btn" data-ws-mood="sunset-wine" aria-pressed="false" data-i18n="filterMoodSunset">Sunset &amp; Wine</button>
-              <button type="button" class="chip-btn" data-ws-mood="rainy-day" aria-pressed="false" data-i18n="filterMoodRain">Rainy-Day Proof</button>
             </div>
             <div class="status-line" id="ws-gps-status" role="status" aria-live="polite"></div>
           </div>
@@ -267,6 +260,54 @@
     </section>
   </main>
 
+  <!-- Editorial Site Footer (hidden on full-screen Map / My Trip workspace) -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer-inner">
+      <div class="site-footer-grid">
+        <div class="footer-brand-col">
+          <a href="#/home" class="footer-wordmark" data-i18n="brand">Nha Trang Journal</a>
+          <p class="footer-tagline" data-i18n="footerTagline">An independent editorial guide to dining, craft, and art in Nha Trang, Khanh Hoa.</p>
+          <p class="footer-location" data-i18n="footerLocation">Nha Trang &middot; Khanh Hoa &middot; Vietnam</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Explore sections">
+          <h2 class="footer-heading" data-i18n="footerNavTitle">Explore</h2>
+          <ul class="footer-list">
+            <li><a href="#/dining" data-i18n="navDining">Dining</a></li>
+            <li><a href="#/shopping" data-i18n="navShopping">Shopping</a></li>
+            <li><a href="#/art" data-i18n="navArt">Art</a></li>
+            <li><a href="#/notes" data-i18n="navNotes">Notes</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Featured notes">
+          <h2 class="footer-heading" data-i18n="footerFeaturedTitle">Field Notes</h2>
+          <ul class="footer-list">
+            <li><a href="#/note/three-days-in-nha-trang-itinerary" data-i18n="footerNote3Day">3-Day Slow Itinerary</a></li>
+            <li><a href="#/note/beyond-seafood-stalls-tan-lap" data-i18n="footerNoteTanLap">Tan Lap Dining Quarter</a></li>
+            <li><a href="#/note/nha-trang-mineral-mud-bath-ritual" data-i18n="footerNoteMudBath">Mineral Mud Bath Ritual</a></li>
+            <li><a href="#/note/morning-light-tran-phu" data-i18n="footerNoteMorning">Morning Light on Tran Phu</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h2 class="footer-heading" data-i18n="footerInfoTitle">Your Plan</h2>
+          <ul class="footer-list">
+            <li><a href="#/map" data-i18n="navMap">City Map</a></li>
+            <li><a href="#/trip" data-i18n="navTrip">My Trip</a></li>
+            <li><button type="button" class="footer-link-btn" data-load-3day data-i18n="load3DayBtn">Load 3-Day Signature Itinerary</button></li>
+            <li><button type="button" class="footer-link-btn" id="footer-reset-btn" data-i18n="footerReset">Reset saved map</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer-bottom">
+        <p class="footer-copy">&copy; 2026 Nha Trang Journal &middot; <span data-i18n="footerCuratedNote">30 verified live places</span></p>
+        <button type="button" class="footer-top-btn" id="footer-top-btn" data-i18n="footerBackTop">Back to top &uarr;</button>
+      </div>
+    </div>
+  </footer>
+
   <!-- Mobile Bottom Navigation -->
   <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
     <a href="#/dining" class="mobile-tab-btn" data-nav="dining" data-i18n="navDining">Dining</a>
@@ -277,6 +318,8 @@
   </nav>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" crossorigin=""></script>
+  <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.0.22/leaflet-maplibre-gl.js" crossorigin=""></script>
   <script src="data.js"></script>
   <script src="app.js"></script>
 </body>

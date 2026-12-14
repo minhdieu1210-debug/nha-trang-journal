@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nha-trang-journal-v18';
+const CACHE_NAME = 'nha-trang-journal-v19';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -9,6 +9,7 @@ const APP_SHELL_ASSETS = [
   './data.js',
   './app.js',
   './manifest.webmanifest',
+  './assets/map-style.json',
   './assets/icon-192.png',
   './assets/icon-512.png',
   './assets/hero-bay.jpg',
@@ -110,6 +111,8 @@ self.addEventListener('fetch', (event) => {
 
   // Stale-while-revalidate for map tiles & Leaflet CDN so previously viewed areas work offline
   if (
+    url.hostname.includes('tiles.openfreemap.org') ||
+    url.hostname.includes('server.arcgisonline.com') ||
     url.hostname.includes('tile.openstreetmap.org') ||
     url.hostname.includes('unpkg.com') ||
     url.hostname.includes('fonts.googleapis.com') ||

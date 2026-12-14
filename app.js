@@ -17,12 +17,10 @@
     lastCategoryRoute: 'dining',
     colSearch: '',
     colOpenNow: false,
-    colMood: null,
     wsSearch: '',
     wsCat: 'all',
     wsPrice: 'all',
     wsOpenNow: false,
-    wsMood: null,
     userPos: null,
     activeDay: 1,
     itinerary: { 1: [], 2: [] },
@@ -424,7 +422,6 @@
     const filtered = catPlaces.filter((p) => {
       if (state.subcategory !== 'all' && p.subcategory !== state.subcategory) return false;
       if (state.colOpenNow && !isPlaceOpenNow(p.id)) return false;
-      if (state.colMood && DATA.moodFilters && DATA.moodFilters[state.colMood] && !DATA.moodFilters[state.colMood].includes(p.id)) return false;
       if (!q) return true;
       return [p.name.en, p.name.vi, p.neighborhood.en, p.neighborhood.vi, p.summary.en, p.summary.vi]
         .join(' ')
@@ -704,7 +701,6 @@
       if (state.wsCat !== 'all' && p.category !== state.wsCat) return false;
       if (state.wsPrice !== 'all' && p.priceTier !== state.wsPrice) return false;
       if (state.wsOpenNow && !isPlaceOpenNow(p.id)) return false;
-      if (state.wsMood && DATA.moodFilters && DATA.moodFilters[state.wsMood] && !DATA.moodFilters[state.wsMood].includes(p.id)) return false;
       if (!q) return true;
       return [p.name.en, p.name.vi, p.neighborhood.en, p.neighborhood.vi, p.address]
         .join(' ')
@@ -882,14 +878,38 @@
     });
   }
 
-  // Leaflet Map
+  // Leaflet Map (Custom Warm Linen OpenFreeMap Vector Style — zero outdated third-party commercial POIs)
+  function syncMapZoomClass() {
+    const el = document.getElementById('portal-map');
+    if (!el || !map) return;
+    el.classList.toggle('is-zoomed-in', map.getZoom() >= 15);
+  }
+
+  function supportsWebGL() {
+    try {
+      const c = document.createElement('canvas');
+      return !!(window.WebGLRenderingContext && (c.getContext('webgl') || c.getContext('experimental-webgl')));
+    } catch (_) {
+      return false;
+    }
+  }
+
   function initMap() {
     if (map || typeof window.L === 'undefined') return;
-    map = window.L.map('portal-map', { center: DATA.center, zoom: DATA.defaultZoom });
-    window.L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      attribution: '&copy; OpenStreetMap contributors',
-      maxZoom: 19
-    }).addTo(map);
+    map = window.L.map('portal-map', { center: DATA.center, zoom: DATA.defaultZoom, maxZoom: 19 });
+    if (typeof window.L.maplibreGL === 'function' && supportsWebGL()) {
+      window.L.maplibreGL({
+        style: 'assets/map-style.json',
+        attribution: '&copy; <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+      }).addTo(map);
+    } else {
+      window.L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+        attribution: '&copy; Esri &amp; OpenStreetMap contributors',
+        maxZoom: 19
+      }).addTo(map);
+    }
+    map.on('zoomend', syncMapZoomClass);
+    syncMapZoomClass();
   }
 
   function renderMapMarkers() {
@@ -903,15 +923,18 @@
 
     const activeStops = state.itinerary[state.activeDay] || [];
     const list = state.route === 'trip' ? DATA.places : getWsFilteredPlaces();
+    const leftLabelIds = new Set(['brasa', 'sailing-club-divers', 'kiwami', 'roy-sushiya']);
 
     list.forEach((place) => {
       const savedDay = findPlaceDay(place.id);
       const stopIdx = activeStops.indexOf(place.id);
       const label = stopIdx >= 0 ? String(stopIdx + 1) : savedDay ? `D${savedDay}` : '';
+      const shortName = place.name[state.lang].replace(/^(Nhà hàng |Không gian |Tổ hợp Mua sắm |Khu Suối Khoáng Nóng & Tắm Bùn |Trung Tâm Lặn Biển )/, '');
+      const labelSideClass = leftLabelIds.has(place.id) ? ' nt-marker-label--left' : '';
 
       const icon = window.L.divIcon({
         className: 'nt-m-wrap',
-        html: `<div class="nt-marker nt-marker--${place.category}${savedDay ? ' is-saved' : ''}">${label}</div>`,
+        html: `<div class="nt-marker nt-marker--${place.category}${savedDay ? ' is-saved' : ''}">${label}</div><span class="nt-marker-label${labelSideClass}">${shortName}</span>`,
         iconSize: savedDay ? [34, 34] : [28, 28],
         iconAnchor: savedDay ? [17, 17] : [14, 14]
       });
@@ -1219,6 +1242,8 @@
     document.getElementById('view-notes').hidden = state.route !== 'notes';
     document.getElementById('view-note-detail').hidden = state.route !== 'note';
     document.getElementById('view-workspace').hidden = !isWs;
+    const footerEl = document.getElementById('site-footer');
+    if (footerEl) footerEl.hidden = isWs;
 
     if (isCol) renderCollectionView();
     if (state.route === 'place') renderDetailView();
@@ -1289,18 +1314,6 @@
       e.currentTarget.setAttribute('aria-pressed', String(state.colOpenNow));
       renderCollectionView();
     });
-    document.querySelectorAll('[data-col-mood]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const mood = btn.getAttribute('data-col-mood');
-        state.colMood = state.colMood === mood ? null : mood;
-        document.querySelectorAll('[data-col-mood]').forEach((b) => {
-          const active = b.getAttribute('data-col-mood') === state.colMood;
-          b.classList.toggle('is-active', active);
-          b.setAttribute('aria-pressed', String(active));
-        });
-        renderCollectionView();
-      });
-    });
     document.getElementById('col-search').addEventListener('input', (e) => {
       state.colSearch = e.target.value;
       renderCollectionView();
@@ -1324,18 +1337,6 @@
       e.currentTarget.setAttribute('aria-pressed', String(state.wsOpenNow));
       renderWorkspace();
     });
-    document.querySelectorAll('[data-ws-mood]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const mood = btn.getAttribute('data-ws-mood');
-        state.wsMood = state.wsMood === mood ? null : mood;
-        document.querySelectorAll('[data-ws-mood]').forEach((b) => {
-          const active = b.getAttribute('data-ws-mood') === state.wsMood;
-          b.classList.toggle('is-active', active);
-          b.setAttribute('aria-pressed', String(active));
-        });
-        renderWorkspace();
-      });
-    });
     document.getElementById('ws-gps-btn').addEventListener('click', requestGPS);
 
     const load3DayBtn = document.getElementById('load-3day-btn');
@@ -1346,6 +1347,22 @@
         loadSignature3DayItinerary();
       }
     });
+
+    const footerResetBtn = document.getElementById('footer-reset-btn');
+    if (footerResetBtn) {
+      footerResetBtn.addEventListener('click', () => {
+        state.itinerary = { 1: [], 2: [] };
+        state.activeDay = 1;
+        saveStorage();
+        renderCurrentView();
+      });
+    }
+    const footerTopBtn = document.getElementById('footer-top-btn');
+    if (footerTopBtn) {
+      footerTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
 
     document.getElementById('preset-walk-select').addEventListener('change', (e) => {
       if (e.target.value) {

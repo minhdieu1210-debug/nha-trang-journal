@@ -30,8 +30,8 @@ window.NHA_TRANG_DATA = {
       id: 'livin',
       category: 'dining',
       subcategory: 'western',
-      lat: 12.2403,
-      lng: 109.1922,
+      lat: 12.23923,
+      lng: 109.19079,
       priceTier: '$$',
       address: '5A+B Ngo Thoi Nhiem, Tan Lap',
       images: [
@@ -71,8 +71,8 @@ window.NHA_TRANG_DATA = {
       id: 'sailing-club',
       category: 'dining',
       subcategory: 'bars',
-      lat: 12.2355,
-      lng: 109.1965,
+      lat: 12.23406,
+      lng: 109.19788,
       priceTier: '$$$',
       address: '72-74 Tran Phu, Loc Tho',
       images: [
@@ -111,8 +111,8 @@ window.NHA_TRANG_DATA = {
       id: 'lac-canh',
       category: 'dining',
       subcategory: 'vietnamese',
-      lat: 12.2485,
-      lng: 109.1912,
+      lat: 12.25697,
+      lng: 109.19453,
       priceTier: '$$',
       address: '77 Nguyen Binh Khiem, Xuong Huan',
       images: [
@@ -135,8 +135,8 @@ window.NHA_TRANG_DATA = {
       id: 'lola',
       category: 'dining',
       subcategory: 'western',
-      lat: 12.2405,
-      lng: 109.1924,
+      lat: 12.23936,
+      lng: 109.19092,
       priceTier: '$$',
       address: '1st Floor, 5A+B Ngo Thoi Nhiem, Tan Lap',
       images: [
@@ -175,8 +175,8 @@ window.NHA_TRANG_DATA = {
       id: 'barrique',
       category: 'dining',
       subcategory: 'western',
-      lat: 12.2378,
-      lng: 109.1905,
+      lat: 12.23835,
+      lng: 109.19015,
       priceTier: '$$',
       address: '75B Le Dai Hanh, Tan Lap',
       images: [
@@ -212,8 +212,8 @@ window.NHA_TRANG_DATA = {
       id: 'ye',
       category: 'dining',
       subcategory: 'western',
-      lat: 12.2905,
-      lng: 109.2044,
+      lat: 12.28608,
+      lng: 109.20302,
       priceTier: '$',
       address: '87 Pho Duc Chinh, Vinh Hoa',
       images: [
@@ -248,8 +248,8 @@ window.NHA_TRANG_DATA = {
       id: 'la-cala',
       category: 'dining',
       subcategory: 'western',
-      lat: 12.2387,
-      lng: 109.1927,
+      lat: 12.23893,
+      lng: 109.19274,
       priceTier: '$$',
       address: '172/16A Bach Dang, Tan Lap',
       images: [
@@ -287,8 +287,8 @@ window.NHA_TRANG_DATA = {
       id: 'bottega-26',
       category: 'dining',
       subcategory: 'western',
-      lat: 12.2407,
-      lng: 109.1912,
+      lat: 12.24073,
+      lng: 109.19226,
       priceTier: '$$',
       address: '26 To Hien Thanh, Tan Lap',
       images: [
@@ -329,8 +329,8 @@ window.NHA_TRANG_DATA = {
       id: 'kiwami',
       category: 'dining',
       subcategory: 'asian',
-      lat: 12.2415,
-      lng: 109.1888,
+      lat: 12.24077,
+      lng: 109.18943,
       priceTier: '$$$',
       address: '114 Hong Bang, Tan Lap',
       images: [
@@ -368,8 +368,8 @@ window.NHA_TRANG_DATA = {
       id: 'ramen-kaji',
       category: 'dining',
       subcategory: 'asian',
-      lat: 12.2433,
-      lng: 109.1904,
+      lat: 12.24192,
+      lng: 109.18974,
       priceTier: '$',
       address: '53 Bach Dang, Tan Lap',
       images: [
@@ -405,8 +405,8 @@ window.NHA_TRANG_DATA = {
       id: 'roy-sushiya',
       category: 'dining',
       subcategory: 'asian',
-      lat: 12.2442,
-      lng: 109.1887,
+      lat: 12.23958,
+      lng: 109.18894,
       priceTier: '$$',
       address: '46 Le Dai Hanh, Tan Tien',
       images: [
@@ -441,8 +441,8 @@ window.NHA_TRANG_DATA = {
       id: 'chuon-chuon-kim',
       category: 'dining',
       subcategory: 'vietnamese',
-      lat: 12.2458,
-      lng: 109.1932,
+      lat: 12.24585,
+      lng: 109.19335,
       priceTier: '$',
       address: '89 Hoang Hoa Tham, Loc Tho',
       images: [
@@ -482,8 +482,8 @@ window.NHA_TRANG_DATA = {
       id: 'nha-trang-xua',
       category: 'dining',
       subcategory: 'vietnamese',
-      lat: 12.2305,
-      lng: 109.1520,
+      lat: 12.24687,
+      lng: 109.1559,
       priceTier: '$$',
       address: '30 Thai Thong, Nam Nha Trang',
       images: [
@@ -520,8 +520,8 @@ window.NHA_TRANG_DATA = {
       id: 'sam-lor-thai',
       category: 'dining',
       subcategory: 'asian',
-      lat: 12.2422,
-      lng: 109.1895,
+      lat: 12.24053,
+      lng: 109.19061,
       priceTier: '$$',
       address: '76 Dong Da, Tan Lap',
       images: [
@@ -558,8 +558,8 @@ window.NHA_TRANG_DATA = {
       id: 'la-bonita',
       category: 'dining',
       subcategory: 'western',
-      lat: 12.2882,
-      lng: 109.2054,
+      lat: 12.28117,
+      lng: 109.20154,
       priceTier: '$$$',
       address: 'Level 1, Tower A, voco Scenia Bay, 25–26 Pham Van Dong',
       images: [
@@ -598,8 +598,8 @@ window.NHA_TRANG_DATA = {
       id: 'bakeboy',
       category: 'dining',
       subcategory: 'cafe-bakery',
-      lat: 12.2738,
-      lng: 109.2038,
+      lat: 12.27399,
+      lng: 109.20136,
       priceTier: '$',
       address: 'Kiot 04–06, OC1A Muong Thanh Vien Trieu, 5 Pham Van Dong',
       images: [
@@ -635,8 +635,8 @@ window.NHA_TRANG_DATA = {
       id: 'dam-market',
       category: 'shopping',
       subcategory: 'markets',
-      lat: 12.2562,
-      lng: 109.1917,
+      lat: 12.25533,
+      lng: 109.19166,
       priceTier: '$',
       address: 'Ben Cho, Van Thanh',
       images: [
@@ -659,8 +659,8 @@ window.NHA_TRANG_DATA = {
       id: 'agarwood-house',
       category: 'shopping',
       subcategory: 'agarwood',
-      lat: 12.2449,
-      lng: 109.1960,
+      lat: 12.24055,
+      lng: 109.19693,
       priceTier: '$$',
       address: '2/4 Square, Tran Phu, Loc Tho',
       images: [
@@ -683,8 +683,8 @@ window.NHA_TRANG_DATA = {
       id: 'nha-trang-center',
       category: 'shopping',
       subcategory: 'boutiques',
-      lat: 12.2494,
-      lng: 109.1955,
+      lat: 12.24823,
+      lng: 109.19584,
       priceTier: '$$',
       address: '20 Tran Phu, Loc Tho',
       images: [
@@ -707,8 +707,8 @@ window.NHA_TRANG_DATA = {
       id: 'xom-moi-market',
       category: 'shopping',
       subcategory: 'markets',
-      lat: 12.2426,
-      lng: 109.1879,
+      lat: 12.24276,
+      lng: 109.19044,
       priceTier: '$',
       address: '49 Ngo Gia Tu, Tan Lap',
       images: [
@@ -732,7 +732,7 @@ window.NHA_TRANG_DATA = {
       category: 'art',
       subcategory: 'heritage',
       lat: 12.2654,
-      lng: 109.1955,
+      lng: 109.19519,
       priceTier: '$',
       address: '61 Hai Thang Tu, Vinh Phuoc',
       images: [
@@ -755,8 +755,8 @@ window.NHA_TRANG_DATA = {
       id: 'yersin-museum',
       category: 'art',
       subcategory: 'museums',
-      lat: 12.2504,
-      lng: 109.1953,
+      lat: 12.2514,
+      lng: 109.19522,
       priceTier: '$',
       address: '10 Tran Phu, Xuong Huan',
       images: [
@@ -779,8 +779,8 @@ window.NHA_TRANG_DATA = {
       id: 'oceanographic-museum',
       category: 'art',
       subcategory: 'museums',
-      lat: 12.2078,
-      lng: 109.2145,
+      lat: 12.20756,
+      lng: 109.21471,
       priceTier: '$',
       address: '1 Cau Da, Nha Trang',
       images: [
@@ -816,8 +816,8 @@ window.NHA_TRANG_DATA = {
       id: 'long-son-pagoda',
       category: 'art',
       subcategory: 'heritage',
-      lat: 12.2509,
-      lng: 109.1806,
+      lat: 12.25131,
+      lng: 109.18064,
       priceTier: 'Free',
       address: '22 Duong 23 Thang 10, Phuong Son',
       images: [
@@ -840,8 +840,8 @@ window.NHA_TRANG_DATA = {
       id: 'brasa',
       category: 'dining',
       subcategory: 'western',
-      lat: 12.2402,
-      lng: 109.1921,
+      lat: 12.2391,
+      lng: 109.19066,
       priceTier: '$',
       address: '5A+B Ngo Thoi Nhiem, Tan Lap (GrabFood Kitchen)',
       images: [
@@ -874,8 +874,8 @@ window.NHA_TRANG_DATA = {
       id: 'i-resort',
       category: 'shopping',
       subcategory: 'wellness',
-      lat: 12.2858,
-      lng: 109.1764,
+      lat: 12.27175,
+      lng: 109.17479,
       priceTier: '$$',
       address: 'Group 19, Xuan Ngoc, Vinh Ngoc',
       images: [
@@ -909,8 +909,8 @@ window.NHA_TRANG_DATA = {
       id: 'stone-church',
       category: 'art',
       subcategory: 'heritage',
-      lat: 12.2469,
-      lng: 109.1882,
+      lat: 12.24673,
+      lng: 109.18814,
       priceTier: 'Free',
       address: '01 Thai Nguyen, Phuoc Tan',
       images: [
@@ -941,8 +941,8 @@ window.NHA_TRANG_DATA = {
       id: 'hon-chong',
       category: 'art',
       subcategory: 'heritage',
-      lat: 12.2725,
-      lng: 109.2062,
+      lat: 12.27265,
+      lng: 109.20638,
       priceTier: '$',
       address: 'Hon Chong Promontory, Vinh Phuoc',
       images: [
@@ -973,8 +973,8 @@ window.NHA_TRANG_DATA = {
       id: 'do-theatre',
       category: 'art',
       subcategory: 'performing-arts',
-      lat: 12.3018,
-      lng: 109.2165,
+      lat: 12.2974,
+      lng: 109.2351,
       priceTier: '$$$',
       address: 'Bai Tien, Pham Van Dong Boulevard, Vinh Hoa',
       images: [
@@ -1007,8 +1007,8 @@ window.NHA_TRANG_DATA = {
       id: 'sailing-club-divers',
       category: 'art',
       subcategory: 'performing-arts',
-      lat: 12.2356,
-      lng: 109.1964,
+      lat: 12.23388,
+      lng: 109.19772,
       priceTier: '$$$',
       address: '72–74 Tran Phu, Loc Tho',
       images: [
@@ -1086,12 +1086,6 @@ window.NHA_TRANG_DATA = {
     3: ['dam-market', 'agarwood-house', 'barrique', 'do-theatre', 'ye']
   },
 
-  /* Contextual Mood & Weather Quick Filters */
-  moodFilters: {
-    'midday-shade': ['yersin-museum', 'oceanographic-museum', 'stone-church', 'nha-trang-center', 'barrique', 'bottega-26', 'chuon-chuon-kim', 'ramen-kaji', 'kiwami', 'roy-sushiya', 'sam-lor-thai', 'la-cala', 'bakeboy', 'brasa'],
-    'sunset-wine': ['sailing-club', 'lola', 'livin', 'barrique', 'la-bonita', 'ye', 'la-cala', 'hon-chong', 'do-theatre'],
-    'rainy-day': ['brasa', 'i-resort', 'yersin-museum', 'oceanographic-museum', 'nha-trang-center', 'livin', 'lola', 'barrique', 'bottega-26', 'kiwami', 'ramen-kaji', 'roy-sushiya', 'la-bonita', 'do-theatre']
-  },
 
   /* Structured opening schedules (Vietnam UTC+7) and suggested visit durations in minutes */
   schedules: {
@@ -1983,11 +1977,16 @@ window.TRANSLATIONS = {
     diningCardRecipeEyebrow: 'Local Recipe',
     diningCardRecipeTitle: 'Green Chili Seafood Salt',
     diningCardRecipeDesc: 'Five-minute recipe for Nha Trang’s signature citrusy green dipping sauce.',
-    filterMoodShade: 'Midday Shade',
-    filterMoodSunset: 'Sunset & Wine',
-    filterMoodRain: 'Rainy-Day Proof',
     load3DayBtn: 'Load 3-Day Signature Itinerary',
-    loaded3DayToast: '3-Day Signature Itinerary loaded into Days 1–3.'
+    loaded3DayToast: '3-Day Signature Itinerary loaded into Days 1–3.',
+    footerLocation: 'Nha Trang · Khanh Hoa · Vietnam',
+    footerFeaturedTitle: 'Field Notes',
+    footerNote3Day: '3-Day Slow Itinerary',
+    footerNoteTanLap: 'Tan Lap Dining Quarter',
+    footerNoteMudBath: 'Mineral Mud Bath Ritual',
+    footerNoteMorning: 'Morning Light on Tran Phu',
+    footerCuratedNote: '30 verified live places',
+    footerBackTop: 'Back to top ↑'
   },
   vi: {
     brand: 'Nha Trang Journal',
@@ -2135,10 +2134,15 @@ window.TRANSLATIONS = {
     diningCardRecipeEyebrow: 'Công thức bản địa',
     diningCardRecipeTitle: 'Muối ớt xanh Nha Trang',
     diningCardRecipeDesc: 'Công thức 5 phút tự làm nước chấm hải sản chuẩn vị phố biển tại nhà.',
-    filterMoodShade: 'Tránh nắng trưa',
-    filterMoodSunset: 'Hoàng hôn & Vang',
-    filterMoodRain: 'Hợp ngày mưa',
     load3DayBtn: 'Nạp lịch trình 3 ngày',
-    loaded3DayToast: 'Đã nạp Lịch trình 3 ngày vào Ngày 1–3.'
+    loaded3DayToast: 'Đã nạp Lịch trình 3 ngày vào Ngày 1–3.',
+    footerLocation: 'Nha Trang · Khánh Hòa · Việt Nam',
+    footerFeaturedTitle: 'Bài viết tiêu điểm',
+    footerNote3Day: 'Lịch trình Nha Trang 3 ngày',
+    footerNoteTanLap: 'Khu ẩm thực Tân Lập',
+    footerNoteMudBath: 'Nghi thức tắm bùn khoáng',
+    footerNoteMorning: 'Nắng sớm vịnh Trần Phú',
+    footerCuratedNote: '30 địa điểm xác thực đang hoạt động',
+    footerBackTop: 'Lên đầu trang ↑'
   }
 };
