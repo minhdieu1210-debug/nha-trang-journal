@@ -1124,10 +1124,11 @@
   width: 100%;
   height: 100%;
   z-index: 1;
+  background-color: var(--color-bg);
 }
 
 #portal-map .leaflet-tile-pane {
-  filter: sepia(18%) saturate(72%) contrast(94%) brightness(102%);
+  filter: sepia(10%) saturate(84%) contrast(97%) brightness(101%);
 }
 
 .nt-marker {
@@ -1153,10 +1154,6 @@
   height: 34px;
   border-width: 3px;
   border-color: var(--color-bg);
-}
-
-.nt-m-wrap {
-  position: relative;
 }
 
 .nt-marker-label {

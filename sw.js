@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nha-trang-journal-v20';
+const CACHE_NAME = 'nha-trang-journal-v21';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -9,7 +9,6 @@ const APP_SHELL_ASSETS = [
   './data.js',
   './app.js',
   './manifest.webmanifest',
-  './assets/map-style.json',
   './assets/icon-192.png',
   './assets/icon-512.png',
   './assets/hero-bay.jpg',

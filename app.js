@@ -847,36 +847,20 @@
     });
   }
 
-  // Leaflet Map (Custom Warm Linen OpenFreeMap Vector Style — zero outdated third-party commercial POIs)
+  // Leaflet Map (Clean editorial street tiles — zero outdated third-party commercial POIs)
   function syncMapZoomClass() {
     const el = document.getElementById('portal-map');
     if (!el || !map) return;
     el.classList.toggle('is-zoomed-in', map.getZoom() >= 15);
   }
 
-  function supportsWebGL() {
-    try {
-      const c = document.createElement('canvas');
-      return !!(window.WebGLRenderingContext && (c.getContext('webgl') || c.getContext('experimental-webgl')));
-    } catch (_) {
-      return false;
-    }
-  }
-
   function initMap() {
     if (map || typeof window.L === 'undefined') return;
     map = window.L.map('portal-map', { center: DATA.center, zoom: DATA.defaultZoom, maxZoom: 19 });
-    if (typeof window.L.maplibreGL === 'function' && supportsWebGL()) {
-      window.L.maplibreGL({
-        style: 'assets/map-style.json',
-        attribution: '&copy; <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
-      }).addTo(map);
-    } else {
-      window.L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-        attribution: '&copy; Esri &amp; OpenStreetMap contributors',
-        maxZoom: 19
-      }).addTo(map);
-    }
+    window.L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+      attribution: '&copy; Esri &amp; OpenStreetMap contributors',
+      maxZoom: 19
+    }).addTo(map);
     map.on('zoomend', syncMapZoomClass);
     syncMapZoomClass();
   }
